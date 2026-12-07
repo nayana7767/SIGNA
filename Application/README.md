@@ -2,7 +2,7 @@
 
 ## Run the existing browser app
 
-For the current SIGNA web-app work, use the original interface in `web_app/index.html` with `web_app/run_webapp.py`; the native desktop wrapper is a separate app. Double-click `web_app/Launch_SIGNA_Browser.cmd` to start the browser server with the existing `.venv` in `OneDrive\Desktop\ISL_Project` and open `http://127.0.0.1:8765/`. The server console stays open so it can be stopped with Ctrl+C. If your project environment is elsewhere, set `SIGNA_PROJECT_DIR` to the folder containing `.venv`, `hand_landmarker.task`, `pose_landmarker.task`, and `MiVOLO` before launching.
+The active service and UI now live in `backend/web_app` and `frontend`; this folder remains only for compatibility launchers and retained phase-3 candidates. Use `scripts/launch_signa.bat` or `backend/web_app/Launch_SIGNA_Browser.cmd` for the current application.
 
 The Wi-Fi stream address remains editable in the browser app. Use **Test connection** for a single status request, or update the address and select **Save & connect**. Age calibration duration can be set in the app and is applied on the next calibration.
 
