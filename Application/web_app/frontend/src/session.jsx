@@ -315,7 +315,7 @@ export function startSession(runtime) {
     "colorful",
   ].includes(storedTheme)
     ? storedTheme
-    : "dark";
+    : "light";
   if (savedTheme !== storedTheme)
     localStorage.setItem("signa-theme", savedTheme);
   update("themeSelect", { value: savedTheme });

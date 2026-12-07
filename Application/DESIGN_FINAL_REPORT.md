@@ -24,3 +24,34 @@ No backend, model, firmware, or PySide6 desktop changes were made. Documentation
 ## Decision record
 
 Candidate A was selected over Candidate B because Candidate B's dark accent button pair measured 4.46:1 and its dark accent/page UI pair measured 3.81:1. Candidate A clears both thresholds while keeping the warm, restrained visual direction.
+
+## Surgical fixes
+
+Files changed for this pass:
+
+- `frontend/src/components/Header.jsx`: first-load control default changed from Dark to Light.
+- `frontend/src/session.jsx`: no-saved-choice fallback changed from Dark to Light. Explicit saved choices remain persisted.
+- `frontend/src/signa.css`: desktop camera column made sticky with bounded internal scrolling; Review & share spacing and equal-width action layout normalized; message output uses a bounded `clamp()` size and flex action group; mobile stacking remains camera → recognition → review.
+- `frontend/tests/theme-default-verify.mjs`: added the dark-OS / cleared-storage first-load check.
+- `frontend/tests/design-verify.mjs`: responsive and keyboard evidence script updated for the requested widths/themes.
+
+No colour value changed. `frontend/src/tokens.css` is byte-for-byte unchanged, and the diff contains no new colour literal.
+
+To clear an old saved choice in Chrome, open DevTools → Console and run:
+
+```js
+localStorage.removeItem("signa-theme");
+location.reload();
+```
+
+The default verification passed with `prefers-color-scheme: dark`: body theme `light`, selector value `light`, and saved theme `light` after first load.
+
+Before/after evidence is stored in `Application/.migration-work/before-light-layout/` and `Application/.migration-work/after-light-layout/`. The after matrix includes 360, 414, 768, 1024, 1280, 1440, and 1920px in Dark, Light, and High-contrast themes.
+
+## Regression results for this pass
+
+- Vite production build: passed.
+- React behavior checks: screen, sign, and microphone passed.
+- axe-core: 0 violations across the responsive/theme matrix.
+- Keyboard traversal: no focus trap observed across Sign, Speech, and Settings pages.
+- Scoped Python web-app suite: 85 passed, 4 failed, 29 subtests passed. The four failures are environment-dependent (`cv2` and `serial` unavailable, plus an installed PySide6 WebEngine module) and are unrelated to this frontend-only pass.

@@ -30,6 +30,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .page-panel.active { display: block; }
 .layout { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(360px, .9fr); gap: var(--space-5); align-items: start; }
 .right-col { display: grid; gap: var(--space-4); }
+@media (min-width: 901px) { #signPage > .layout > .camera-card { position: sticky; top: var(--space-4); max-height: calc(100vh - var(--space-5)); overflow-y: auto; align-self: start; } }
 .card { min-width: 0; padding: var(--space-5); border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface-1); color: var(--text-1); box-shadow: var(--shadow); }
 .card h2, .section-title { margin: 0; color: var(--text-1); font-size: 20px; line-height: 1.25; }
 .card h3 { color: var(--text-1); }
@@ -101,9 +102,19 @@ textarea { padding: 12px; resize: vertical; }
 .token { padding: 6px 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface-3); color: var(--text-1); font-size: 14px; font-weight: 700; }
 .output { margin-top: var(--space-4); padding: var(--space-5); border: 2px solid var(--accent); border-radius: var(--radius-md); background: var(--surface-2); color: var(--text-1); }
 .output .label { color: var(--text-2); }
-.out-text { min-height: 96px; margin: var(--space-2) 0 var(--space-4); color: var(--text-1); font-size: clamp(32px, 5vw, 56px); font-weight: 800; line-height: 1.2; letter-spacing: -.025em; }
+.out-text { min-height: 80px; margin: var(--space-2) 0 var(--space-4); color: var(--text-1); font-size: clamp(28px, 2.8vw, 44px); font-weight: 800; line-height: 1.2; letter-spacing: -.025em; overflow-wrap: anywhere; }
 .out-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); color: var(--text-2); font-size: 14px; }
+.out-foot > div { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .copy-btn { min-width: 96px; }
+#signPage .record-card > .sent-labels { margin-top: var(--space-4); margin-bottom: var(--space-2); }
+#signPage .record-card > .sentence { margin-top: 0; margin-bottom: 0; }
+#signPage .record-card > .label { margin-top: var(--space-4); margin-bottom: var(--space-2); }
+#signPage .record-card > .speech-box { margin-top: 0; }
+#signPage .record-card > .btn-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); margin-top: var(--space-4); }
+#signPage .record-card > .btn-row .btn { width: 100%; min-width: 0; }
+#signPage .record-card > .divider { margin: var(--space-5) 0; }
+#signPage .record-card > .output { margin-top: 0; }
+#signPage .record-card > .hardware-row { margin-top: var(--space-4); }
 .speaker-panel { margin-top: var(--space-4); padding: var(--space-4); border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface-2); }
 .speaker-title { display: flex; align-items: center; gap: var(--space-3); }
 .speaker-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--radius-sm); background: var(--surface-3); color: var(--accent-strong); }
@@ -131,5 +142,5 @@ textarea { padding: 12px; resize: vertical; }
 .mic-download { display: inline-flex; color: var(--accent-strong); }
 .mic-download[hidden] { display: none; }
 @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .status-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } .diagnostic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .test-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 600px) { .shell { padding: var(--space-3) var(--space-3) 32px; } .topbar, .hero { align-items: flex-start; flex-direction: column; } .hero { gap: var(--space-3); } .status-strip, .app-tabs, .test-grid { grid-template-columns: 1fr; } .card { padding: var(--space-4); } .under-preview, .camera-address-tools, .hardware-row { align-items: stretch; flex-direction: column; } .camera-address-tools .btn, .under-preview .btn { width: 100%; } .speaker-controls, .speaker-controls.audio-routing-grid, .speaker-controls.audio-serial-grid, .speaker-controls.audio-volume-grid, .speaker-options { grid-template-columns: 1fr; } .speaker-option.wide { grid-column: auto; } .diag-wide { grid-column: span 2; } .footer { flex-direction: column; } }
+@media (max-width: 600px) { .shell { padding: var(--space-3) var(--space-3) 32px; } .topbar, .hero { align-items: flex-start; flex-direction: column; } .hero { gap: var(--space-3); } .status-strip, .app-tabs, .test-grid { grid-template-columns: 1fr; } .card { padding: var(--space-4); } .under-preview, .camera-address-tools, .hardware-row { align-items: stretch; flex-direction: column; } .camera-address-tools .btn, .under-preview .btn { width: 100%; } .speaker-controls, .speaker-controls.audio-routing-grid, .speaker-controls.audio-serial-grid, .speaker-controls.audio-volume-grid, .speaker-options { grid-template-columns: 1fr; } .speaker-option.wide { grid-column: auto; } .diag-wide { grid-column: span 2; } #signPage .record-card > .btn-row { grid-template-columns: 1fr; } .footer { flex-direction: column; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }

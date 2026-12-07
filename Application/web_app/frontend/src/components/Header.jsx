@@ -15,7 +15,7 @@ export default function Header() {
           as="select"
           id={"themeSelect"}
           aria-label={"Choose app theme"}
-          initialValue={"dark"}
+          initialValue={"light"}
         >
           <option value={"dark"}>{"Dark"}</option>
           <option value={"light"}>{"Light"}</option>
