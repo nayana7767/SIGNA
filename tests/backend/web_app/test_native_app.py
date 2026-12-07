@@ -8,7 +8,8 @@ import tempfile
 import time
 import unittest
 
-APP = Path(__file__).resolve().parents[3] / 'Application'
+REPO = Path(__file__).resolve().parents[3]
+APP = REPO / 'desktop'
 sys.path.insert(0, str(APP))
 
 try:
@@ -78,7 +79,7 @@ class NativeAppTests(unittest.TestCase):
         self.assertTrue(any("DFR1154" in button.text() for button in self.window.findChildren(QPushButton)))
 
     def test_native_entry_has_no_embedded_browser_import(self):
-        source=(APP / "desktop_app" / "main.py").read_text(encoding="utf-8")
+        source=(REPO / "desktop" / "desktop_app" / "main.py").read_text(encoding="utf-8")
         self.assertNotIn("QWebEngine", source)
         self.assertNotIn("QtWebEngine", source)
         import importlib.util

@@ -1,6 +1,6 @@
 @echo off
 setlocal
-set "APP=%~dp0..\Application"
+set "APP=%~dp0..\backend"
 set "PROJECT=%SIGNA_PROJECT_DIR%"
 if not defined PROJECT set "PROJECT=%USERPROFILE%\OneDrive\Desktop\ISL_Project"
 if not exist "%PROJECT%\.venv\Scripts\pythonw.exe" set "PROJECT=%USERPROFILE%\Desktop\ISL_Project"
@@ -27,5 +27,5 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-start "SIGNA" "%PYTHONW%" "%APP%desktop_app\main.py" --application-dir "%APP%" --project-dir "%PROJECT%"
+start "SIGNA" "%PYTHONW%" "%~dp0..\desktop\desktop_app\main.py" --application-dir "%APP%" --project-dir "%PROJECT%"
 endlocal

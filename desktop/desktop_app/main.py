@@ -20,7 +20,7 @@ from PySide6.QtWidgets import (QApplication, QComboBox, QFrame, QGridLayout, QHB
     QStackedWidget, QTextEdit, QVBoxLayout, QWidget, QFileDialog)
 
 
-APP = Path(__file__).resolve().parent.parent
+APP = Path(__file__).resolve().parents[2] / "backend"
 def default_project_dir() -> Path:
     configured=os.environ.get("SIGNA_PROJECT_DIR")
     if configured: return Path(configured).expanduser()
