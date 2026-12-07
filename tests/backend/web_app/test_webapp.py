@@ -160,7 +160,7 @@ class WebAppModelTests(unittest.TestCase):
                        cwd=WEB_APP, check=True, timeout=120)
 
     def test_standalone_dfr1154_speaker_test_uses_i2s_url_streaming_and_real_board_pins(self):
-        sketch = (APP / "Camera_Firmware_SIGNA_SpeakerTest" /
+        sketch = (APP.parent / "firmware" / "speaker_test" /
                   "Camera_Firmware_SIGNA_SpeakerTest.ino").read_text(encoding="utf-8")
         self.assertIn('#include <Audio.h>', sketch)
         self.assertIn('audio.setPinout(I2S_BCLK, I2S_LRCLK, I2S_DOUT)', sketch)

@@ -15,7 +15,7 @@ This is an isolated test sketch for the DFRobot DFR1154 ESP32-S3 AI Camera. It d
 3. Start the existing SIGNA web app using its `Start_SIGNA_WebApp.ps1` launcher. It binds the local service to `0.0.0.0` so the DFR1154 can fetch the test WAV over the same Wi-Fi network. In SIGNA, open Audio Settings and copy the generated laptop URL shown in the DFR1154 test panel.
 4. Open the board's printed **`http://<DFR1154-IP>:81/`** test page on the laptop. Paste the copied laptop WAV URL and press **Play test audio**. Use the volume slider (0–21), **Stop**, and **Refresh status** there.
 5. Listen at the connected speaker. A Wi-Fi response, successful HTTP request, audio callback, or “stream ended” status does not prove audible sound; only listening to the physical speaker does.
-6. When finished, upload the preserved camera firmware again. Camera `/`, `/stream`, and `/status` remain in the separate `Camera_Firmware_SIGNA` sketch and are not part of this isolated test image.
+6. When finished, upload the preserved camera firmware again. Camera `/`, `/stream`, and `/status` remain in the separate `firmware/camera_mic_speaker/Camera_Firmware_SIGNA.ino` sketch and are not part of this isolated test image.
 
 ## Status and diagnostics
 

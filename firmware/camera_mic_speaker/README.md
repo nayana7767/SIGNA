@@ -1,6 +1,6 @@
 # SIGNA DFR1154 camera and speaker firmware
 
-This is a separate copy of the camera firmware from `SIGNA_ISL500_CLONE`. The source used for the working camera firmware is unchanged. This copy keeps `/`, `/stream`, and `/status` on port 80, and adds the speaker receiver expected by `web_app/speaker_output.py` on port 81:
+This is the preserved working camera/microphone/speaker firmware. It keeps `/`, `/stream`, and `/status` on port 80, and adds the speaker receiver expected by `backend/web_app/speaker_output.py` on port 81:
 
 - `PUT :81/api/speaker/wav` (port 80 remains dedicated to camera web and MJPEG)
 - `Content-Type: audio/wav`
