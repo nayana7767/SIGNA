@@ -1,8 +1,13 @@
 import time
+from pathlib import Path
+import sys
 from types import SimpleNamespace as NS
 import unittest
 
 import numpy as np
+
+ROOT = Path(__file__).resolve().parents[3] / 'Application'
+sys.path.insert(0, str(ROOT))
 
 from dfr1154_camera import FramePacket
 from dual_isl_v1.application import Session, parse_args

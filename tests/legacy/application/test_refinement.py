@@ -14,7 +14,7 @@ from unittest.mock import patch
 import cv2
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3] / 'Application'
 sys.path.insert(0, str(ROOT))
 from dfr1154_camera import CameraConfig, FramePacket, MJPEGCamera, MultipartJPEG, ProtocolError, stream_boundary
 from age_lock import AgeLock, ClipContinuity, robust_age

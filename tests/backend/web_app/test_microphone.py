@@ -11,7 +11,7 @@ import wave
 
 import requests
 
-WEB_APP = Path(__file__).resolve().parents[1]
+WEB_APP = Path(__file__).resolve().parents[3] / 'Application' / 'web_app'
 sys.path.insert(0, str(WEB_APP))
 from microphone import (ESP32MicrophoneClient, InvalidWavError,
                         MicrophoneConnectionError, MicrophoneHTTPError,

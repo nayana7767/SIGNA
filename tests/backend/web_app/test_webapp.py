@@ -5,7 +5,7 @@ import os
 import subprocess
 import unittest
 
-APP = Path(__file__).resolve().parents[2]
+APP = Path(__file__).resolve().parents[3] / 'Application'
 WEB_APP = APP / "web_app"
 sys.path.insert(0, str(WEB_APP))
 sys.path.insert(0, str(APP))

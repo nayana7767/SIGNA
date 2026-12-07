@@ -1,6 +1,7 @@
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
+import sys
 import tempfile
 import threading
 import time
@@ -10,6 +11,9 @@ from unittest.mock import patch
 from urllib.parse import parse_qs, urlsplit
 
 import numpy as np
+
+ROOT = Path(__file__).resolve().parents[3] / 'Application'
+sys.path.insert(0, str(ROOT))
 
 from dfr1154_camera import FramePacket
 from dual_isl_v1 import application as app

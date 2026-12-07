@@ -8,7 +8,7 @@ import wave
 from pathlib import Path
 from unittest.mock import patch
 
-WEB_APP = Path(__file__).resolve().parents[1]
+WEB_APP = Path(__file__).resolve().parents[3] / 'Application' / 'web_app'
 sys.path.insert(0, str(WEB_APP))
 
 from audio.audio_cache import AudioCache

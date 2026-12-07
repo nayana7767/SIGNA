@@ -8,7 +8,7 @@ import tempfile
 import time
 import unittest
 
-APP = Path(__file__).resolve().parents[2]
+APP = Path(__file__).resolve().parents[3] / 'Application'
 sys.path.insert(0, str(APP))
 
 try:

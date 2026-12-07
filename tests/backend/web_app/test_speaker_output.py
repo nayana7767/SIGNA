@@ -4,7 +4,7 @@ import threading
 import unittest
 from unittest.mock import patch
 
-WEB_APP = Path(__file__).resolve().parents[1]
+WEB_APP = Path(__file__).resolve().parents[3] / 'Application' / 'web_app'
 sys.path.insert(0, str(WEB_APP))
 
 from speaker_output import DFR1154Speaker, installed_voices, validate_private_base
