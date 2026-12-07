@@ -10,7 +10,7 @@ This map is the controlled plan for `restructure/professional-layout`. Phase 2a 
 | `Application/age_lock.py`, `dfr1154_*.py`, related runtime modules | `ml/isl_core/` | group camera and recognition support code | planned |
 | `Application/phase2/`, `phase2_daily_life/` | `ml/training/` and `ml/models/` | separate training code from model artifacts | planned |
 | `Application/models/` | `ml/models/` | central model inventory and selection policy | planned |
-| `Application/phase3_candidates/` | `archive/phase3_candidates/` | preserve research candidates outside the active path | planned |
+| `Application/phase3_candidates/` | `Application/phase3_candidates/` | retained because `Application/vocabulary/bootstrap.py` reads it directly; archive only after a separately verified path-contract change | left in place |
 | `Application/desktop_app/` | `desktop/` | one clear native application home | planned |
 | `Application/Camera_Firmware_SIGNA/` | `firmware/camera_mic_speaker/` | current camera/mic/speaker source | planned |
 | `Application/Camera_Firmware_SIGNA_SpeakerTest/` | `firmware/speaker_test/` | isolate the standalone speaker test | planned |
@@ -19,6 +19,10 @@ This map is the controlled plan for `restructure/professional-layout`. Phase 2a 
 | `Application/tests/`, `tests_dual_v1/`, `web_app/tests/` | `tests/` grouped by area | make test ownership discoverable | planned |
 | reports and design notes under root/Application | `docs/` or `archive/` | separate active guidance from historical evidence | planned |
 | backups, recovered files, migration evidence | `archive/` | preserve material without mixing it with active source | planned |
+
+## Phase 2b completed
+
+The dated web-app backup, migration screenshots/evidence, recovered scripts, validation output, and root diagnostic logs have been moved under `archive/` with `git mv`. `phase3_candidates` was deliberately not archived because it is an active input to the vocabulary bootstrap script.
 
 ## Compatibility contracts
 

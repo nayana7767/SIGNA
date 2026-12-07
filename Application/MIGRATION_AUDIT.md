@@ -2,7 +2,7 @@
 
 7 December 2026 · Pre-migration snapshot
 
-The reference is `Application/backups/web_app_pre_react_20261207_132451/`. All 41 files matched the source by relative path and SHA-256 at backup time. Source line numbers below refer to that copy of `index.html`. The backup is outside the static web root.
+The reference is `archive/backups/web_app_pre_react_20261207_132451/`. All 41 files matched the source by relative path and SHA-256 at backup time. Source line numbers below refer to that copy of `index.html`. The backup is outside the static web root.
 
 ## Screens and sections
 

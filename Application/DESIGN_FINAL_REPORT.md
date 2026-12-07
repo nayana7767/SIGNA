@@ -11,7 +11,7 @@
 - Browser console reported 0 errors during the verification run.
 - Scoped Python web-app suite: 85 passed, 4 failed, 29 subtests passed. The failures are environment-dependent (`cv2` and `serial` unavailable, plus an installed PySide6 WebEngine module) and are unrelated to frontend changes. The repository-wide invocation also hits the preserved backup-folder collection conflict.
 
-Evidence is stored under `Application/.migration-work/design/`, including `design-verify.json` and the responsive screenshots.
+Evidence is stored under `archive/migration-work/design/`, including `design-verify.json` and the responsive screenshots.
 
 ## Not verified
 
@@ -46,7 +46,7 @@ location.reload();
 
 The default verification passed with `prefers-color-scheme: dark`: body theme `light`, selector value `light`, and saved theme `light` after first load.
 
-Before/after evidence is stored in `Application/.migration-work/before-light-layout/` and `Application/.migration-work/after-light-layout/`. The after matrix includes 360, 414, 768, 1024, 1280, 1440, and 1920px in Dark, Light, and High-contrast themes.
+Before/after evidence is stored in `archive/migration-work/before-light-layout/` and `archive/migration-work/after-light-layout/`. The after matrix includes 360, 414, 768, 1024, 1280, 1440, and 1920px in Dark, Light, and High-contrast themes.
 
 ## Regression results for this pass
 

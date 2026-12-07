@@ -61,7 +61,7 @@ Both Keras archives load directly with `compile=False, safe_mode=True`. No model
 | Static | `models/isl_model.keras`, `models/labels.npy` | float32 `(1,63)` | Subtract wrist XYZ, flatten, divide by max absolute value when nonzero |
 | LSTM | `models/isl_lstm_model.keras`, `isl_lstm_pretrained/model/label_encoder.pkl` | float32 `(1,30,63)` | Convert landmarks to float32, subtract wrist XYZ, flatten; no max normalization; latest 30 consecutive valid frames |
 
-Both have 26 outputs. Static labels and the trusted joblib-loaded encoder are verified independently as exactly A–Z, retaining their stored output order. All encoder indices/classes are checked with forward/inverse round trips. The encoder was saved using scikit-learn 1.8.0; the installed version is 1.9.1. The observed warning remains visible and is recorded in `validation_dual_v1/model_validation.json`; no encoder is retrained or rewritten. Mapping checks passed despite that version warning.
+Both have 26 outputs. Static labels and the trusted joblib-loaded encoder are verified independently as exactly A–Z, retaining their stored output order. All encoder indices/classes are checked with forward/inverse round trips. The encoder was saved using scikit-learn 1.8.0; the installed version is 1.9.1. The observed warning remains visible and is recorded in `archive/validation/validation_dual_v1/model_validation.json`; no encoder is retrained or rewritten. Mapping checks passed despite that version warning.
 
 The same selected hand supplies both models. Hand selection uses MediaPipe side and palm movement rather than detection-list order. A blue wrist circle marks the selected hand. The dropdown can pin `left` or `right`; `auto` acquires a visible hand and maintains continuity. Missing/invalid hands, side changes, ambiguous crossings, camera reconnection, resolution changes and long frame gaps clear the LSTM sequence. No zero-filled missing-hand frames are appended.
 
@@ -96,7 +96,7 @@ Camera, model, hand, pose, age and stabilization status appear in the window. Op
 Validate the actual trained models without a camera:
 
 ```powershell
-& C:/Users/asus/Downloads/ISL_Project/.venv311/Scripts/python.exe .\samanvay_dual_isl_v1.py --validate-models --validation-output .\validation_dual_v1\model_validation.json
+& C:/Users/asus/Downloads/ISL_Project/.venv311/Scripts/python.exe .\samanvay_dual_isl_v1.py --validate-models --validation-output ..\archive\validation\validation_dual_v1\model_validation.json
 ```
 
 Run tests, including real Keras loading and inference:
@@ -108,7 +108,7 @@ Run tests, including real Keras loading and inference:
 Finite full live run:
 
 ```powershell
-& C:/Users/asus/Downloads/ISL_Project/.venv311/Scripts/python.exe .\samanvay_dual_isl_v1.py --headless --duration 80 --metrics .\validation_dual_v1\new_live_run.jsonl
+& C:/Users/asus/Downloads/ISL_Project/.venv311/Scripts/python.exe .\samanvay_dual_isl_v1.py --headless --duration 80 --metrics ..\archive\validation\validation_dual_v1\new_live_run.jsonl
 ```
 
 `--no-age` is an explicit diagnostic bypass, not the normal launch mode. `--static-model`, `--lstm-model`, `--static-labels`, `--encoder`, `--project-dir`, `--hand`, `--hand-mode`, `--mirror`, timing settings and `--stream-url` can be configured without editing code. Use `--help` for all options.
@@ -127,4 +127,4 @@ The packaged source uses the existing trained files and cached age model at the 
 
 Live DFR1154 testing verified an actual MiVOLO lock, YOLO warmup/face-body inference, hand and pose tracking, both alphabet predictions, 30-frame inference, two simultaneous hand overlays, held-letter suppression, manual keyboard correction, automatic edit pause, Space and Backspace controls. Two default-age sessions locked estimates from two valid age samples each; that preserves the reference behavior and does not establish age accuracy. A separate control test explicitly used `--no-age`.
 
-See **`DUAL_ISL_V1_VALIDATION.md`** and `validation_dual_v1/summary.json` for exact results and limitations. Per-letter signing accuracy, difficult hand crossings, repeat-letter timing under controlled signing, camera unplug/reboot recovery and extended reliability still need structured live validation.
+See **`DUAL_ISL_V1_VALIDATION.md`** and `archive/validation/validation_dual_v1/summary.json` for exact results and limitations. Per-letter signing accuracy, difficult hand crossings, repeat-letter timing under controlled signing, camera unplug/reboot recovery and extended reliability still need structured live validation.

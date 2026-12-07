@@ -11,7 +11,7 @@ Date: 30 October 2026. Interpreter: `C:/Users/asus/Downloads/ISL_Project/.venv31
 | Static mapping | Stored labels are A–Z; original order retained |
 | Temporal mapping | Trusted encoder loaded with joblib; A–Z classes and all 26 forward/inverse mappings verified |
 | Encoder version difference | Warning observed: saved scikit-learn 1.8.0, installed 1.9.1; recorded rather than hidden |
-| Automated integration suite | **23 tests passed**, `validation_dual_v1/test_results.txt` |
+| Automated integration suite | **23 tests passed**, `archive/validation/validation_dual_v1/test_results.txt` |
 | Original preservation | 16 existing source/asset files checked against initial hashes; all unchanged, including the two pretrained archives and the working S: reference |
 | Live default-age pipeline | Actual MiVOLO/YOLO loaded, warmed up and locked an estimate; hand/pose tracking and both alphabet predictions ran |
 | Live window | Camera view, selected-hand marker, both-hand and upper-body overlays, age/status panels, independent confidence display and candidate/text controls rendered |
@@ -21,7 +21,7 @@ The model-only validation uses synthetic inputs solely to exercise models; those
 
 ## Live corrected default-age run
 
-Source: `validation_dual_v1/live_pipeline_run3.jsonl`; the configured 80-second run excludes some initialization, while the recorded total span includes it.
+Source: `archive/validation/validation_dual_v1/live_pipeline_run3.jsonl`; the configured 80-second run excludes some initialization, while the recorded total span includes it.
 
 - 1,428 tracked camera frames over a recorded 88.187 seconds, including startup.
 - 219 frames with a detected hand; 476 frames with a detected pose.
@@ -34,7 +34,7 @@ Source: `validation_dual_v1/live_pipeline_run3.jsonl`; the configured 80-second 
 
 The first full-age UI session also locked a real age estimate, displayed live tracking, and recorded up to two hands. It was closed after inspecting the layout. A separate UI control run explicitly disabled age to test recognition and editing independently; it does not replace the default-age validation above.
 
-`validation_dual_v1/ui_controls.jsonl` records:
+`archive/validation/validation_dual_v1/ui_controls.jsonl` records:
 
 - 2,172 tracked camera frames; up to two simultaneous detected hands; 1,886 hand-containing frames and 502 pose-containing frames.
 - 282 completed alphabet inference requests. Periodic logs captured 35 static results and 30 temporal results. The 30-frame buffer was reached.

@@ -2,7 +2,7 @@
 
 ## Automated checks
 
-27 automated tests passed. The detailed run is saved in `test_results.txt`.
+27 automated tests passed. The detailed run is saved in `archive/diagnostics/test_results.txt`.
 
 Coverage includes length-delimited multipart parsing with byte-by-byte fragmentation and coalesced frames; incorrect MIME/status; malformed or oversized headers/JPEG lengths; incomplete streams; read stalls and continuous junk that never forms a valid frame; reconnect after close and HTTP errors; fresh unique frames; stale rejection; latest-frame overwriting; reader cleanup; valid/invalid age samples; face loss/replacement; ambiguous acquisition; minimum sample count and elapsed measurement time; immutable age lock and explicit reset; discontinuous sign clips; face/body crop separation and BGR input; age inference stopping before ISL; import/help without AI dependencies; and original ISL preprocessing/prediction preservation.
 
@@ -19,10 +19,10 @@ These were read-only checks against the address recovered from the DFRobot scrip
 | `http://192.168.18.133/stream` | Valid HTTP multipart MJPEG; boundary `frame`; decoded 640×480 JPEG | `hardware_probe.json` |
 | Same host, port 81 | No connection before configured timeout | `hardware_probe.json` |
 | `/status` | PSRAM true, width 640, height 480 | `hardware_status.json` |
-| Capture only, nominal 15 seconds | 335 frames consumed; ~22.3 average FPS including startup; 0 failures/decode errors | `hardware_metrics.jsonl` |
-| Artificially slow consumer, ~6 seconds | 148 frames decoded, 28 consumed, 119 overwritten; median local frame age ~16 ms, maximum ~62 ms | `hardware_slow_consumer.json` |
-| MediaPipe IMAGE, 10.016 seconds | 224 frames processed, ~22.36 FPS; 0 tracking/decode errors | `hardware_tracking_image.jsonl` |
-| MediaPipe VIDEO, 10.015 seconds | 260 frames processed, ~25.96 FPS; 0 tracking/decode errors | `hardware_tracking_video.jsonl` |
+| Capture only, nominal 15 seconds | 335 frames consumed; ~22.3 average FPS including startup; 0 failures/decode errors | `archive/diagnostics/hardware_metrics.jsonl` |
+| Artificially slow consumer, ~6 seconds | 148 frames decoded, 28 consumed, 119 overwritten; median local frame age ~16 ms, maximum ~62 ms | `archive/diagnostics/hardware_slow_consumer.json` |
+| MediaPipe IMAGE, 10.016 seconds | 224 frames processed, ~22.36 FPS; 0 tracking/decode errors | `archive/diagnostics/hardware_tracking_image.jsonl` |
+| MediaPipe VIDEO, 10.015 seconds | 260 frames processed, ~25.96 FPS; 0 tracking/decode errors | `archive/diagnostics/hardware_tracking_video.jsonl` |
 
 Both tracking runs used the existing `Downloads/ISL_Project/.venv311` environment and its real hand/pose task models. Both recorded zero hands and zero poses. This validates model creation, image conversion, timestamped VIDEO invocation, feature extraction's absent-landmark path, and cleanup against a live stream. It cannot establish hand jitter, two-hand continuity, pose quality or signing accuracy.
 
