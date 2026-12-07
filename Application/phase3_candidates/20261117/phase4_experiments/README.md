@@ -11,7 +11,7 @@ The Phase 3 42-class source contains 629 feature-valid target clips, but its sou
 ```powershell
 $app = 'Application'
 $python = '%USERPROFILE%\Documents\Codex\SIGNA_Phase2\training-env\Scripts\python.exe'
-$project = 'Runtime_Assets'
+$project = 'assets/runtime'
 Set-Location $app
 
 & $python .\phase3_candidates\20261117\phase4_experiments\build_manifest.py

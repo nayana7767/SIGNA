@@ -7,7 +7,7 @@ This directory contains the repeatable dataset preparation, landmark validation,
 ```powershell
 $app = 'Application'
 $python = '%USERPROFILE%\Documents\Codex\SIGNA_Phase2\training-env\Scripts\python.exe'
-$project = 'Runtime_Assets'
+$project = 'assets/runtime'
 
 Set-Location $app
 & $python .\phase3_candidates\20261117\prepare_dataset.py

@@ -1,5 +1,5 @@
 .venv/
-Runtime_Assets/.venv/
+assets/runtime/.venv/
 venv/
 __pycache__/
 *.py[cod]

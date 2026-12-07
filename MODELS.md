@@ -4,7 +4,7 @@ This file records the model artifacts found during the Phase 0 audit. Files are 
 
 ## Active model
 
-`ml/training/phase2_daily_life/artifacts/expanded_pilot_model.npz` is the active 19-label model selected by `ml/models/model_selection.json` and `Application/web_app/settings.json`.
+`ml/training/phase2_daily_life/artifacts/expanded_pilot_model.npz` is the active 19-label model selected by `ml/models/model_selection.json` and `backend/web_app/settings.json`.
 
 SHA-256: `E9218DEC67A4338908EC0FA74E2A16C32CC0AC250C2EE31093FDA0672411BC4F`
 
@@ -30,9 +30,9 @@ The MediaPipe task files and MiVOLO/YOLO weights are runtime assets, not retrain
 
 | Current path | SHA-256 |
 |---|---|
-| `Runtime_Assets/hand_landmarker.task` | `FBC2A30080C3C557093B5DDFC334698132EB341044CCEE322CCF8BCF3607CDE1` |
-| `Runtime_Assets/pose_landmarker.task` | `5134A3AAD27A58B93DA0088D431F366DA362B44E3CCFBE3462B3827A839011B1` |
-| `Runtime_Assets/MiVOLO/models/mivolo_v2/model.safetensors` | `96EFB47051C038EBEEC74B73B4253C5FD000433E5AFCAB7DEEE0BD8F3FA7BF18` |
-| `Runtime_Assets/MiVOLO/models/yolov8x_person_face.pt` | `2620F45609A65F909EB876BD7401308B5A8F3843AD5A03CB7416066A3E492989` |
+| `assets/runtime/hand_landmarker.task` | `FBC2A30080C3C557093B5DDFC334698132EB341044CCEE322CCF8BCF3607CDE1` |
+| `assets/runtime/pose_landmarker.task` | `5134A3AAD27A58B93DA0088D431F366DA362B44E3CCFBE3462B3827A839011B1` |
+| `assets/runtime/MiVOLO/models/mivolo_v2/model.safetensors` | `96EFB47051C038EBEEC74B73B4253C5FD000433E5AFCAB7DEEE0BD8F3FA7BF18` |
+| `assets/runtime/MiVOLO/models/yolov8x_person_face.pt` | `2620F45609A65F909EB876BD7401308B5A8F3843AD5A03CB7416066A3E492989` |
 
 No model file is modified or re-saved by the reorganisation.

@@ -8,7 +8,7 @@ DFRobot's [online network audio example](https://wiki.dfrobot.com/dfr1154/docs/2
 
 ## Current checkpoint: standalone physical test first
 
-A new isolated test sketch is in `Application/Camera_Firmware_SIGNA_SpeakerTest/Camera_Firmware_SIGNA_SpeakerTest.ino`. It provides Wi-Fi play, stop, volume (0–21), and status endpoints/page on port 81; it separates Wi-Fi, I²S setup, and playback errors. It fetches the known PCM WAV from the laptop at `/audio/dfr1154-speaker-test.wav`. Start SIGNA using `web_app/Start_SIGNA_WebApp.ps1`, copy the generated LAN URL from Audio Settings, open `http://<DFR1154-IP>:81/`, paste the WAV URL, and listen at the physical speaker.
+A new isolated test sketch is in `firmware/speaker_test/Camera_Firmware_SIGNA_SpeakerTest.ino`. It provides Wi-Fi play, stop, volume (0–21), and status endpoints/page on port 81; it separates Wi-Fi, I²S setup, and playback errors. It fetches the known PCM WAV from the laptop at `/audio/dfr1154-speaker-test.wav`. Start SIGNA using `backend/web_app/Start_SIGNA_WebApp.ps1`, copy the generated LAN URL from Audio Settings, open `http://<DFR1154-IP>:81/`, paste the WAV URL, and listen at the physical speaker.
 
 The standalone image does not contain the camera routes; the existing camera firmware file remains preserved separately and backed up. This test firmware is not yet physically confirmed. HTTP success, decoder callbacks, and an ended stream do not prove audible output.
 

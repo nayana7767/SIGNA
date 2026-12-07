@@ -2,7 +2,7 @@
 
 ## Browser service
 
-Use a Python environment containing the backend dependencies and set `SIGNA_PROJECT_DIR` to the directory containing `hand_landmarker.task`, `pose_landmarker.task`, and `MiVOLO`. Start the browser launcher under `scripts/` after migration; the original `Application/web_app/Launch_SIGNA_Browser.cmd` remains the compatibility entry point during the move.
+Use a Python environment containing the backend dependencies and set `SIGNA_PROJECT_DIR` to the directory containing `hand_landmarker.task`, `pose_landmarker.task`, and `MiVOLO`. Start the browser launcher under `scripts/`; the original `Application/web_app/Launch_SIGNA_Browser.cmd` remains a compatibility entry point.
 
 The Python service listens on `http://127.0.0.1:8765/`. The React development server is started from `frontend/` and listens on `http://127.0.0.1:5173/`.
 

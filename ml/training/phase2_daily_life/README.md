@@ -12,7 +12,7 @@ Run from the extracted Application folder in PowerShell:
 
 ```powershell
 $app = 'Application'
-$project = 'Runtime_Assets'
+$project = 'assets/runtime'
 $runtimePython = Join-Path $project '.venv\Scripts\python.exe'
 $phaseRoot = Split-Path (Split-Path $app -Parent) -Parent
 $trainPython = Join-Path $phaseRoot 'training-env\Scripts\python.exe'
