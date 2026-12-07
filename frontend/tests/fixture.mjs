@@ -3,7 +3,7 @@ import {readFile} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {resolve,extname,sep} from 'node:path';
 
-const web=fileURLToPath(new URL('../../',import.meta.url));
+const web=fileURLToPath(new URL('../../backend/web_app/',import.meta.url));
 const settings=JSON.parse(await readFile(resolve(web,'settings.json'),'utf8'));
 
 export async function fixture(){

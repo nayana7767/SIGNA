@@ -6,7 +6,7 @@ import subprocess
 import unittest
 
 REPO = Path(__file__).resolve().parents[3]
-APP = REPO / 'Application'
+APP = REPO / 'backend'
 ML_ROOT = REPO / 'ml' / 'isl_core'
 WEB_APP = APP / "web_app"
 sys.path.insert(0, str(WEB_APP))
@@ -158,7 +158,7 @@ class WebAppModelTests(unittest.TestCase):
 
     @staticmethod
     def run_browser_check(group):
-        script = WEB_APP / "frontend" / "tests" / "behavior.mjs"
+        script = REPO / "frontend" / "tests" / "behavior.mjs"
         subprocess.run([os.environ.get("NODE_BINARY", "node"), str(script), group],
                        cwd=WEB_APP, check=True, timeout=120)
 

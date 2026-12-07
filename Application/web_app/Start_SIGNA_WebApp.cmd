@@ -1,2 +1,2 @@
 @echo off
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0Start_SIGNA_WebApp.ps1"
+call "%~dp0..\..\backend\web_app\Start_SIGNA_WebApp.cmd" %*

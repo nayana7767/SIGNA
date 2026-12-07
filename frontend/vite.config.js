@@ -8,8 +8,8 @@ export default defineConfig({
   plugins: [{
     name: "install-python-static-assets",
     async writeBundle() {
-      await cp(new URL("./dist/react-build/", import.meta.url), new URL("../react-build/", import.meta.url), {recursive: true});
-      await copyFile(new URL("./dist/index.html", import.meta.url), new URL("../index.html", import.meta.url));
+      await cp(new URL("./dist/react-build/", import.meta.url), new URL("../backend/web_app/react-build/", import.meta.url), {recursive: true});
+      await copyFile(new URL("./dist/index.html", import.meta.url), new URL("../backend/web_app/index.html", import.meta.url));
     },
   }],
   server: {
