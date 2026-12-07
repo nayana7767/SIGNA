@@ -1,0 +1,33 @@
+{
+  "screenshots": [
+    "360px aurora",
+    "360px dark",
+    "360px high-contrast",
+    "768px aurora",
+    "768px dark",
+    "768px high-contrast",
+    "1280px aurora",
+    "1280px dark",
+    "1280px high-contrast"
+  ],
+  "axeViolations": [],
+  "keyboardStops": [
+    "themeSelect",
+    "BUTTON",
+    "cameraSource",
+    "streamUrl",
+    "cameraStatusLink",
+    "saveCameraBtn",
+    "testCameraBtn",
+    "cameraBtn",
+    "ageDuration",
+    "saveAgeDuration",
+    "skipAgeBtn",
+    "audience",
+    "audienceAge",
+    "autoCapture",
+    "signaBase",
+    "speakerAddressMode"
+  ],
+  "consoleErrors": []
+}

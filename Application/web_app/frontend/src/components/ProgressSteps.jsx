@@ -2,7 +2,7 @@ import { View } from "../view.jsx";
 
 export default function ProgressSteps() {
   return (
-    <nav className={"steps"} aria-label={"Conversation steps"}>
+    <nav className={"steps steps-legacy"} aria-label={"Conversation steps"}>
       <View as="div" field="step-1" className={"step active"} data-step={"1"}>
         <span className={"num"}>{"1"}</span>
         {"Audience setup"}

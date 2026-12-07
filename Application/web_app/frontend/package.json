@@ -12,6 +12,7 @@
     "react-dom": "^19.1.0"
   },
   "devDependencies": {
+    "axe-core": "^4.14.1",
     "vite": "^7.1.0"
   }
 }

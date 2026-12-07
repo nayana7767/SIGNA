@@ -17,11 +17,11 @@ export default function Header() {
           aria-label={"Choose app theme"}
           initialValue={"aurora"}
         >
-          <option value={"aurora"}>{"Aurora glow"}</option>
-          <option value={"calm"}>{"Calm light"}</option>
+          <option value={"aurora"}>{"Light"}</option>
+          <option value={"calm"} hidden>{"Light (legacy alias)"}</option>
           <option value={"dark"}>{"Dark"}</option>
           <option value={"high-contrast"}>{"High contrast"}</option>
-          <option value={"colorful"}>{"Colorful"}</option>
+          <option value={"colorful"} hidden>{"Colorful (legacy alias)"}</option>
         </View>
       </label>
     </header>

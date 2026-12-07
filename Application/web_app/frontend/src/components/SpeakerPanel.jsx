@@ -42,7 +42,7 @@ export default function SpeakerPanel() {
             min={"1"}
             max={"65535"}
             initialValue={"81"}
-            inputmode={"numeric"}
+            inputMode={"numeric"}
           />
         </div>
       </div>

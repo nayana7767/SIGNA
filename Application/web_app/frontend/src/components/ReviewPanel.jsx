@@ -14,7 +14,7 @@ export default function ReviewPanel() {
         </div>
       </div>
       <View as="div" className={"sent-labels"} id={"sentLabels"}></View>
-      <View as="div" className={"sentence empty"} id={"sentence"}>
+      <View as="div" className={"sentence empty"} id={"sentence"} aria-live={"polite"}>
         {"Wait for a live sign suggestion and confirm it to start a sentence."}
       </View>
       <label className={"label"} htmlFor={"finalEdit"}>
@@ -44,7 +44,7 @@ export default function ReviewPanel() {
       <div className={"divider"}></div>
       <div className={"output"}>
         <div className={"label"}>{"Message preview"}</div>
-        <View as="div" className={"out-text"} id={"outputText"}>
+        <View as="div" className={"out-text"} id={"outputText"} aria-live={"polite"}>
           {"No supported sentence yet."}
         </View>
         <div className={"out-foot"}>

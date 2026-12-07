@@ -9,7 +9,7 @@ export default function Navigation() {
         className={"app-tab active"}
         data-page={"signPage"}
       >
-        {"Sign → Speech"}
+        {"Communicate"}
       </View>
       <View
         as="button"
@@ -17,7 +17,7 @@ export default function Navigation() {
         className={"app-tab"}
         data-page={"speechPage"}
       >
-        {"Bidirectional communication"}
+        {"Speech to text"}
       </View>
       <View
         as="button"
@@ -25,7 +25,7 @@ export default function Navigation() {
         className={"app-tab"}
         data-page={"testPage"}
       >
-        {"Testing & setup"}
+        {"Settings"}
       </View>
     </nav>
   );
