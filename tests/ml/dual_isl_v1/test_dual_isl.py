@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import patch
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[3] / 'Application'
+ROOT = Path(__file__).resolve().parents[3] / 'ml' / 'isl_core'
 sys.path.insert(0,str(ROOT))
 from dual_isl_v1.core import Composer, HandSelector, SelectedHand, TemporalWindow, static_features, temporal_features
 from dual_isl_v1.models import alphabet, decode_output, Prediction

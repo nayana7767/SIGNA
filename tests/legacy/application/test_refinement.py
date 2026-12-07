@@ -14,7 +14,9 @@ from unittest.mock import patch
 import cv2
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[3] / 'Application'
+REPO = Path(__file__).resolve().parents[3]
+ROOT = REPO / 'ml' / 'isl_core'
+RECOVERED = REPO / 'archive' / 'recovered'
 sys.path.insert(0, str(ROOT))
 from dfr1154_camera import CameraConfig, FramePacket, MJPEGCamera, MultipartJPEG, ProtocolError, stream_boundary
 from age_lock import AgeLock, ClipContinuity, robust_age
@@ -271,7 +273,7 @@ class AgeTests(unittest.TestCase):
 
 class PreservationTests(unittest.TestCase):
     def original_functions(self):
-        source = (ROOT / 'recovered/live_age_isl_complete.py').read_text(encoding='utf-8')
+        source = (RECOVERED / 'live_age_isl_complete.py').read_text(encoding='utf-8')
         return {n.name: n for n in ast.parse(source).body if isinstance(n, ast.FunctionDef)}
 
     def test_isl_preprocessing_and_model_call_unchanged(self):

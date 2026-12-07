@@ -5,10 +5,13 @@ import json
 from pathlib import Path
 import threading
 import time
+import sys
 from urllib.parse import parse_qs, urlsplit
 
 import cv2
 import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'isl_core'))
 
 from dual_isl_v1.application import Session, Window, parse_args
 from .extract import MAX_WIDTH, SAMPLE_FPS

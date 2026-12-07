@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 import warnings
+import sys
 
 import numpy as np
 from sklearn import __version__ as sklearn_version
@@ -11,6 +12,8 @@ from sklearn.linear_model import RidgeClassifier
 from sklearn.metrics import confusion_matrix, f1_score
 from sklearn.neural_network import MLPClassifier
 from threadpoolctl import threadpool_limits
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'isl_core'))
 
 from dual_isl_v1.pilot import FEATURES, PilotModel, SCHEMA, describe
 from .fetch import LABELS, REVISION, SPLITS, digest

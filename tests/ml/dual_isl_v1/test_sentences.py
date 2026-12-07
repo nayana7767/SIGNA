@@ -12,7 +12,7 @@ from urllib.parse import parse_qs, urlsplit
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[3] / 'Application'
+ROOT = Path(__file__).resolve().parents[3] / 'ml' / 'isl_core'
 sys.path.insert(0, str(ROOT))
 
 from dfr1154_camera import FramePacket

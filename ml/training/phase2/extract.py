@@ -10,6 +10,8 @@ import time
 # Run from the extracted application's directory with python -m phase2.extract.
 from .fetch import digest
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'isl_core'))
+
 SAMPLE_FPS = 15
 MAX_WIDTH = 640
 POSE_EVERY = 3

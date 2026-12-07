@@ -5,9 +5,13 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import sys
 
 import numpy as np
 from threadpoolctl import threadpool_limits
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'isl_core'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from phase2 import train as pilot_training
 from dual_isl_v1.pilot import PilotModel

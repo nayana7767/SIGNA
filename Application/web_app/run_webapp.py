@@ -311,13 +311,14 @@ class LiveRecognizer:
         self.application_dir = application_dir.resolve()
         self.project_dir = project_dir.resolve()
         self.settings = dict(SETTINGS if settings is None else settings)
-        configured_model = Path(self.settings.get("model_path", "phase2/pilot_model.npz"))
+        configured_model = Path(self.settings.get("model_path", "../ml/training/phase2/pilot_model.npz"))
         self.model_path = configured_model if configured_model.is_absolute() else self.application_dir / configured_model
         for path in (self.model_path,
                      self.project_dir / "hand_landmarker.task", self.project_dir / "pose_landmarker.task"):
             if not path.is_file():
                 raise FileNotFoundError(f"Required model/task file missing: {path}")
         sys.path.insert(0, str(self.application_dir))
+        sys.path.insert(0, str(self.application_dir.parent / "ml" / "isl_core"))
         from dual_isl_v1.pilot import PilotModel
         self.model = PilotModel(self.model_path)
         if tuple(self.model.labels) != tuple(self.settings["model_labels"]):

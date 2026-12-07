@@ -6,7 +6,7 @@ import numpy as np
 from .sentences import is_gloss
 
 
-MODEL_PATH = Path(__file__).resolve().parent.parent / 'phase2' / 'pilot_model.npz'
+MODEL_PATH = Path(__file__).resolve().parents[2] / 'training' / 'phase2' / 'pilot_model.npz'
 SCHEMA = 1
 STEPS = 16
 CHANNELS = 2 * 66

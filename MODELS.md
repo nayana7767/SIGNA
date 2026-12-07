@@ -4,7 +4,7 @@ This file records the model artifacts found during the Phase 0 audit. Files are 
 
 ## Active model
 
-`Application/phase2_daily_life/artifacts/expanded_pilot_model.npz` is the active 19-label model selected by `Application/models/model_selection.json` and `Application/web_app/settings.json`.
+`ml/training/phase2_daily_life/artifacts/expanded_pilot_model.npz` is the active 19-label model selected by `ml/models/model_selection.json` and `Application/web_app/settings.json`.
 
 SHA-256: `E9218DEC67A4338908EC0FA74E2A16C32CC0AC250C2EE31093FDA0672411BC4F`
 
@@ -14,9 +14,9 @@ The model labels are: `DRINK`, `EAT`, `FATHER`, `FOOD`, `GO`, `HELLO`, `HELP`, `
 
 | Current path | Role | SHA-256 |
 |---|---|---|
-| `Application/phase2_daily_life/artifacts/expanded_pilot_model.npz` | active production model | `E9218DEC67A4338908EC0FA74E2A16C32CC0AC250C2EE31093FDA0672411BC4F` |
-| `Application/phase2/pilot_model.npz` | original pilot | `7D50BFCAA25E2061E955F308E49B3AACE790A63F7727D5D801490D53EA46D3E4` |
-| `Application/models/candidate_expanded/model.npz` | research candidate; not approved | `71EEFD25F955563AA5FDCDF7FC802844E5CD31606F8E12E59A6A4C34758473B1` |
+| `ml/training/phase2_daily_life/artifacts/expanded_pilot_model.npz` | active production model | `E9218DEC67A4338908EC0FA74E2A16C32CC0AC250C2EE31093FDA0672411BC4F` |
+| `ml/training/phase2/pilot_model.npz` | original pilot | `7D50BFCAA25E2061E955F308E49B3AACE790A63F7727D5D801490D53EA46D3E4` |
+| `ml/models/candidate_expanded/model.npz` | research candidate; not approved | `71EEFD25F955563AA5FDCDF7FC802844E5CD31606F8E12E59A6A4C34758473B1` |
 | `Application/phase3_candidates/20261114/expanded_pilot_model.npz` | dated duplicate of active artifact | `E9218DEC67A4338908EC0FA74E2A16C32CC0AC250C2EE31093FDA0672411BC4F` |
 | `Application/phase3_candidates/20261115/training_runs/include_24class_candidate_20261115/candidate_model.npz` | research candidate | `F06244E3368C9A857FD0BC8946F46B211DD0EDAED7843C5507490994F6E179FF` |
 | `Application/phase3_candidates/20261115/training_runs/isl500_47label_candidate_20261115/candidate_model.npz` | research candidate | `B16AF3CA651BD2235390C92ABA140E794CE92720E61DC9F237D7AE86B8E23BE4` |

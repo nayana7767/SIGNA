@@ -10,10 +10,10 @@ import sys
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-APP = HERE.parent
-TARGET_SOURCE = APP / "phase3_candidates" / "20261116" / "coverage_100_report.csv"
-PRODUCTION_MODEL = APP / "phase2_daily_life" / "artifacts" / "expanded_pilot_model.npz"
-CANDIDATE_MODEL = APP / "phase3_candidates" / "20261116" / "training_runs" / "emergency_53label_raw_candidate_20261116" / "candidate_model.npz"
+APP = HERE.parents[1]
+TARGET_SOURCE = APP / "Application" / "phase3_candidates" / "20261116" / "coverage_100_report.csv"
+PRODUCTION_MODEL = APP / "ml" / "training" / "phase2_daily_life" / "artifacts" / "expanded_pilot_model.npz"
+CANDIDATE_MODEL = APP / "Application" / "phase3_candidates" / "20261116" / "training_runs" / "emergency_53label_raw_candidate_20261116" / "candidate_model.npz"
 
 
 def sha256(path: Path) -> str:
@@ -89,9 +89,9 @@ def main() -> None:
         samples.parent.mkdir(parents=True, exist_ok=True)
         sample_rows: list[dict[str, str]] = []
         sources = [
-            ("ISL500", APP / "phase2_daily_life" / "data" / "manifest.json", "phase2_daily_life/data", "clips", "ISL500"),
-            ("AMRITA_SLR", APP / "phase3_candidates" / "20261116" / "training_runs" / "amrita_52label_candidate_20261116" / "data" / "manifest.json", "phase3_candidates/20261116/training_runs/amrita_52label_candidate_20261116/data", "clips", "AMRITA_SLR"),
-            ("EMERGENCY_ISL", APP / "phase3_candidates" / "20261116" / "training_runs" / "emergency_53label_raw_candidate_20261116" / "data" / "manifest.json", "phase3_candidates/20261116/training_runs/emergency_53label_raw_candidate_20261116/data", "clips", "EMERGENCY_ISL"),
+            ("ISL500", APP / "ml" / "training" / "phase2_daily_life" / "data" / "manifest.json", "ml/training/phase2_daily_life/data", "clips", "ISL500"),
+            ("AMRITA_SLR", APP / "Application" / "phase3_candidates" / "20261116" / "training_runs" / "amrita_52label_candidate_20261116" / "data" / "manifest.json", "Application/phase3_candidates/20261116/training_runs/amrita_52label_candidate_20261116/data", "clips", "AMRITA_SLR"),
+            ("EMERGENCY_ISL", APP / "Application" / "phase3_candidates" / "20261116" / "training_runs" / "emergency_53label_raw_candidate_20261116" / "data" / "manifest.json", "Application/phase3_candidates/20261116/training_runs/emergency_53label_raw_candidate_20261116/data", "clips", "EMERGENCY_ISL"),
         ]
         for prefix, manifest_path, relative_base, collection, source_value in sources:
             if not manifest_path.is_file():
@@ -102,16 +102,16 @@ def main() -> None:
                 if not (APP / Path(relative_file)).is_file():
                     continue
                 sample_rows.append({"sample_id": f"{prefix}_{index:04d}", "label": str(clip.get("gloss", "")).upper(), "signer_id": str(clip.get("signer", "")), "source": source_value, "file_path": relative_file, "modality": "word_video", "annotation_status": "PENDING", "consent_status": "UNKNOWN", "temporal_status": "PENDING"})
-        dictionary_manifest = APP / "phase3_candidates" / "20261116" / "source_data" / "candidate_dictionary_word_clips" / "download_manifest.csv"
+        dictionary_manifest = APP / "Application" / "phase3_candidates" / "20261116" / "source_data" / "candidate_dictionary_word_clips" / "download_manifest.csv"
         if dictionary_manifest.is_file():
             with dictionary_manifest.open(encoding="utf-8-sig", newline="") as stream:
                 for index, clip in enumerate(csv.DictReader(stream), 1):
-                    relative_file = (Path("phase3_candidates/20261116/source_data/candidate_dictionary_word_clips") / clip["file"]).as_posix()
+                    relative_file = (Path("Application/phase3_candidates/20261116/source_data/candidate_dictionary_word_clips") / clip["file"]).as_posix()
                     if (APP / Path(relative_file)).is_file():
                         sample_rows.append({"sample_id": f"ISLRTC_DICT_{index:03d}", "label": clip["label"].upper(), "signer_id": "", "source": "ISLRTC_DICTIONARY", "file_path": relative_file, "modality": "word_video", "annotation_status": "PENDING", "consent_status": "UNKNOWN", "temporal_status": "PENDING"})
-        csltr_root = APP / "phase3_candidates" / "20261116" / "source_data" / "isl_csltr_v1"
+        csltr_root = APP / "Application" / "phase3_candidates" / "20261116" / "source_data" / "isl_csltr_v1"
         coverage_csv = csltr_root / "word_image_coverage_100.csv"
-        archive_relative = "phase3_candidates/20261116/source_data/isl_csltr_v1/ISL_CSLRT_Corpus.zip"
+        archive_relative = "Application/phase3_candidates/20261116/source_data/isl_csltr_v1/ISL_CSLRT_Corpus.zip"
         if coverage_csv.is_file():
             with coverage_csv.open(encoding="utf-8-sig", newline="") as stream:
                 for entry in csv.DictReader(stream):
@@ -125,9 +125,9 @@ def main() -> None:
         with samples.open(encoding="utf-8-sig", newline="") as stream:
             existing = list(csv.DictReader(stream))
         existing_ids = {row.get("sample_id", "") for row in existing}
-        csltr_root = APP / "phase3_candidates" / "20261116" / "source_data" / "isl_csltr_v1"
+        csltr_root = APP / "Application" / "phase3_candidates" / "20261116" / "source_data" / "isl_csltr_v1"
         coverage_csv = csltr_root / "word_image_coverage_100.csv"
-        archive_relative = "phase3_candidates/20261116/source_data/isl_csltr_v1/ISL_CSLRT_Corpus.zip"
+        archive_relative = "Application/phase3_candidates/20261116/source_data/isl_csltr_v1/ISL_CSLRT_Corpus.zip"
         additions = []
         if coverage_csv.is_file():
             with coverage_csv.open(encoding="utf-8-sig", newline="") as stream:

@@ -5,10 +5,13 @@ import os
 import subprocess
 import unittest
 
-APP = Path(__file__).resolve().parents[3] / 'Application'
+REPO = Path(__file__).resolve().parents[3]
+APP = REPO / 'Application'
+ML_ROOT = REPO / 'ml' / 'isl_core'
 WEB_APP = APP / "web_app"
 sys.path.insert(0, str(WEB_APP))
 sys.path.insert(0, str(APP))
+sys.path.insert(0, str(ML_ROOT))
 
 from run_webapp import (LiveRecognizer, PredictionStabilizer, SETTINGS,
                         available_speech_models, probe_camera_status,

@@ -44,7 +44,7 @@
     "YES",
     "YOU"
   ],
-  "model_path": "phase2_daily_life/artifacts/expanded_pilot_model.npz",
+  "model_path": "../ml/training/phase2_daily_life/artifacts/expanded_pilot_model.npz",
   "camera_source": "mjpeg",
   "capture_cooldown_seconds": 0.75
 }
