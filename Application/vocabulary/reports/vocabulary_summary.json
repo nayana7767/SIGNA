@@ -1,0 +1,22 @@
+{
+  "project": "SIGNA",
+  "registered_labels": 100,
+  "manifest_sample_rows": 932,
+  "samples_with_audit_issues": 932,
+  "audit_issue_count": 932,
+  "valid_sequence_samples": 0,
+  "labels_with_training_candidates": 0,
+  "labels_with_no_training_samples": 57,
+  "labels_pending_review": 43,
+  "ready_for_training": 0,
+  "note": "No label is marked ready for training. A sample is sequence-usable only with a readable word-level video, approved annotation, confirmed consent, verified timing, and known signer; final human quality approval is still required.",
+  "supported_source_sample_rows": 285,
+  "unsupported_source_sample_rows": 647,
+  "sample_rows_by_source": {
+    "AMRITA_SLR": 96,
+    "EMERGENCY_ISL": 258,
+    "ISL500": 285,
+    "ISLRTC_DICTIONARY": 8,
+    "ISL_CSLTR": 285
+  }
+}

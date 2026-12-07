@@ -1,0 +1,3392 @@
+{
+  "run": "ISL500 42-label hand-only experimental candidate",
+  "created_utc": "2026-11-15T13:10:04.213498+00:00",
+  "dataset": "ISL500/ISL-DATA repository revision bf1fc5a65ce5ccccdd25eba01f55558db2ccbf32",
+  "target_labels": [
+    "GO",
+    "HELLO",
+    "I",
+    "SCHOOL",
+    "THANK_YOU",
+    "TOMORROW",
+    "WHERE",
+    "YOU",
+    "DRINK",
+    "EAT",
+    "FOOD",
+    "WATER",
+    "HELP",
+    "MOTHER",
+    "FATHER",
+    "YES",
+    "NO",
+    "MEDICINE",
+    "PAIN",
+    "PLEASE",
+    "WAIT",
+    "SIT",
+    "THIRSTY",
+    "BATHROOM",
+    "HOT",
+    "COLD",
+    "DOCTOR",
+    "BUS",
+    "ROAD",
+    "BANK",
+    "PRICE",
+    "POLICE",
+    "FIRE",
+    "OPEN",
+    "CLOSE",
+    "TODAY",
+    "YESTERDAY",
+    "MORNING",
+    "NIGHT",
+    "WORK",
+    "FAMILY",
+    "FRIEND"
+  ],
+  "target_count": 100,
+  "available_labels": 42,
+  "unavailable_target_labels": 58,
+  "feature_schema": "Each 30-frame window is pooled into 4 temporal bins x (left mask + 21 XYZ + right mask + 21 XYZ) = 512; H5 source slots were unlabeled and hand-order swap augmentation/ensemble was used",
+  "split_signers": {
+    "train": [
+      "User001",
+      "User002",
+      "User003",
+      "User004",
+      "User005",
+      "User006",
+      "User007",
+      "User008",
+      "User009",
+      "User010"
+    ],
+    "validation": [
+      "User011",
+      "User012"
+    ],
+    "test": [
+      "User013",
+      "User014",
+      "User015"
+    ]
+  },
+  "clips_by_split": {
+    "train": 420,
+    "validation": 84,
+    "test": 126
+  },
+  "windows_per_train_clip": "up to 3 evenly spaced 30-frame windows, then both hand-slot orders",
+  "model": "sklearn StandardScaler + LinearSVC",
+  "hyperparameter_selection": {
+    "C_candidates": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "selected_C": 0.1,
+    "validation_order_ensemble": {
+      "clips": 84,
+      "correct": 2,
+      "accuracy": 0.023809523809523808,
+      "macro_f1": 0.023809523809523808,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "GO",
+          "predicted": "FIRE"
+        },
+        {
+          "signer": "User012",
+          "expected": "GO",
+          "predicted": "MOTHER"
+        },
+        {
+          "signer": "User011",
+          "expected": "HELLO",
+          "predicted": "FATHER"
+        },
+        {
+          "signer": "User012",
+          "expected": "HELLO",
+          "predicted": "FATHER"
+        },
+        {
+          "signer": "User011",
+          "expected": "I",
+          "predicted": "TOMORROW"
+        },
+        {
+          "signer": "User012",
+          "expected": "I",
+          "predicted": "TOMORROW"
+        },
+        {
+          "signer": "User011",
+          "expected": "SCHOOL",
+          "predicted": "BANK"
+        },
+        {
+          "signer": "User012",
+          "expected": "SCHOOL",
+          "predicted": "BANK"
+        },
+        {
+          "signer": "User011",
+          "expected": "THANK_YOU",
+          "predicted": "POLICE"
+        },
+        {
+          "signer": "User012",
+          "expected": "THANK_YOU",
+          "predicted": "BANK"
+        },
+        {
+          "signer": "User011",
+          "expected": "TOMORROW",
+          "predicted": "BUS"
+        },
+        {
+          "signer": "User012",
+          "expected": "TOMORROW",
+          "predicted": "CLOSE"
+        },
+        {
+          "signer": "User011",
+          "expected": "WHERE",
+          "predicted": "MORNING"
+        },
+        {
+          "signer": "User012",
+          "expected": "WHERE",
+          "predicted": "MORNING"
+        },
+        {
+          "signer": "User011",
+          "expected": "YOU",
+          "predicted": "FRIEND"
+        },
+        {
+          "signer": "User012",
+          "expected": "YOU",
+          "predicted": "FRIEND"
+        },
+        {
+          "signer": "User011",
+          "expected": "DRINK",
+          "predicted": "WHERE"
+        },
+        {
+          "signer": "User012",
+          "expected": "DRINK",
+          "predicted": "WATER"
+        },
+        {
+          "signer": "User011",
+          "expected": "EAT",
+          "predicted": "PAIN"
+        },
+        {
+          "signer": "User012",
+          "expected": "EAT",
+          "predicted": "WATER"
+        },
+        {
+          "signer": "User011",
+          "expected": "FOOD",
+          "predicted": "PAIN"
+        },
+        {
+          "signer": "User012",
+          "expected": "FOOD",
+          "predicted": "WATER"
+        },
+        {
+          "signer": "User011",
+          "expected": "WATER",
+          "predicted": "YESTERDAY"
+        },
+        {
+          "signer": "User012",
+          "expected": "WATER",
+          "predicted": "YESTERDAY"
+        },
+        {
+          "signer": "User011",
+          "expected": "HELP",
+          "predicted": "PRICE"
+        },
+        {
+          "signer": "User012",
+          "expected": "HELP",
+          "predicted": "YES"
+        },
+        {
+          "signer": "User011",
+          "expected": "MOTHER",
+          "predicted": "WAIT"
+        },
+        {
+          "signer": "User012",
+          "expected": "MOTHER",
+          "predicted": "WAIT"
+        },
+        {
+          "signer": "User011",
+          "expected": "FATHER",
+          "predicted": "WAIT"
+        },
+        {
+          "signer": "User012",
+          "expected": "FATHER",
+          "predicted": "WHERE"
+        },
+        {
+          "signer": "User011",
+          "expected": "YES",
+          "predicted": "WORK"
+        },
+        {
+          "signer": "User012",
+          "expected": "YES",
+          "predicted": "WORK"
+        },
+        {
+          "signer": "User011",
+          "expected": "NO",
+          "predicted": "WHERE"
+        },
+        {
+          "signer": "User012",
+          "expected": "NO",
+          "predicted": "THIRSTY"
+        },
+        {
+          "signer": "User011",
+          "expected": "MEDICINE",
+          "predicted": "PAIN"
+        },
+        {
+          "signer": "User012",
+          "expected": "MEDICINE",
+          "predicted": "PAIN"
+        },
+        {
+          "signer": "User011",
+          "expected": "PAIN",
+          "predicted": "HOT"
+        },
+        {
+          "signer": "User012",
+          "expected": "PAIN",
+          "predicted": "HOT"
+        },
+        {
+          "signer": "User011",
+          "expected": "PLEASE",
+          "predicted": "COLD"
+        },
+        {
+          "signer": "User012",
+          "expected": "PLEASE",
+          "predicted": "COLD"
+        },
+        {
+          "signer": "User011",
+          "expected": "WAIT",
+          "predicted": "TODAY"
+        },
+        {
+          "signer": "User012",
+          "expected": "WAIT",
+          "predicted": "WHERE"
+        },
+        {
+          "signer": "User011",
+          "expected": "SIT",
+          "predicted": "HELP"
+        },
+        {
+          "signer": "User012",
+          "expected": "SIT",
+          "predicted": "PRICE"
+        },
+        {
+          "signer": "User011",
+          "expected": "THIRSTY",
+          "predicted": "FIRE"
+        },
+        {
+          "signer": "User012",
+          "expected": "THIRSTY",
+          "predicted": "FIRE"
+        },
+        {
+          "signer": "User011",
+          "expected": "BATHROOM",
+          "predicted": "HELLO"
+        },
+        {
+          "signer": "User012",
+          "expected": "BATHROOM",
+          "predicted": "HELLO"
+        },
+        {
+          "signer": "User011",
+          "expected": "HOT",
+          "predicted": "NO"
+        },
+        {
+          "signer": "User012",
+          "expected": "HOT",
+          "predicted": "NO"
+        },
+        {
+          "signer": "User011",
+          "expected": "COLD",
+          "predicted": "THANK_YOU"
+        },
+        {
+          "signer": "User012",
+          "expected": "COLD",
+          "predicted": "THANK_YOU"
+        },
+        {
+          "signer": "User011",
+          "expected": "DOCTOR",
+          "predicted": "TOMORROW"
+        },
+        {
+          "signer": "User012",
+          "expected": "DOCTOR",
+          "predicted": "TOMORROW"
+        },
+        {
+          "signer": "User011",
+          "expected": "BUS",
+          "predicted": "I"
+        },
+        {
+          "signer": "User012",
+          "expected": "BUS",
+          "predicted": "I"
+        },
+        {
+          "signer": "User011",
+          "expected": "ROAD",
+          "predicted": "ROAD"
+        },
+        {
+          "signer": "User012",
+          "expected": "ROAD",
+          "predicted": "ROAD"
+        },
+        {
+          "signer": "User011",
+          "expected": "BANK",
+          "predicted": "YES"
+        },
+        {
+          "signer": "User012",
+          "expected": "BANK",
+          "predicted": "GO"
+        },
+        {
+          "signer": "User011",
+          "expected": "PRICE",
+          "predicted": "BUS"
+        },
+        {
+          "signer": "User012",
+          "expected": "PRICE",
+          "predicted": "FRIEND"
+        },
+        {
+          "signer": "User011",
+          "expected": "POLICE",
+          "predicted": "DOCTOR"
+        },
+        {
+          "signer": "User012",
+          "expected": "POLICE",
+          "predicted": "PRICE"
+        },
+        {
+          "signer": "User011",
+          "expected": "FIRE",
+          "predicted": "NO"
+        },
+        {
+          "signer": "User012",
+          "expected": "FIRE",
+          "predicted": "DRINK"
+        },
+        {
+          "signer": "User011",
+          "expected": "OPEN",
+          "predicted": "DRINK"
+        },
+        {
+          "signer": "User012",
+          "expected": "OPEN",
+          "predicted": "NO"
+        },
+        {
+          "signer": "User011",
+          "expected": "CLOSE",
+          "predicted": "SCHOOL"
+        },
+        {
+          "signer": "User012",
+          "expected": "CLOSE",
+          "predicted": "SCHOOL"
+        },
+        {
+          "signer": "User011",
+          "expected": "TODAY",
+          "predicted": "OPEN"
+        },
+        {
+          "signer": "User012",
+          "expected": "TODAY",
+          "predicted": "OPEN"
+        },
+        {
+          "signer": "User011",
+          "expected": "YESTERDAY",
+          "predicted": "FAMILY"
+        },
+        {
+          "signer": "User012",
+          "expected": "YESTERDAY",
+          "predicted": "FAMILY"
+        },
+        {
+          "signer": "User011",
+          "expected": "MORNING",
+          "predicted": "PLEASE"
+        },
+        {
+          "signer": "User012",
+          "expected": "MORNING",
+          "predicted": "PLEASE"
+        },
+        {
+          "signer": "User011",
+          "expected": "NIGHT",
+          "predicted": "SIT"
+        },
+        {
+          "signer": "User012",
+          "expected": "NIGHT",
+          "predicted": "COLD"
+        },
+        {
+          "signer": "User011",
+          "expected": "WORK",
+          "predicted": "NIGHT"
+        },
+        {
+          "signer": "User012",
+          "expected": "WORK",
+          "predicted": "NIGHT"
+        },
+        {
+          "signer": "User011",
+          "expected": "FAMILY",
+          "predicted": "DRINK"
+        },
+        {
+          "signer": "User012",
+          "expected": "FAMILY",
+          "predicted": "DRINK"
+        },
+        {
+          "signer": "User011",
+          "expected": "FRIEND",
+          "predicted": "HELP"
+        },
+        {
+          "signer": "User012",
+          "expected": "FRIEND",
+          "predicted": "HELP"
+        }
+      ]
+    },
+    "leaderboard": [
+      {
+        "C": 0.01,
+        "accuracy": 0.023809523809523808,
+        "macro_f1": 0.01904761904761905
+      },
+      {
+        "C": 0.1,
+        "accuracy": 0.023809523809523808,
+        "macro_f1": 0.023809523809523808
+      },
+      {
+        "C": 1.0,
+        "accuracy": 0.023809523809523808,
+        "macro_f1": 0.01904761904761905
+      }
+    ]
+  },
+  "test_order_ensemble": {
+    "clips": 126,
+    "correct": 3,
+    "accuracy": 0.023809523809523808,
+    "macro_f1": 0.020655534941249228,
+    "predictions": [
+      {
+        "signer": "User013",
+        "expected": "GO",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User014",
+        "expected": "GO",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User015",
+        "expected": "GO",
+        "predicted": "MOTHER"
+      },
+      {
+        "signer": "User013",
+        "expected": "HELLO",
+        "predicted": "FATHER"
+      },
+      {
+        "signer": "User014",
+        "expected": "HELLO",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User015",
+        "expected": "HELLO",
+        "predicted": "FATHER"
+      },
+      {
+        "signer": "User013",
+        "expected": "I",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User014",
+        "expected": "I",
+        "predicted": null
+      },
+      {
+        "signer": "User015",
+        "expected": "I",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User013",
+        "expected": "SCHOOL",
+        "predicted": "FOOD"
+      },
+      {
+        "signer": "User014",
+        "expected": "SCHOOL",
+        "predicted": "BANK"
+      },
+      {
+        "signer": "User015",
+        "expected": "SCHOOL",
+        "predicted": "POLICE"
+      },
+      {
+        "signer": "User013",
+        "expected": "THANK_YOU",
+        "predicted": "BANK"
+      },
+      {
+        "signer": "User014",
+        "expected": "THANK_YOU",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "THANK_YOU",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User013",
+        "expected": "TOMORROW",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User014",
+        "expected": "TOMORROW",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User015",
+        "expected": "TOMORROW",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User013",
+        "expected": "WHERE",
+        "predicted": "MORNING"
+      },
+      {
+        "signer": "User014",
+        "expected": "WHERE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "WHERE",
+        "predicted": "MORNING"
+      },
+      {
+        "signer": "User013",
+        "expected": "YOU",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User014",
+        "expected": "YOU",
+        "predicted": "EAT"
+      },
+      {
+        "signer": "User015",
+        "expected": "YOU",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User013",
+        "expected": "DRINK",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "expected": "DRINK",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User015",
+        "expected": "DRINK",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User013",
+        "expected": "EAT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User014",
+        "expected": "EAT",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User015",
+        "expected": "EAT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User013",
+        "expected": "FOOD",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User014",
+        "expected": "FOOD",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User015",
+        "expected": "FOOD",
+        "predicted": "COLD"
+      },
+      {
+        "signer": "User013",
+        "expected": "WATER",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "expected": "WATER",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "WATER",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "HELP",
+        "predicted": "YES"
+      },
+      {
+        "signer": "User014",
+        "expected": "HELP",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User015",
+        "expected": "HELP",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User013",
+        "expected": "MOTHER",
+        "predicted": "EAT"
+      },
+      {
+        "signer": "User014",
+        "expected": "MOTHER",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "MOTHER",
+        "predicted": "WAIT"
+      },
+      {
+        "signer": "User013",
+        "expected": "FATHER",
+        "predicted": "EAT"
+      },
+      {
+        "signer": "User014",
+        "expected": "FATHER",
+        "predicted": "HELLO"
+      },
+      {
+        "signer": "User015",
+        "expected": "FATHER",
+        "predicted": "WAIT"
+      },
+      {
+        "signer": "User013",
+        "expected": "YES",
+        "predicted": "WORK"
+      },
+      {
+        "signer": "User014",
+        "expected": "YES",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User015",
+        "expected": "YES",
+        "predicted": "WORK"
+      },
+      {
+        "signer": "User013",
+        "expected": "NO",
+        "predicted": "THIRSTY"
+      },
+      {
+        "signer": "User014",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "NO",
+        "predicted": "THIRSTY"
+      },
+      {
+        "signer": "User013",
+        "expected": "MEDICINE",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User014",
+        "expected": "MEDICINE",
+        "predicted": "HELP"
+      },
+      {
+        "signer": "User015",
+        "expected": "MEDICINE",
+        "predicted": "PAIN"
+      },
+      {
+        "signer": "User013",
+        "expected": "PAIN",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User014",
+        "expected": "PAIN",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "PAIN",
+        "predicted": "HOT"
+      },
+      {
+        "signer": "User013",
+        "expected": "PLEASE",
+        "predicted": "MORNING"
+      },
+      {
+        "signer": "User014",
+        "expected": "PLEASE",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "PLEASE",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "WAIT",
+        "predicted": "MOTHER"
+      },
+      {
+        "signer": "User014",
+        "expected": "WAIT",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User015",
+        "expected": "WAIT",
+        "predicted": "HOT"
+      },
+      {
+        "signer": "User013",
+        "expected": "SIT",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User014",
+        "expected": "SIT",
+        "predicted": "GO"
+      },
+      {
+        "signer": "User015",
+        "expected": "SIT",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User013",
+        "expected": "THIRSTY",
+        "predicted": "FIRE"
+      },
+      {
+        "signer": "User014",
+        "expected": "THIRSTY",
+        "predicted": "FAMILY"
+      },
+      {
+        "signer": "User015",
+        "expected": "THIRSTY",
+        "predicted": "FIRE"
+      },
+      {
+        "signer": "User013",
+        "expected": "BATHROOM",
+        "predicted": "HELLO"
+      },
+      {
+        "signer": "User014",
+        "expected": "BATHROOM",
+        "predicted": "HELLO"
+      },
+      {
+        "signer": "User015",
+        "expected": "BATHROOM",
+        "predicted": "NIGHT"
+      },
+      {
+        "signer": "User013",
+        "expected": "HOT",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User014",
+        "expected": "HOT",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "HOT",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User013",
+        "expected": "COLD",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User014",
+        "expected": "COLD",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User015",
+        "expected": "COLD",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User013",
+        "expected": "DOCTOR",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User014",
+        "expected": "DOCTOR",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "DOCTOR",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "BUS",
+        "predicted": "I"
+      },
+      {
+        "signer": "User014",
+        "expected": "BUS",
+        "predicted": "I"
+      },
+      {
+        "signer": "User015",
+        "expected": "BUS",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User013",
+        "expected": "ROAD",
+        "predicted": "GO"
+      },
+      {
+        "signer": "User014",
+        "expected": "ROAD",
+        "predicted": "ROAD"
+      },
+      {
+        "signer": "User015",
+        "expected": "ROAD",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User013",
+        "expected": "BANK",
+        "predicted": "YES"
+      },
+      {
+        "signer": "User014",
+        "expected": "BANK",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User015",
+        "expected": "BANK",
+        "predicted": "ROAD"
+      },
+      {
+        "signer": "User013",
+        "expected": "PRICE",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User014",
+        "expected": "PRICE",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User015",
+        "expected": "PRICE",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User013",
+        "expected": "POLICE",
+        "predicted": "WORK"
+      },
+      {
+        "signer": "User014",
+        "expected": "POLICE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "POLICE",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User013",
+        "expected": "FIRE",
+        "predicted": "FOOD"
+      },
+      {
+        "signer": "User014",
+        "expected": "FIRE",
+        "predicted": "FOOD"
+      },
+      {
+        "signer": "User015",
+        "expected": "FIRE",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User013",
+        "expected": "OPEN",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User014",
+        "expected": "OPEN",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User015",
+        "expected": "OPEN",
+        "predicted": "DRINK"
+      },
+      {
+        "signer": "User013",
+        "expected": "CLOSE",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User014",
+        "expected": "CLOSE",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User015",
+        "expected": "CLOSE",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User013",
+        "expected": "TODAY",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User014",
+        "expected": "TODAY",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "TODAY",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User013",
+        "expected": "YESTERDAY",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User014",
+        "expected": "YESTERDAY",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "YESTERDAY",
+        "predicted": "FAMILY"
+      },
+      {
+        "signer": "User013",
+        "expected": "MORNING",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User014",
+        "expected": "MORNING",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User015",
+        "expected": "MORNING",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User013",
+        "expected": "NIGHT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User014",
+        "expected": "NIGHT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User015",
+        "expected": "NIGHT",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "WORK",
+        "predicted": "NIGHT"
+      },
+      {
+        "signer": "User014",
+        "expected": "WORK",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "WORK",
+        "predicted": "NIGHT"
+      },
+      {
+        "signer": "User013",
+        "expected": "FAMILY",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "expected": "FAMILY",
+        "predicted": "DRINK"
+      },
+      {
+        "signer": "User015",
+        "expected": "FAMILY",
+        "predicted": "DRINK"
+      },
+      {
+        "signer": "User013",
+        "expected": "FRIEND",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User014",
+        "expected": "FRIEND",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User015",
+        "expected": "FRIEND",
+        "predicted": "HELP"
+      }
+    ]
+  },
+  "test_raw_slot_order": {
+    "clips": 126,
+    "correct": 3,
+    "accuracy": 0.023809523809523808,
+    "macro_f1": 0.020655534941249228,
+    "predictions": [
+      {
+        "signer": "User013",
+        "expected": "GO",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User014",
+        "expected": "GO",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User015",
+        "expected": "GO",
+        "predicted": "MOTHER"
+      },
+      {
+        "signer": "User013",
+        "expected": "HELLO",
+        "predicted": "FATHER"
+      },
+      {
+        "signer": "User014",
+        "expected": "HELLO",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User015",
+        "expected": "HELLO",
+        "predicted": "FATHER"
+      },
+      {
+        "signer": "User013",
+        "expected": "I",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User014",
+        "expected": "I",
+        "predicted": null
+      },
+      {
+        "signer": "User015",
+        "expected": "I",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User013",
+        "expected": "SCHOOL",
+        "predicted": "FOOD"
+      },
+      {
+        "signer": "User014",
+        "expected": "SCHOOL",
+        "predicted": "BANK"
+      },
+      {
+        "signer": "User015",
+        "expected": "SCHOOL",
+        "predicted": "POLICE"
+      },
+      {
+        "signer": "User013",
+        "expected": "THANK_YOU",
+        "predicted": "BANK"
+      },
+      {
+        "signer": "User014",
+        "expected": "THANK_YOU",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "THANK_YOU",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User013",
+        "expected": "TOMORROW",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User014",
+        "expected": "TOMORROW",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User015",
+        "expected": "TOMORROW",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User013",
+        "expected": "WHERE",
+        "predicted": "MORNING"
+      },
+      {
+        "signer": "User014",
+        "expected": "WHERE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "WHERE",
+        "predicted": "MORNING"
+      },
+      {
+        "signer": "User013",
+        "expected": "YOU",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User014",
+        "expected": "YOU",
+        "predicted": "EAT"
+      },
+      {
+        "signer": "User015",
+        "expected": "YOU",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User013",
+        "expected": "DRINK",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "expected": "DRINK",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User015",
+        "expected": "DRINK",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User013",
+        "expected": "EAT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User014",
+        "expected": "EAT",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User015",
+        "expected": "EAT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User013",
+        "expected": "FOOD",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User014",
+        "expected": "FOOD",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User015",
+        "expected": "FOOD",
+        "predicted": "COLD"
+      },
+      {
+        "signer": "User013",
+        "expected": "WATER",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "expected": "WATER",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "WATER",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "HELP",
+        "predicted": "YES"
+      },
+      {
+        "signer": "User014",
+        "expected": "HELP",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User015",
+        "expected": "HELP",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User013",
+        "expected": "MOTHER",
+        "predicted": "EAT"
+      },
+      {
+        "signer": "User014",
+        "expected": "MOTHER",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "MOTHER",
+        "predicted": "WAIT"
+      },
+      {
+        "signer": "User013",
+        "expected": "FATHER",
+        "predicted": "EAT"
+      },
+      {
+        "signer": "User014",
+        "expected": "FATHER",
+        "predicted": "HELLO"
+      },
+      {
+        "signer": "User015",
+        "expected": "FATHER",
+        "predicted": "WAIT"
+      },
+      {
+        "signer": "User013",
+        "expected": "YES",
+        "predicted": "WORK"
+      },
+      {
+        "signer": "User014",
+        "expected": "YES",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User015",
+        "expected": "YES",
+        "predicted": "WORK"
+      },
+      {
+        "signer": "User013",
+        "expected": "NO",
+        "predicted": "THIRSTY"
+      },
+      {
+        "signer": "User014",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "NO",
+        "predicted": "THIRSTY"
+      },
+      {
+        "signer": "User013",
+        "expected": "MEDICINE",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User014",
+        "expected": "MEDICINE",
+        "predicted": "HELP"
+      },
+      {
+        "signer": "User015",
+        "expected": "MEDICINE",
+        "predicted": "PAIN"
+      },
+      {
+        "signer": "User013",
+        "expected": "PAIN",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User014",
+        "expected": "PAIN",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "PAIN",
+        "predicted": "HOT"
+      },
+      {
+        "signer": "User013",
+        "expected": "PLEASE",
+        "predicted": "MORNING"
+      },
+      {
+        "signer": "User014",
+        "expected": "PLEASE",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "PLEASE",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "WAIT",
+        "predicted": "MOTHER"
+      },
+      {
+        "signer": "User014",
+        "expected": "WAIT",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User015",
+        "expected": "WAIT",
+        "predicted": "HOT"
+      },
+      {
+        "signer": "User013",
+        "expected": "SIT",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User014",
+        "expected": "SIT",
+        "predicted": "GO"
+      },
+      {
+        "signer": "User015",
+        "expected": "SIT",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User013",
+        "expected": "THIRSTY",
+        "predicted": "FIRE"
+      },
+      {
+        "signer": "User014",
+        "expected": "THIRSTY",
+        "predicted": "FAMILY"
+      },
+      {
+        "signer": "User015",
+        "expected": "THIRSTY",
+        "predicted": "FIRE"
+      },
+      {
+        "signer": "User013",
+        "expected": "BATHROOM",
+        "predicted": "HELLO"
+      },
+      {
+        "signer": "User014",
+        "expected": "BATHROOM",
+        "predicted": "HELLO"
+      },
+      {
+        "signer": "User015",
+        "expected": "BATHROOM",
+        "predicted": "NIGHT"
+      },
+      {
+        "signer": "User013",
+        "expected": "HOT",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User014",
+        "expected": "HOT",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "HOT",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User013",
+        "expected": "COLD",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User014",
+        "expected": "COLD",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User015",
+        "expected": "COLD",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User013",
+        "expected": "DOCTOR",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User014",
+        "expected": "DOCTOR",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "DOCTOR",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "BUS",
+        "predicted": "I"
+      },
+      {
+        "signer": "User014",
+        "expected": "BUS",
+        "predicted": "I"
+      },
+      {
+        "signer": "User015",
+        "expected": "BUS",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User013",
+        "expected": "ROAD",
+        "predicted": "GO"
+      },
+      {
+        "signer": "User014",
+        "expected": "ROAD",
+        "predicted": "ROAD"
+      },
+      {
+        "signer": "User015",
+        "expected": "ROAD",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User013",
+        "expected": "BANK",
+        "predicted": "YES"
+      },
+      {
+        "signer": "User014",
+        "expected": "BANK",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User015",
+        "expected": "BANK",
+        "predicted": "ROAD"
+      },
+      {
+        "signer": "User013",
+        "expected": "PRICE",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User014",
+        "expected": "PRICE",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User015",
+        "expected": "PRICE",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User013",
+        "expected": "POLICE",
+        "predicted": "WORK"
+      },
+      {
+        "signer": "User014",
+        "expected": "POLICE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "POLICE",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User013",
+        "expected": "FIRE",
+        "predicted": "FOOD"
+      },
+      {
+        "signer": "User014",
+        "expected": "FIRE",
+        "predicted": "FOOD"
+      },
+      {
+        "signer": "User015",
+        "expected": "FIRE",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User013",
+        "expected": "OPEN",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User014",
+        "expected": "OPEN",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User015",
+        "expected": "OPEN",
+        "predicted": "DRINK"
+      },
+      {
+        "signer": "User013",
+        "expected": "CLOSE",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User014",
+        "expected": "CLOSE",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User015",
+        "expected": "CLOSE",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User013",
+        "expected": "TODAY",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User014",
+        "expected": "TODAY",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "TODAY",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User013",
+        "expected": "YESTERDAY",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User014",
+        "expected": "YESTERDAY",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "YESTERDAY",
+        "predicted": "FAMILY"
+      },
+      {
+        "signer": "User013",
+        "expected": "MORNING",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User014",
+        "expected": "MORNING",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User015",
+        "expected": "MORNING",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User013",
+        "expected": "NIGHT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User014",
+        "expected": "NIGHT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User015",
+        "expected": "NIGHT",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "WORK",
+        "predicted": "NIGHT"
+      },
+      {
+        "signer": "User014",
+        "expected": "WORK",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "WORK",
+        "predicted": "NIGHT"
+      },
+      {
+        "signer": "User013",
+        "expected": "FAMILY",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "expected": "FAMILY",
+        "predicted": "DRINK"
+      },
+      {
+        "signer": "User015",
+        "expected": "FAMILY",
+        "predicted": "DRINK"
+      },
+      {
+        "signer": "User013",
+        "expected": "FRIEND",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User014",
+        "expected": "FRIEND",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User015",
+        "expected": "FRIEND",
+        "predicted": "HELP"
+      }
+    ]
+  },
+  "test_swapped_slot_order": {
+    "clips": 126,
+    "correct": 3,
+    "accuracy": 0.023809523809523808,
+    "macro_f1": 0.020655534941249228,
+    "predictions": [
+      {
+        "signer": "User013",
+        "expected": "GO",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User014",
+        "expected": "GO",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User015",
+        "expected": "GO",
+        "predicted": "MOTHER"
+      },
+      {
+        "signer": "User013",
+        "expected": "HELLO",
+        "predicted": "FATHER"
+      },
+      {
+        "signer": "User014",
+        "expected": "HELLO",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User015",
+        "expected": "HELLO",
+        "predicted": "FATHER"
+      },
+      {
+        "signer": "User013",
+        "expected": "I",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User014",
+        "expected": "I",
+        "predicted": null
+      },
+      {
+        "signer": "User015",
+        "expected": "I",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User013",
+        "expected": "SCHOOL",
+        "predicted": "FOOD"
+      },
+      {
+        "signer": "User014",
+        "expected": "SCHOOL",
+        "predicted": "BANK"
+      },
+      {
+        "signer": "User015",
+        "expected": "SCHOOL",
+        "predicted": "POLICE"
+      },
+      {
+        "signer": "User013",
+        "expected": "THANK_YOU",
+        "predicted": "BANK"
+      },
+      {
+        "signer": "User014",
+        "expected": "THANK_YOU",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "THANK_YOU",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User013",
+        "expected": "TOMORROW",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User014",
+        "expected": "TOMORROW",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User015",
+        "expected": "TOMORROW",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User013",
+        "expected": "WHERE",
+        "predicted": "MORNING"
+      },
+      {
+        "signer": "User014",
+        "expected": "WHERE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "WHERE",
+        "predicted": "MORNING"
+      },
+      {
+        "signer": "User013",
+        "expected": "YOU",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User014",
+        "expected": "YOU",
+        "predicted": "EAT"
+      },
+      {
+        "signer": "User015",
+        "expected": "YOU",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User013",
+        "expected": "DRINK",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "expected": "DRINK",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User015",
+        "expected": "DRINK",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User013",
+        "expected": "EAT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User014",
+        "expected": "EAT",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User015",
+        "expected": "EAT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User013",
+        "expected": "FOOD",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User014",
+        "expected": "FOOD",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User015",
+        "expected": "FOOD",
+        "predicted": "COLD"
+      },
+      {
+        "signer": "User013",
+        "expected": "WATER",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "expected": "WATER",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "WATER",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "HELP",
+        "predicted": "YES"
+      },
+      {
+        "signer": "User014",
+        "expected": "HELP",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User015",
+        "expected": "HELP",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User013",
+        "expected": "MOTHER",
+        "predicted": "EAT"
+      },
+      {
+        "signer": "User014",
+        "expected": "MOTHER",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "MOTHER",
+        "predicted": "WAIT"
+      },
+      {
+        "signer": "User013",
+        "expected": "FATHER",
+        "predicted": "EAT"
+      },
+      {
+        "signer": "User014",
+        "expected": "FATHER",
+        "predicted": "HELLO"
+      },
+      {
+        "signer": "User015",
+        "expected": "FATHER",
+        "predicted": "WAIT"
+      },
+      {
+        "signer": "User013",
+        "expected": "YES",
+        "predicted": "WORK"
+      },
+      {
+        "signer": "User014",
+        "expected": "YES",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User015",
+        "expected": "YES",
+        "predicted": "WORK"
+      },
+      {
+        "signer": "User013",
+        "expected": "NO",
+        "predicted": "THIRSTY"
+      },
+      {
+        "signer": "User014",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "NO",
+        "predicted": "THIRSTY"
+      },
+      {
+        "signer": "User013",
+        "expected": "MEDICINE",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User014",
+        "expected": "MEDICINE",
+        "predicted": "HELP"
+      },
+      {
+        "signer": "User015",
+        "expected": "MEDICINE",
+        "predicted": "PAIN"
+      },
+      {
+        "signer": "User013",
+        "expected": "PAIN",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User014",
+        "expected": "PAIN",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "PAIN",
+        "predicted": "HOT"
+      },
+      {
+        "signer": "User013",
+        "expected": "PLEASE",
+        "predicted": "MORNING"
+      },
+      {
+        "signer": "User014",
+        "expected": "PLEASE",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "PLEASE",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "WAIT",
+        "predicted": "MOTHER"
+      },
+      {
+        "signer": "User014",
+        "expected": "WAIT",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User015",
+        "expected": "WAIT",
+        "predicted": "HOT"
+      },
+      {
+        "signer": "User013",
+        "expected": "SIT",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User014",
+        "expected": "SIT",
+        "predicted": "GO"
+      },
+      {
+        "signer": "User015",
+        "expected": "SIT",
+        "predicted": "PRICE"
+      },
+      {
+        "signer": "User013",
+        "expected": "THIRSTY",
+        "predicted": "FIRE"
+      },
+      {
+        "signer": "User014",
+        "expected": "THIRSTY",
+        "predicted": "FAMILY"
+      },
+      {
+        "signer": "User015",
+        "expected": "THIRSTY",
+        "predicted": "FIRE"
+      },
+      {
+        "signer": "User013",
+        "expected": "BATHROOM",
+        "predicted": "HELLO"
+      },
+      {
+        "signer": "User014",
+        "expected": "BATHROOM",
+        "predicted": "HELLO"
+      },
+      {
+        "signer": "User015",
+        "expected": "BATHROOM",
+        "predicted": "NIGHT"
+      },
+      {
+        "signer": "User013",
+        "expected": "HOT",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User014",
+        "expected": "HOT",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User015",
+        "expected": "HOT",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User013",
+        "expected": "COLD",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User014",
+        "expected": "COLD",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User015",
+        "expected": "COLD",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "signer": "User013",
+        "expected": "DOCTOR",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User014",
+        "expected": "DOCTOR",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "DOCTOR",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "BUS",
+        "predicted": "I"
+      },
+      {
+        "signer": "User014",
+        "expected": "BUS",
+        "predicted": "I"
+      },
+      {
+        "signer": "User015",
+        "expected": "BUS",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User013",
+        "expected": "ROAD",
+        "predicted": "GO"
+      },
+      {
+        "signer": "User014",
+        "expected": "ROAD",
+        "predicted": "ROAD"
+      },
+      {
+        "signer": "User015",
+        "expected": "ROAD",
+        "predicted": "NO"
+      },
+      {
+        "signer": "User013",
+        "expected": "BANK",
+        "predicted": "YES"
+      },
+      {
+        "signer": "User014",
+        "expected": "BANK",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User015",
+        "expected": "BANK",
+        "predicted": "ROAD"
+      },
+      {
+        "signer": "User013",
+        "expected": "PRICE",
+        "predicted": "BUS"
+      },
+      {
+        "signer": "User014",
+        "expected": "PRICE",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User015",
+        "expected": "PRICE",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User013",
+        "expected": "POLICE",
+        "predicted": "WORK"
+      },
+      {
+        "signer": "User014",
+        "expected": "POLICE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "POLICE",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User013",
+        "expected": "FIRE",
+        "predicted": "FOOD"
+      },
+      {
+        "signer": "User014",
+        "expected": "FIRE",
+        "predicted": "FOOD"
+      },
+      {
+        "signer": "User015",
+        "expected": "FIRE",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User013",
+        "expected": "OPEN",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User014",
+        "expected": "OPEN",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User015",
+        "expected": "OPEN",
+        "predicted": "DRINK"
+      },
+      {
+        "signer": "User013",
+        "expected": "CLOSE",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User014",
+        "expected": "CLOSE",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User015",
+        "expected": "CLOSE",
+        "predicted": "SCHOOL"
+      },
+      {
+        "signer": "User013",
+        "expected": "TODAY",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User014",
+        "expected": "TODAY",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "TODAY",
+        "predicted": "OPEN"
+      },
+      {
+        "signer": "User013",
+        "expected": "YESTERDAY",
+        "predicted": "TOMORROW"
+      },
+      {
+        "signer": "User014",
+        "expected": "YESTERDAY",
+        "predicted": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "expected": "YESTERDAY",
+        "predicted": "FAMILY"
+      },
+      {
+        "signer": "User013",
+        "expected": "MORNING",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User014",
+        "expected": "MORNING",
+        "predicted": "BATHROOM"
+      },
+      {
+        "signer": "User015",
+        "expected": "MORNING",
+        "predicted": "PLEASE"
+      },
+      {
+        "signer": "User013",
+        "expected": "NIGHT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User014",
+        "expected": "NIGHT",
+        "predicted": "WATER"
+      },
+      {
+        "signer": "User015",
+        "expected": "NIGHT",
+        "predicted": null
+      },
+      {
+        "signer": "User013",
+        "expected": "WORK",
+        "predicted": "NIGHT"
+      },
+      {
+        "signer": "User014",
+        "expected": "WORK",
+        "predicted": "YESTERDAY"
+      },
+      {
+        "signer": "User015",
+        "expected": "WORK",
+        "predicted": "NIGHT"
+      },
+      {
+        "signer": "User013",
+        "expected": "FAMILY",
+        "predicted": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "expected": "FAMILY",
+        "predicted": "DRINK"
+      },
+      {
+        "signer": "User015",
+        "expected": "FAMILY",
+        "predicted": "DRINK"
+      },
+      {
+        "signer": "User013",
+        "expected": "FRIEND",
+        "predicted": "DOCTOR"
+      },
+      {
+        "signer": "User014",
+        "expected": "FRIEND",
+        "predicted": "FRIEND"
+      },
+      {
+        "signer": "User015",
+        "expected": "FRIEND",
+        "predicted": "HELP"
+      }
+    ]
+  },
+  "test_per_label": {
+    "GO": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "GO",
+          "predicted": "OPEN"
+        },
+        {
+          "signer": "User014",
+          "expected": "GO",
+          "predicted": "SCHOOL"
+        },
+        {
+          "signer": "User015",
+          "expected": "GO",
+          "predicted": "MOTHER"
+        }
+      ]
+    },
+    "HELLO": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "HELLO",
+          "predicted": "FATHER"
+        },
+        {
+          "signer": "User014",
+          "expected": "HELLO",
+          "predicted": "PLEASE"
+        },
+        {
+          "signer": "User015",
+          "expected": "HELLO",
+          "predicted": "FATHER"
+        }
+      ]
+    },
+    "I": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "I",
+          "predicted": "TOMORROW"
+        },
+        {
+          "signer": "User014",
+          "expected": "I",
+          "predicted": null
+        },
+        {
+          "signer": "User015",
+          "expected": "I",
+          "predicted": "TOMORROW"
+        }
+      ]
+    },
+    "SCHOOL": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "SCHOOL",
+          "predicted": "FOOD"
+        },
+        {
+          "signer": "User014",
+          "expected": "SCHOOL",
+          "predicted": "BANK"
+        },
+        {
+          "signer": "User015",
+          "expected": "SCHOOL",
+          "predicted": "POLICE"
+        }
+      ]
+    },
+    "THANK_YOU": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "THANK_YOU",
+          "predicted": "BANK"
+        },
+        {
+          "signer": "User014",
+          "expected": "THANK_YOU",
+          "predicted": "NO"
+        },
+        {
+          "signer": "User015",
+          "expected": "THANK_YOU",
+          "predicted": "PLEASE"
+        }
+      ]
+    },
+    "TOMORROW": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "TOMORROW",
+          "predicted": "BUS"
+        },
+        {
+          "signer": "User014",
+          "expected": "TOMORROW",
+          "predicted": "PRICE"
+        },
+        {
+          "signer": "User015",
+          "expected": "TOMORROW",
+          "predicted": "BUS"
+        }
+      ]
+    },
+    "WHERE": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "WHERE",
+          "predicted": "MORNING"
+        },
+        {
+          "signer": "User014",
+          "expected": "WHERE",
+          "predicted": "MEDICINE"
+        },
+        {
+          "signer": "User015",
+          "expected": "WHERE",
+          "predicted": "MORNING"
+        }
+      ]
+    },
+    "YOU": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "YOU",
+          "predicted": "OPEN"
+        },
+        {
+          "signer": "User014",
+          "expected": "YOU",
+          "predicted": "EAT"
+        },
+        {
+          "signer": "User015",
+          "expected": "YOU",
+          "predicted": "FRIEND"
+        }
+      ]
+    },
+    "DRINK": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "DRINK",
+          "predicted": "WHERE"
+        },
+        {
+          "signer": "User014",
+          "expected": "DRINK",
+          "predicted": "WHERE"
+        },
+        {
+          "signer": "User015",
+          "expected": "DRINK",
+          "predicted": "WHERE"
+        }
+      ]
+    },
+    "EAT": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "EAT",
+          "predicted": "WATER"
+        },
+        {
+          "signer": "User014",
+          "expected": "EAT",
+          "predicted": "DOCTOR"
+        },
+        {
+          "signer": "User015",
+          "expected": "EAT",
+          "predicted": "WATER"
+        }
+      ]
+    },
+    "FOOD": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "FOOD",
+          "predicted": "WATER"
+        },
+        {
+          "signer": "User014",
+          "expected": "FOOD",
+          "predicted": "DOCTOR"
+        },
+        {
+          "signer": "User015",
+          "expected": "FOOD",
+          "predicted": "COLD"
+        }
+      ]
+    },
+    "WATER": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "WATER",
+          "predicted": "WHERE"
+        },
+        {
+          "signer": "User014",
+          "expected": "WATER",
+          "predicted": "YESTERDAY"
+        },
+        {
+          "signer": "User015",
+          "expected": "WATER",
+          "predicted": null
+        }
+      ]
+    },
+    "HELP": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "HELP",
+          "predicted": "YES"
+        },
+        {
+          "signer": "User014",
+          "expected": "HELP",
+          "predicted": "PRICE"
+        },
+        {
+          "signer": "User015",
+          "expected": "HELP",
+          "predicted": "BUS"
+        }
+      ]
+    },
+    "MOTHER": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "MOTHER",
+          "predicted": "EAT"
+        },
+        {
+          "signer": "User014",
+          "expected": "MOTHER",
+          "predicted": "YESTERDAY"
+        },
+        {
+          "signer": "User015",
+          "expected": "MOTHER",
+          "predicted": "WAIT"
+        }
+      ]
+    },
+    "FATHER": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "FATHER",
+          "predicted": "EAT"
+        },
+        {
+          "signer": "User014",
+          "expected": "FATHER",
+          "predicted": "HELLO"
+        },
+        {
+          "signer": "User015",
+          "expected": "FATHER",
+          "predicted": "WAIT"
+        }
+      ]
+    },
+    "YES": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "YES",
+          "predicted": "WORK"
+        },
+        {
+          "signer": "User014",
+          "expected": "YES",
+          "predicted": "THANK_YOU"
+        },
+        {
+          "signer": "User015",
+          "expected": "YES",
+          "predicted": "WORK"
+        }
+      ]
+    },
+    "NO": {
+      "correct": 1,
+      "clips": 3,
+      "accuracy": 0.3333333333333333,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "NO",
+          "predicted": "THIRSTY"
+        },
+        {
+          "signer": "User014",
+          "expected": "NO",
+          "predicted": "NO"
+        },
+        {
+          "signer": "User015",
+          "expected": "NO",
+          "predicted": "THIRSTY"
+        }
+      ]
+    },
+    "MEDICINE": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "MEDICINE",
+          "predicted": "BUS"
+        },
+        {
+          "signer": "User014",
+          "expected": "MEDICINE",
+          "predicted": "HELP"
+        },
+        {
+          "signer": "User015",
+          "expected": "MEDICINE",
+          "predicted": "PAIN"
+        }
+      ]
+    },
+    "PAIN": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "PAIN",
+          "predicted": "PLEASE"
+        },
+        {
+          "signer": "User014",
+          "expected": "PAIN",
+          "predicted": "NO"
+        },
+        {
+          "signer": "User015",
+          "expected": "PAIN",
+          "predicted": "HOT"
+        }
+      ]
+    },
+    "PLEASE": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "PLEASE",
+          "predicted": "MORNING"
+        },
+        {
+          "signer": "User014",
+          "expected": "PLEASE",
+          "predicted": "NO"
+        },
+        {
+          "signer": "User015",
+          "expected": "PLEASE",
+          "predicted": null
+        }
+      ]
+    },
+    "WAIT": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "WAIT",
+          "predicted": "MOTHER"
+        },
+        {
+          "signer": "User014",
+          "expected": "WAIT",
+          "predicted": "BATHROOM"
+        },
+        {
+          "signer": "User015",
+          "expected": "WAIT",
+          "predicted": "HOT"
+        }
+      ]
+    },
+    "SIT": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "SIT",
+          "predicted": "PRICE"
+        },
+        {
+          "signer": "User014",
+          "expected": "SIT",
+          "predicted": "GO"
+        },
+        {
+          "signer": "User015",
+          "expected": "SIT",
+          "predicted": "PRICE"
+        }
+      ]
+    },
+    "THIRSTY": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "THIRSTY",
+          "predicted": "FIRE"
+        },
+        {
+          "signer": "User014",
+          "expected": "THIRSTY",
+          "predicted": "FAMILY"
+        },
+        {
+          "signer": "User015",
+          "expected": "THIRSTY",
+          "predicted": "FIRE"
+        }
+      ]
+    },
+    "BATHROOM": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "BATHROOM",
+          "predicted": "HELLO"
+        },
+        {
+          "signer": "User014",
+          "expected": "BATHROOM",
+          "predicted": "HELLO"
+        },
+        {
+          "signer": "User015",
+          "expected": "BATHROOM",
+          "predicted": "NIGHT"
+        }
+      ]
+    },
+    "HOT": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "HOT",
+          "predicted": "NO"
+        },
+        {
+          "signer": "User014",
+          "expected": "HOT",
+          "predicted": "NO"
+        },
+        {
+          "signer": "User015",
+          "expected": "HOT",
+          "predicted": "NO"
+        }
+      ]
+    },
+    "COLD": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "COLD",
+          "predicted": "THANK_YOU"
+        },
+        {
+          "signer": "User014",
+          "expected": "COLD",
+          "predicted": "THANK_YOU"
+        },
+        {
+          "signer": "User015",
+          "expected": "COLD",
+          "predicted": "THANK_YOU"
+        }
+      ]
+    },
+    "DOCTOR": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "DOCTOR",
+          "predicted": "TOMORROW"
+        },
+        {
+          "signer": "User014",
+          "expected": "DOCTOR",
+          "predicted": "MEDICINE"
+        },
+        {
+          "signer": "User015",
+          "expected": "DOCTOR",
+          "predicted": null
+        }
+      ]
+    },
+    "BUS": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "BUS",
+          "predicted": "I"
+        },
+        {
+          "signer": "User014",
+          "expected": "BUS",
+          "predicted": "I"
+        },
+        {
+          "signer": "User015",
+          "expected": "BUS",
+          "predicted": "WHERE"
+        }
+      ]
+    },
+    "ROAD": {
+      "correct": 1,
+      "clips": 3,
+      "accuracy": 0.3333333333333333,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "ROAD",
+          "predicted": "GO"
+        },
+        {
+          "signer": "User014",
+          "expected": "ROAD",
+          "predicted": "ROAD"
+        },
+        {
+          "signer": "User015",
+          "expected": "ROAD",
+          "predicted": "NO"
+        }
+      ]
+    },
+    "BANK": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "BANK",
+          "predicted": "YES"
+        },
+        {
+          "signer": "User014",
+          "expected": "BANK",
+          "predicted": "DOCTOR"
+        },
+        {
+          "signer": "User015",
+          "expected": "BANK",
+          "predicted": "ROAD"
+        }
+      ]
+    },
+    "PRICE": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "PRICE",
+          "predicted": "BUS"
+        },
+        {
+          "signer": "User014",
+          "expected": "PRICE",
+          "predicted": "FRIEND"
+        },
+        {
+          "signer": "User015",
+          "expected": "PRICE",
+          "predicted": "FRIEND"
+        }
+      ]
+    },
+    "POLICE": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "POLICE",
+          "predicted": "WORK"
+        },
+        {
+          "signer": "User014",
+          "expected": "POLICE",
+          "predicted": "MEDICINE"
+        },
+        {
+          "signer": "User015",
+          "expected": "POLICE",
+          "predicted": "DOCTOR"
+        }
+      ]
+    },
+    "FIRE": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "FIRE",
+          "predicted": "FOOD"
+        },
+        {
+          "signer": "User014",
+          "expected": "FIRE",
+          "predicted": "FOOD"
+        },
+        {
+          "signer": "User015",
+          "expected": "FIRE",
+          "predicted": "BATHROOM"
+        }
+      ]
+    },
+    "OPEN": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "OPEN",
+          "predicted": "BATHROOM"
+        },
+        {
+          "signer": "User014",
+          "expected": "OPEN",
+          "predicted": "BATHROOM"
+        },
+        {
+          "signer": "User015",
+          "expected": "OPEN",
+          "predicted": "DRINK"
+        }
+      ]
+    },
+    "CLOSE": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "CLOSE",
+          "predicted": "SCHOOL"
+        },
+        {
+          "signer": "User014",
+          "expected": "CLOSE",
+          "predicted": "SCHOOL"
+        },
+        {
+          "signer": "User015",
+          "expected": "CLOSE",
+          "predicted": "SCHOOL"
+        }
+      ]
+    },
+    "TODAY": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "TODAY",
+          "predicted": "OPEN"
+        },
+        {
+          "signer": "User014",
+          "expected": "TODAY",
+          "predicted": "YESTERDAY"
+        },
+        {
+          "signer": "User015",
+          "expected": "TODAY",
+          "predicted": "OPEN"
+        }
+      ]
+    },
+    "YESTERDAY": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "YESTERDAY",
+          "predicted": "TOMORROW"
+        },
+        {
+          "signer": "User014",
+          "expected": "YESTERDAY",
+          "predicted": "MEDICINE"
+        },
+        {
+          "signer": "User015",
+          "expected": "YESTERDAY",
+          "predicted": "FAMILY"
+        }
+      ]
+    },
+    "MORNING": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "MORNING",
+          "predicted": "PLEASE"
+        },
+        {
+          "signer": "User014",
+          "expected": "MORNING",
+          "predicted": "BATHROOM"
+        },
+        {
+          "signer": "User015",
+          "expected": "MORNING",
+          "predicted": "PLEASE"
+        }
+      ]
+    },
+    "NIGHT": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "NIGHT",
+          "predicted": "WATER"
+        },
+        {
+          "signer": "User014",
+          "expected": "NIGHT",
+          "predicted": "WATER"
+        },
+        {
+          "signer": "User015",
+          "expected": "NIGHT",
+          "predicted": null
+        }
+      ]
+    },
+    "WORK": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "WORK",
+          "predicted": "NIGHT"
+        },
+        {
+          "signer": "User014",
+          "expected": "WORK",
+          "predicted": "YESTERDAY"
+        },
+        {
+          "signer": "User015",
+          "expected": "WORK",
+          "predicted": "NIGHT"
+        }
+      ]
+    },
+    "FAMILY": {
+      "correct": 0,
+      "clips": 3,
+      "accuracy": 0.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "FAMILY",
+          "predicted": "WHERE"
+        },
+        {
+          "signer": "User014",
+          "expected": "FAMILY",
+          "predicted": "DRINK"
+        },
+        {
+          "signer": "User015",
+          "expected": "FAMILY",
+          "predicted": "DRINK"
+        }
+      ]
+    },
+    "FRIEND": {
+      "correct": 1,
+      "clips": 3,
+      "accuracy": 0.3333333333333333,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "FRIEND",
+          "predicted": "DOCTOR"
+        },
+        {
+          "signer": "User014",
+          "expected": "FRIEND",
+          "predicted": "FRIEND"
+        },
+        {
+          "signer": "User015",
+          "expected": "FRIEND",
+          "predicted": "HELP"
+        }
+      ]
+    }
+  },
+  "source_data_integrity": "All selected H5 files passed inventory size and SHA-256 checks before training.",
+  "limitations": [
+    "This is a hand-only offline candidate; it does not reproduce active PilotModel shoulder-relative pose features.",
+    "The 100 target vocabulary has 58 labels without exact ISL500 examples.",
+    "The 42 exact filename mappings have not been reviewed by an ISL-fluent signer.",
+    "The held-out test uses only three unseen source signers per label and is not live-webcam accuracy.",
+    "Raw landmark files do not contain handedness; reported main metrics average predictions over both hand orders.",
+    "The app uses an optional TensorFlow word runtime; this sklearn artifact is not wired into the app."
+  ],
+  "environment": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1"
+  },
+  "model_sha256": "ad272d72146890908f486aab273a4eece92821d26fa9cdf71ab7036d34e453c8",
+  "labels_sha256": "65d740f102b66a97b9be70dd44eb07ee71c2ccce702d31112f1aaadd787b9af0"
+}

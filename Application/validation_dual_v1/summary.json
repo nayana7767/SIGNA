@@ -1,0 +1,108 @@
+{
+  "live_pipeline_run3.jsonl": {
+    "last": {
+      "elapsed_seconds": 88.1869999999999,
+      "frames": 1428,
+      "age_ready": true,
+      "age_locked": true,
+      "age": 19.85468101501465,
+      "age_samples": 2,
+      "age_status": "LOCKED",
+      "hand_frames": 219,
+      "pose_frames": 476,
+      "inference_calls": 69,
+      "model_error": null,
+      "committed_text": "",
+      "paused": false
+    },
+    "max_hands": 1,
+    "static_samples": 4,
+    "lstm_samples": 3,
+    "max_temporal_frames": 30,
+    "max_lstm_confidence": 0.7069045901298523,
+    "median_last_inference_ms": 5.1223999998910585,
+    "camera_failures": 0,
+    "decode_errors": 0
+  },
+  "live_ui.jsonl": {
+    "last": {
+      "elapsed_seconds": 159.42199999999957,
+      "frames": 1089,
+      "age_ready": true,
+      "age_locked": true,
+      "age": 19.06874656677246,
+      "age_samples": 2,
+      "age_status": "LOCKED",
+      "hand_frames": 128,
+      "pose_frames": 362,
+      "inference_calls": 5,
+      "model_error": null,
+      "committed_text": "",
+      "paused": false
+    },
+    "max_hands": 2,
+    "static_samples": 0,
+    "lstm_samples": 0,
+    "max_temporal_frames": 1,
+    "max_lstm_confidence": null,
+    "median_last_inference_ms": 5.667600000379025,
+    "camera_failures": 0,
+    "decode_errors": 0
+  },
+  "ui_controls.jsonl": {
+    "last": {
+      "elapsed_seconds": 189.54700000000048,
+      "frames": 2172,
+      "age_ready": false,
+      "age_locked": true,
+      "age": null,
+      "age_samples": 0,
+      "age_status": "DISABLED",
+      "hand_frames": 1886,
+      "pose_frames": 502,
+      "inference_calls": 282,
+      "model_error": null,
+      "committed_text": "Bt",
+      "paused": true
+    },
+    "max_hands": 2,
+    "static_samples": 35,
+    "lstm_samples": 30,
+    "max_temporal_frames": 30,
+    "max_lstm_confidence": 0.9999940395355225,
+    "median_last_inference_ms": 145.0955000000249,
+    "camera_failures": 0,
+    "decode_errors": 0,
+    "text_changes": [
+      {
+        "elapsed_seconds": 9.594000000000051,
+        "text": "",
+        "paused": false
+      },
+      {
+        "elapsed_seconds": 19.686999999999898,
+        "text": "B",
+        "paused": false
+      },
+      {
+        "elapsed_seconds": 54.14000000000033,
+        "text": "Bt",
+        "paused": true
+      },
+      {
+        "elapsed_seconds": 82.42200000000048,
+        "text": "Bt ",
+        "paused": true
+      },
+      {
+        "elapsed_seconds": 95.64000000000033,
+        "text": "Bt",
+        "paused": true
+      }
+    ]
+  },
+  "preservation": {
+    "all_originals_unchanged": true,
+    "files_checked": 16
+  }
+}

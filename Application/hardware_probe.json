@@ -1,0 +1,48 @@
+[
+  {
+    "url": "http://192.168.18.133/stream",
+    "frame_received": true,
+    "elapsed_seconds": 0.45299999999997453,
+    "connections": 1,
+    "failures": 0,
+    "received": 1,
+    "decoded": 1,
+    "decode_errors": 0,
+    "overwritten": 0,
+    "coalesced_skipped": 0,
+    "stale_rejected": 0,
+    "state": "streaming",
+    "epoch": 1,
+    "content_type": "multipart/x-mixed-replace; boundary=frame",
+    "last_error": null,
+    "receive_fps": 0.0,
+    "decode_fps": 0.0,
+    "receiver_frame_age_ms": 0.0,
+    "decode_ms": 0.0,
+    "resolution": [
+      640,
+      480
+    ]
+  },
+  {
+    "url": "http://192.168.18.133:81/stream",
+    "frame_received": false,
+    "elapsed_seconds": 2.5149999999998727,
+    "connections": 0,
+    "failures": 2,
+    "received": 0,
+    "decoded": 0,
+    "decode_errors": 0,
+    "overwritten": 0,
+    "coalesced_skipped": 0,
+    "stale_rejected": 0,
+    "state": "reconnecting",
+    "epoch": 0,
+    "content_type": null,
+    "last_error": "ConnectTimeout: HTTPConnectionPool(host='192.168.18.133', port=81): Max retries exceeded with url: /stream (Caused by ConnectTimeoutError(<HTTPConnection(host='192.168.18.133', port=81) at 0x26de9517490>, 'Connection to 192.168.18.133 timed out. (connect timeout=1)'))",
+    "receive_fps": 0.0,
+    "decode_fps": 0.0,
+    "receiver_frame_age_ms": null,
+    "decode_ms": null
+  }
+]

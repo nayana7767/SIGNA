@@ -1,0 +1,256 @@
+{
+  "method": "top-two raw score margin; reject below validation-selected threshold",
+  "threshold": 2.2518692016601562,
+  "validation_known_acceptance": 0.8333333333333334,
+  "validation_oov_rejection": 0.5,
+  "validation_known_count": 84,
+  "validation_oov_count": 20,
+  "test_known_count": 125,
+  "test_known_coverage": 0.712,
+  "test_known_selective_accuracy": 0.898876404494382,
+  "test_oov_count": 30,
+  "test_oov_rejection": 0.5333333333333333,
+  "test_oov_predictions": [
+    {
+      "sample_id": "OOV:bbb572551497bfb9",
+      "label": "ANT",
+      "signer_id": "User013",
+      "top1": "TODAY",
+      "margin": 3.4952335357666016,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:927201142f1628dd",
+      "label": "BALLET",
+      "signer_id": "User013",
+      "top1": "WHERE",
+      "margin": 5.097869873046875,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:567591848cdcbf12",
+      "label": "CAGE",
+      "signer_id": "User013",
+      "top1": "FIRE",
+      "margin": 1.3846406936645508,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:2b3d1adcf95c4824",
+      "label": "CANDY",
+      "signer_id": "User013",
+      "top1": "MEDICINE",
+      "margin": 1.9731121063232422,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:33ef7e6ff99a82bd",
+      "label": "CAT",
+      "signer_id": "User013",
+      "top1": "ROAD",
+      "margin": 1.652963638305664,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:20fa07002a00d278",
+      "label": "COW",
+      "signer_id": "User013",
+      "top1": "WATER",
+      "margin": 9.28978157043457,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:3cd388ff7759a03f",
+      "label": "DONKEY",
+      "signer_id": "User013",
+      "top1": "GO",
+      "margin": 4.414394378662109,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:a44d97d868811103",
+      "label": "DUCK",
+      "signer_id": "User013",
+      "top1": "ROAD",
+      "margin": 6.205339431762695,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:2a1a60940e015513",
+      "label": "EAGLE",
+      "signer_id": "User013",
+      "top1": "WHERE",
+      "margin": 2.577037811279297,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:04a2b80b86ae1bde",
+      "label": "ELEPHANT",
+      "signer_id": "User013",
+      "top1": "PAIN",
+      "margin": 2.3524842262268066,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:71361628cd7c23ea",
+      "label": "ANT",
+      "signer_id": "User014",
+      "top1": "TODAY",
+      "margin": 6.478010177612305,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:c54d1d9c4dc3ddbd",
+      "label": "BALLET",
+      "signer_id": "User014",
+      "top1": "TOMORROW",
+      "margin": 0.8515348434448242,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:ffadf9abbee0bf93",
+      "label": "CAGE",
+      "signer_id": "User014",
+      "top1": "POLICE",
+      "margin": 3.257976531982422,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:d5233374c9d3c37e",
+      "label": "CANDY",
+      "signer_id": "User014",
+      "top1": "THIRSTY",
+      "margin": 5.594269752502441,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:882d55e31927241d",
+      "label": "CAT",
+      "signer_id": "User014",
+      "top1": "POLICE",
+      "margin": 2.177440643310547,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:19cb18b7bd26e493",
+      "label": "COW",
+      "signer_id": "User014",
+      "top1": "WATER",
+      "margin": 1.4886493682861328,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:c0d69a7a61d31066",
+      "label": "DONKEY",
+      "signer_id": "User014",
+      "top1": "ROAD",
+      "margin": 0.2370433807373047,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:23b90f2902feba80",
+      "label": "DUCK",
+      "signer_id": "User014",
+      "top1": "FATHER",
+      "margin": 1.2110633850097656,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:cfd3fdeba7292d09",
+      "label": "EAGLE",
+      "signer_id": "User014",
+      "top1": "MORNING",
+      "margin": 0.5523490905761719,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:7bc542f3cf6bff17",
+      "label": "ELEPHANT",
+      "signer_id": "User014",
+      "top1": "PLEASE",
+      "margin": 0.14638614654541016,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:39aeed62110802cc",
+      "label": "ANT",
+      "signer_id": "User015",
+      "top1": "TODAY",
+      "margin": 5.217965126037598,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:931ad01b2fa7d489",
+      "label": "BALLET",
+      "signer_id": "User015",
+      "top1": "TODAY",
+      "margin": 1.7727832794189453,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:2c85c4827a484efd",
+      "label": "CAGE",
+      "signer_id": "User015",
+      "top1": "FIRE",
+      "margin": 0.33914947509765625,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:f64fb7db8bb8ba9a",
+      "label": "CANDY",
+      "signer_id": "User015",
+      "top1": "THANK_YOU",
+      "margin": 2.32000732421875,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:1d74116a27dd09a3",
+      "label": "CAT",
+      "signer_id": "User015",
+      "top1": "FAMILY",
+      "margin": 1.8584089279174805,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:e8357192dab5d61a",
+      "label": "COW",
+      "signer_id": "User015",
+      "top1": "WATER",
+      "margin": 7.621541976928711,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:2045632c3d2863f9",
+      "label": "DONKEY",
+      "signer_id": "User015",
+      "top1": "YES",
+      "margin": 0.6952276229858398,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:80c76af4b2e8e837",
+      "label": "DUCK",
+      "signer_id": "User015",
+      "top1": "YES",
+      "margin": 2.439807891845703,
+      "rejected": false
+    },
+    {
+      "sample_id": "OOV:d2ed1638936f5797",
+      "label": "EAGLE",
+      "signer_id": "User015",
+      "top1": "GO",
+      "margin": 1.8914375305175781,
+      "rejected": true
+    },
+    {
+      "sample_id": "OOV:e75bf7d60b8bd235",
+      "label": "ELEPHANT",
+      "signer_id": "User015",
+      "top1": "GO",
+      "margin": 1.7440476417541504,
+      "rejected": true
+    }
+  ],
+  "limitations": "Finite ISL500 held-out signs outside this vocabulary; does not establish rejection of arbitrary gestures, nonsigns, or other datasets."
+}

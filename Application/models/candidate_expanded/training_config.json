@@ -1,0 +1,122 @@
+{
+  "seed": 11,
+  "python": "3.11.9",
+  "numpy": "2.4.6",
+  "sklearn": "1.9.1",
+  "selected_architecture": "MLP hidden=32 alpha=1",
+  "candidate_search": [
+    {
+      "architecture": "RidgeClassifier alpha=10",
+      "validation_accuracy": 0.8095238095238095,
+      "validation_macro_f1": 0.7882086167800453
+    },
+    {
+      "architecture": "RidgeClassifier alpha=100",
+      "validation_accuracy": 0.8095238095238095,
+      "validation_macro_f1": 0.7936507936507937
+    },
+    {
+      "architecture": "RidgeClassifier alpha=1000",
+      "validation_accuracy": 0.7976190476190477,
+      "validation_macro_f1": 0.784126984126984
+    },
+    {
+      "architecture": "MLP hidden=32 alpha=0.1",
+      "validation_accuracy": 0.7976190476190477,
+      "validation_macro_f1": 0.769047619047619
+    },
+    {
+      "architecture": "MLP hidden=32 alpha=1",
+      "validation_accuracy": 0.8214285714285714,
+      "validation_macro_f1": 0.8095238095238093
+    },
+    {
+      "architecture": "MLP hidden=32 alpha=10",
+      "status": "skipped_nonconverged",
+      "reason": "lbfgs failed to converge after 450 iteration(s) (status=1):"
+    }
+  ],
+  "data_augmentation": {
+    "mirroring": [
+      false,
+      true
+    ],
+    "temporal_trim_fraction": [
+      -0.06,
+      0.0,
+      0.06,
+      0.12
+    ]
+  },
+  "normalization": "mean/std on unaugmented training signer features; std floor=0.15",
+  "class_imbalance": "balanced manifest; no reweighting used",
+  "split_signers": {
+    "train": [
+      "User001",
+      "User002",
+      "User003",
+      "User004",
+      "User005",
+      "User006",
+      "User007",
+      "User008",
+      "User009",
+      "User010"
+    ],
+    "validation": [
+      "User011",
+      "User012"
+    ],
+    "test": [
+      "User013",
+      "User014",
+      "User015"
+    ]
+  },
+  "manifest_sha256": "67a0a4a377fb6167c9297740cb6ed1bd4cb2193df45b6318d54d9b34093b1455",
+  "manifest_schema": 1,
+  "classes": [
+    "BANK",
+    "BATHROOM",
+    "BUS",
+    "CLOSE",
+    "COLD",
+    "DOCTOR",
+    "DRINK",
+    "EAT",
+    "FAMILY",
+    "FATHER",
+    "FIRE",
+    "FOOD",
+    "FRIEND",
+    "GO",
+    "HELLO",
+    "HELP",
+    "HOT",
+    "I",
+    "MEDICINE",
+    "MORNING",
+    "MOTHER",
+    "NIGHT",
+    "NO",
+    "OPEN",
+    "PAIN",
+    "PLEASE",
+    "POLICE",
+    "PRICE",
+    "ROAD",
+    "SCHOOL",
+    "SIT",
+    "THANK_YOU",
+    "THIRSTY",
+    "TODAY",
+    "TOMORROW",
+    "WAIT",
+    "WATER",
+    "WHERE",
+    "WORK",
+    "YES",
+    "YESTERDAY",
+    "YOU"
+  ]
+}

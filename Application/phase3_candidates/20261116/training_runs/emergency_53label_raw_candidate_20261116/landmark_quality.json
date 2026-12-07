@@ -1,0 +1,2218 @@
+{
+  "manifest_clips": 258,
+  "cache_rows_found": 258,
+  "missing_cache_rows": [],
+  "source_archive_sha256": "e184cf331b624ae28f6b891e5230e84cbf7a5a3f4445e585960089aa4f2ba4f9",
+  "per_label_split": {
+    "DOCTOR": {
+      "test": {
+        "clips": 10,
+        "hand_frames": 447,
+        "sampled_frames": 447,
+        "pose_frames": 13,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      },
+      "train": {
+        "clips": 32,
+        "hand_frames": 1350,
+        "sampled_frames": 1448,
+        "pose_frames": 100,
+        "clips_with_hands": 32,
+        "clips_without_hands": 0
+      },
+      "validation": {
+        "clips": 10,
+        "hand_frames": 441,
+        "sampled_frames": 441,
+        "pose_frames": 15,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      }
+    },
+    "HELP": {
+      "test": {
+        "clips": 10,
+        "hand_frames": 370,
+        "sampled_frames": 399,
+        "pose_frames": 14,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      },
+      "train": {
+        "clips": 32,
+        "hand_frames": 1217,
+        "sampled_frames": 1256,
+        "pose_frames": 150,
+        "clips_with_hands": 32,
+        "clips_without_hands": 0
+      },
+      "validation": {
+        "clips": 10,
+        "hand_frames": 371,
+        "sampled_frames": 375,
+        "pose_frames": 26,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      }
+    },
+    "HOT": {
+      "test": {
+        "clips": 10,
+        "hand_frames": 418,
+        "sampled_frames": 424,
+        "pose_frames": 42,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      },
+      "train": {
+        "clips": 32,
+        "hand_frames": 1273,
+        "sampled_frames": 1273,
+        "pose_frames": 105,
+        "clips_with_hands": 32,
+        "clips_without_hands": 0
+      },
+      "validation": {
+        "clips": 10,
+        "hand_frames": 386,
+        "sampled_frames": 386,
+        "pose_frames": 35,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      }
+    },
+    "LOST": {
+      "test": {
+        "clips": 10,
+        "hand_frames": 348,
+        "sampled_frames": 348,
+        "pose_frames": 27,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      },
+      "train": {
+        "clips": 32,
+        "hand_frames": 1192,
+        "sampled_frames": 1193,
+        "pose_frames": 60,
+        "clips_with_hands": 32,
+        "clips_without_hands": 0
+      },
+      "validation": {
+        "clips": 8,
+        "hand_frames": 290,
+        "sampled_frames": 292,
+        "pose_frames": 12,
+        "clips_with_hands": 8,
+        "clips_without_hands": 0
+      }
+    },
+    "PAIN": {
+      "test": {
+        "clips": 10,
+        "hand_frames": 385,
+        "sampled_frames": 385,
+        "pose_frames": 25,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      },
+      "train": {
+        "clips": 32,
+        "hand_frames": 1246,
+        "sampled_frames": 1268,
+        "pose_frames": 53,
+        "clips_with_hands": 32,
+        "clips_without_hands": 0
+      },
+      "validation": {
+        "clips": 10,
+        "hand_frames": 424,
+        "sampled_frames": 424,
+        "pose_frames": 12,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      }
+    }
+  },
+  "per_label_rows": {
+    "DOCTOR": [
+      {
+        "path": "Videos/DOCTOR/doctor_001_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_001_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_002_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_002_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_003_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 59,
+        "hand_frames": 59,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_003_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 47,
+        "hand_frames": 47,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_004_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 12
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_004_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_005_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_005_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 25,
+        "hand_frames": 25,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_006_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 11
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_006_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_007_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 53,
+        "hand_frames": 53,
+        "pose_frames": 7
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_007_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 66,
+        "hand_frames": 66,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_008_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 60,
+        "hand_frames": 60,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_008_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_009_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 46,
+        "hand_frames": 46,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_009_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_010_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 47,
+        "hand_frames": 44,
+        "pose_frames": 8
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_010_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 40,
+        "hand_frames": 33,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_011_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 49,
+        "hand_frames": 49,
+        "pose_frames": 11
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_011_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 46,
+        "hand_frames": 46,
+        "pose_frames": 14
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_012_001.AVI",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_012_002.AVI",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_013_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 49,
+        "hand_frames": 49,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_013_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 48,
+        "hand_frames": 48,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_014_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 55,
+        "hand_frames": 54,
+        "pose_frames": 15
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_014_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_015_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 47,
+        "hand_frames": 46,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_015_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 54,
+        "hand_frames": 53,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_016_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 42,
+        "hand_frames": 1,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_016_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 45,
+        "hand_frames": 1,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_017_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_017_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_018_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_018_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_019_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 46,
+        "hand_frames": 46,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_019_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_020_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 7
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_020_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 56,
+        "hand_frames": 56,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_021_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 46,
+        "hand_frames": 46,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_021_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 54,
+        "hand_frames": 54,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_022_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 58,
+        "hand_frames": 58,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_022_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 46,
+        "hand_frames": 46,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_023_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_023_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_024_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_024_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_025_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_025_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_026_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 49,
+        "hand_frames": 49,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_026_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 43,
+        "hand_frames": 43,
+        "pose_frames": 0
+      }
+    ],
+    "HELP": [
+      {
+        "path": "Videos/HELP/help_001_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_001_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 29,
+        "hand_frames": 29,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/HELP/help_002_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/HELP/help_002_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 7
+      },
+      {
+        "path": "Videos/HELP/help_003_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_003_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_004_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 55,
+        "hand_frames": 55,
+        "pose_frames": 18
+      },
+      {
+        "path": "Videos/HELP/help_004_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 29,
+        "hand_frames": 29,
+        "pose_frames": 10
+      },
+      {
+        "path": "Videos/HELP/help_005_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 13
+      },
+      {
+        "path": "Videos/HELP/help_005_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 34,
+        "hand_frames": 31,
+        "pose_frames": 12
+      },
+      {
+        "path": "Videos/HELP/help_006_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_006_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/HELP/help_007_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/HELP/help_007_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/HELP/help_008_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_008_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_009_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 41,
+        "hand_frames": 22,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_009_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 41,
+        "hand_frames": 26,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_010_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/HELP/help_010_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 14
+      },
+      {
+        "path": "Videos/HELP/help_011_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_011_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 43,
+        "hand_frames": 43,
+        "pose_frames": 14
+      },
+      {
+        "path": "Videos/HELP/help_012_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 41,
+        "hand_frames": 40,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HELP/help_012_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 41,
+        "hand_frames": 40,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HELP/help_013_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/HELP/help_013_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 51,
+        "hand_frames": 51,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HELP/help_014_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_014_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_015_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HELP/help_015_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/HELP/help_016_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/HELP/help_016_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HELP/help_017_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HELP/help_017_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HELP/help_018_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_018_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_019_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 38,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_019_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 36,
+        "hand_frames": 34,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/HELP/help_020_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 12
+      },
+      {
+        "path": "Videos/HELP/help_020_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 30,
+        "hand_frames": 30,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/HELP/help_021_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_021_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_022_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 39,
+        "hand_frames": 34,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HELP/help_022_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 38,
+        "hand_frames": 33,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/HELP/help_023_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HELP/help_023_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_024_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_024_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 34,
+        "hand_frames": 28,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_025_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 35,
+        "hand_frames": 31,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HELP/help_025_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 42,
+        "hand_frames": 33,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/HELP/help_026_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 48,
+        "hand_frames": 48,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_026_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 43,
+        "hand_frames": 43,
+        "pose_frames": 0
+      }
+    ],
+    "HOT": [
+      {
+        "path": "Videos/HOT/hot_001_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_001_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/HOT/hot_002_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_002_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HOT/hot_003_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HOT/hot_003_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/HOT/hot_004_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/HOT/hot_004_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HOT/hot_005_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/HOT/hot_005_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/HOT/hot_006_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HOT/hot_006_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HOT/hot_007_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_007_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/HOT/hot_008_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/HOT/hot_008_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_009_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HOT/hot_009_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 43,
+        "hand_frames": 43,
+        "pose_frames": 11
+      },
+      {
+        "path": "Videos/HOT/hot_010_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 56,
+        "hand_frames": 56,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_010_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_011_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HOT/hot_011_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HOT/hot_012_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HOT/hot_012_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HOT/hot_013_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 48,
+        "hand_frames": 48,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_013_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 43,
+        "hand_frames": 43,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_014_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/HOT/hot_014_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 11
+      },
+      {
+        "path": "Videos/HOT/hot_015_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/HOT/hot_015_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/HOT/hot_016_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_016_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/HOT/hot_017_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_017_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 12
+      },
+      {
+        "path": "Videos/HOT/hot_018_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_018_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HOT/hot_019_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 46,
+        "hand_frames": 46,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/HOT/hot_019_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 7
+      },
+      {
+        "path": "Videos/HOT/hot_020_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_020_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/HOT/hot_021_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 32,
+        "hand_frames": 32,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/HOT/hot_021_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/HOT/hot_022_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 46,
+        "hand_frames": 40,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/HOT/hot_022_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/HOT/hot_023_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_023_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/HOT/hot_024_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_024_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HOT/hot_025_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 65,
+        "hand_frames": 65,
+        "pose_frames": 19
+      },
+      {
+        "path": "Videos/HOT/hot_025_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/HOT/hot_026_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/HOT/hot_026_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 4
+      }
+    ],
+    "LOST": [
+      {
+        "path": "Videos/LOST/lose_001_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/LOST/lose_001_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/LOST/lose_002_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/LOST/lose_002_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/LOST/lose_003_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/LOST/lose_003_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_004_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_004_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/LOST/lose_005_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_005_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/LOST/lose_006_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/LOST/lose_006_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/LOST/lose_007_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_007_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_008_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_008_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 48,
+        "hand_frames": 48,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_009_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/LOST/lose_009_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 50,
+        "hand_frames": 50,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/LOST/lose_010_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/LOST/lose_010_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/LOST/lose_011_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/LOST/lose_011_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_012_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_012_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_013_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/LOST/lose_013_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/LOST/lose_014_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_014_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 50,
+        "hand_frames": 50,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_015_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_015_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_016_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 32,
+        "hand_frames": 32,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_016_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 30,
+        "hand_frames": 29,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_017_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_017_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 31,
+        "hand_frames": 31,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_018_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_018_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/LOST/lose_020_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/LOST/lose_020_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_021_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 33,
+        "hand_frames": 31,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/LOST/lose_021_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_022_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 28,
+        "hand_frames": 28,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_022_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 28,
+        "hand_frames": 28,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_023_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/LOST/lose_023_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_024_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_024_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_025_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/LOST/lose_025_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/LOST/lose_026_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/LOST/lose_026_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 32,
+        "hand_frames": 32,
+        "pose_frames": 3
+      }
+    ],
+    "PAIN": [
+      {
+        "path": "Videos/PAIN/pain_001_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_001_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_002_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_002_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/PAIN/pain_003_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/PAIN/pain_003_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_004_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 8
+      },
+      {
+        "path": "Videos/PAIN/pain_004_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/PAIN/pain_005_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/PAIN/pain_005_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/PAIN/pain_006_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_006_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_007_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 14
+      },
+      {
+        "path": "Videos/PAIN/pain_007_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 11
+      },
+      {
+        "path": "Videos/PAIN/pain_008_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_008_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_009_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 44,
+        "hand_frames": 31,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_009_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 39,
+        "hand_frames": 30,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_010_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_010_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_011_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/PAIN/pain_011_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/PAIN/pain_012_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_012_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_013_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_013_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_014_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_014_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_015_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_015_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_016_01.AVI",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_016_02.AVI",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_017_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_017_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_018_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/PAIN/pain_018_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 7
+      },
+      {
+        "path": "Videos/PAIN/pain_019_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 50,
+        "hand_frames": 50,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/PAIN/pain_019_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_020_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 59,
+        "hand_frames": 59,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_020_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/PAIN/pain_021_01.AVI",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_021_02.AVI",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_022_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 59,
+        "hand_frames": 59,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/PAIN/pain_022_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_023_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_023_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_024_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/PAIN/pain_024_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/PAIN/pain_025_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 5
+      },
+      {
+        "path": "Videos/PAIN/pain_025_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/PAIN/pain_026_01.AVI",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_026_02.AVI",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      }
+    ]
+  },
+  "limitations": [
+    "Hand and pose frame counts are from SIGNA's existing MediaPipe extraction pipeline on cropped source clips.",
+    "Zero detected poses are expected for close hand crops and are not automatically treated as extraction failure."
+  ]
+}

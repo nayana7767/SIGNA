@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "features": 2376,
+  "steps": 16,
+  "hand_slots": 2,
+  "channels": 132,
+  "sequence_sampling": "16 equally spaced points between first/last tracked hand frames",
+  "normalization": "wrist-relative palm-normalized hand landmarks plus shoulder-relative wrists; pose shoulder anchoring",
+  "missing_hands": "zero feature values masked by hand presence; reject if too few hand frames",
+  "inference_views": [
+    "original",
+    "mirrored"
+  ]
+}

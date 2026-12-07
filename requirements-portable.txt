@@ -1,0 +1,14 @@
+# Core runtime and training dependencies, Python 3.11 on Windows
+numpy>=1.24,<3
+opencv-python>=4.8,<5
+mediapipe>=0.10,<1.1
+requests>=2.31,<3
+scikit-learn>=1.4,<2
+threadpoolctl>=3.1,<4
+# Age estimation
+ultralytics>=8.1,<9
+transformers>=4.40,<5
+timm>=0.8,<1
+safetensors>=0.4,<1
+Pillow>=10,<14
+# Install a CPU PyTorch build separately using the official PyTorch selector.

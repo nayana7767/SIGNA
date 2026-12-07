@@ -1,0 +1,1312 @@
+{
+  "candidate": "existing Phase 3 42-label model",
+  "no_training_performed": true,
+  "test_data_used_for_tuning": false,
+  "threshold_source": "existing validation-only rejection_config.json",
+  "threshold": 2.2518692016601562,
+  "known_test": {
+    "count": 125,
+    "correct": 92,
+    "accuracy": 0.736,
+    "false_rejection_count": 36,
+    "false_rejection_rate": 0.288,
+    "confidence_distribution": {
+      "count": 125,
+      "mean": 0.8882058591226418,
+      "median": 0.9793281105647649,
+      "p10": 0.6175850092080971,
+      "p90": 0.9996858715516571,
+      "min": 0.28353859673451687,
+      "max": 0.9999999993213564
+    },
+    "margin_distribution": {
+      "count": 125,
+      "mean": 4.622875709533691,
+      "median": 4.375068664550781,
+      "p10": 0.6571794509887695,
+      "p90": 9.063481903076172,
+      "min": 0.03105926513671875,
+      "max": 22.04935646057129
+    },
+    "inference_latency_ms": {
+      "median": 0.0731,
+      "p95": 0.13166
+    },
+    "predictions": [
+      {
+        "sample_id": "ISL500_existing_19:eeb118ed0d84c50b",
+        "expected": "DRINK",
+        "predicted": "DRINK",
+        "margin": 0.5479984283447266,
+        "top1_softmax_confidence_uncalibrated": 0.630279658277634,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:f983e48a7bc68f19",
+        "expected": "EAT",
+        "predicted": "MORNING",
+        "margin": 4.963922500610352,
+        "top1_softmax_confidence_uncalibrated": 0.9921430572304427,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:7e54ecb7420bc01a",
+        "expected": "FATHER",
+        "predicted": "FATHER",
+        "margin": 5.793140411376953,
+        "top1_softmax_confidence_uncalibrated": 0.9966511045628383,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:dd6465c720a74036",
+        "expected": "FOOD",
+        "predicted": "FOOD",
+        "margin": 0.3479480743408203,
+        "top1_softmax_confidence_uncalibrated": 0.5792702154013393,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:69d7e211852a2387",
+        "expected": "GO",
+        "predicted": "GO",
+        "margin": 5.305144309997559,
+        "top1_softmax_confidence_uncalibrated": 0.9938200137592403,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:4959b317d2af1413",
+        "expected": "HELLO",
+        "predicted": "HELLO",
+        "margin": 5.248319625854492,
+        "top1_softmax_confidence_uncalibrated": 0.9920949592220838,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:a803130cd9f7326e",
+        "expected": "HELP",
+        "predicted": "HELP",
+        "margin": 6.987638473510742,
+        "top1_softmax_confidence_uncalibrated": 0.9972167721861688,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:c44012275d015582",
+        "expected": "MOTHER",
+        "predicted": "TODAY",
+        "margin": 0.06006050109863281,
+        "top1_softmax_confidence_uncalibrated": 0.2853780569651122,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:a11f852eed3f782a",
+        "expected": "NO",
+        "predicted": "NO",
+        "margin": 10.976422309875488,
+        "top1_softmax_confidence_uncalibrated": 0.999972205494132,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:a2d81ac1808079df",
+        "expected": "SCHOOL",
+        "predicted": "HOT",
+        "margin": 7.474285125732422,
+        "top1_softmax_confidence_uncalibrated": 0.9988400350878431,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:d26f1dce7d61ffda",
+        "expected": "THANK_YOU",
+        "predicted": "SCHOOL",
+        "margin": 1.8172645568847656,
+        "top1_softmax_confidence_uncalibrated": 0.7738742614804102,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:2aad8efcd71f066d",
+        "expected": "WATER",
+        "predicted": "WATER",
+        "margin": 2.318619728088379,
+        "top1_softmax_confidence_uncalibrated": 0.7990433975738914,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:606465c9686a9da8",
+        "expected": "WHERE",
+        "predicted": "WHERE",
+        "margin": 22.04935646057129,
+        "top1_softmax_confidence_uncalibrated": 0.9999999993213564,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:263299ac92a8a183",
+        "expected": "YES",
+        "predicted": "YES",
+        "margin": 5.88070011138916,
+        "top1_softmax_confidence_uncalibrated": 0.9967214840784684,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:23c05f2eb2dd6286",
+        "expected": "YOU",
+        "predicted": "YES",
+        "margin": 0.2648468017578125,
+        "top1_softmax_confidence_uncalibrated": 0.5192958233469549,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:fa89e26b4bc56950",
+        "expected": "DRINK",
+        "predicted": "DRINK",
+        "margin": 4.041378021240234,
+        "top1_softmax_confidence_uncalibrated": 0.9793281105647649,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:f0921e917cbcac05",
+        "expected": "EAT",
+        "predicted": "FOOD",
+        "margin": 1.0493535995483398,
+        "top1_softmax_confidence_uncalibrated": 0.6970976140344836,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:bed243545e43d855",
+        "expected": "FATHER",
+        "predicted": "FATHER",
+        "margin": 4.473654747009277,
+        "top1_softmax_confidence_uncalibrated": 0.981987888372286,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:2ea2fba946a29128",
+        "expected": "FOOD",
+        "predicted": "EAT",
+        "margin": 1.2778196334838867,
+        "top1_softmax_confidence_uncalibrated": 0.7718255980822202,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:952eff9026c80ed0",
+        "expected": "GO",
+        "predicted": "GO",
+        "margin": 3.46453857421875,
+        "top1_softmax_confidence_uncalibrated": 0.9619592870790279,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:3960e82240c8b315",
+        "expected": "HELLO",
+        "predicted": "HELLO",
+        "margin": 5.850272178649902,
+        "top1_softmax_confidence_uncalibrated": 0.9963570665269744,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:f7d8dba3ce6b05ff",
+        "expected": "HELP",
+        "predicted": "FRIEND",
+        "margin": 1.9100427627563477,
+        "top1_softmax_confidence_uncalibrated": 0.7811926613841617,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:8896d01e9e10ddd3",
+        "expected": "MOTHER",
+        "predicted": "YESTERDAY",
+        "margin": 2.91815185546875,
+        "top1_softmax_confidence_uncalibrated": 0.824295479539921,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:9e960b1ba40f2d53",
+        "expected": "NO",
+        "predicted": "NO",
+        "margin": 6.05557918548584,
+        "top1_softmax_confidence_uncalibrated": 0.9972755579562529,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:98df0c324b56cac2",
+        "expected": "SCHOOL",
+        "predicted": "SCHOOL",
+        "margin": 8.038665771484375,
+        "top1_softmax_confidence_uncalibrated": 0.9993891508409992,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:3adae10cdcbb6297",
+        "expected": "THANK_YOU",
+        "predicted": "THANK_YOU",
+        "margin": 5.873430252075195,
+        "top1_softmax_confidence_uncalibrated": 0.9968442581274276,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:478d1825fbe9c4cf",
+        "expected": "WATER",
+        "predicted": "WATER",
+        "margin": 5.739635467529297,
+        "top1_softmax_confidence_uncalibrated": 0.991802745982359,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:eb7cbdd044376718",
+        "expected": "WHERE",
+        "predicted": "WHERE",
+        "margin": 12.546650886535645,
+        "top1_softmax_confidence_uncalibrated": 0.9999897861262503,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:8a0800d20079b505",
+        "expected": "YES",
+        "predicted": "YES",
+        "margin": 9.022777557373047,
+        "top1_softmax_confidence_uncalibrated": 0.9995932507032915,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:1c6e885fda97fba3",
+        "expected": "YOU",
+        "predicted": "YOU",
+        "margin": 8.434250831604004,
+        "top1_softmax_confidence_uncalibrated": 0.9993943907653519,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:5f0e235250485c10",
+        "expected": "DRINK",
+        "predicted": "DRINK",
+        "margin": 8.463611602783203,
+        "top1_softmax_confidence_uncalibrated": 0.9995841526795096,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:9b09abaeab562c11",
+        "expected": "EAT",
+        "predicted": "FOOD",
+        "margin": 4.848305702209473,
+        "top1_softmax_confidence_uncalibrated": 0.9920391704230448,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:a3fd4e253aca02e0",
+        "expected": "FATHER",
+        "predicted": "FATHER",
+        "margin": 3.674497604370117,
+        "top1_softmax_confidence_uncalibrated": 0.9719986754060405,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:e064d1fde928d8bb",
+        "expected": "FOOD",
+        "predicted": "EAT",
+        "margin": 0.11342811584472656,
+        "top1_softmax_confidence_uncalibrated": 0.5240974787402414,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:77c91bb52453aa38",
+        "expected": "GO",
+        "predicted": "GO",
+        "margin": 10.491877555847168,
+        "top1_softmax_confidence_uncalibrated": 0.9999621809898431,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:61dc976650995536",
+        "expected": "HELLO",
+        "predicted": "HELLO",
+        "margin": 5.91191291809082,
+        "top1_softmax_confidence_uncalibrated": 0.9966643505181341,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:0daad39404824d1a",
+        "expected": "HELP",
+        "predicted": "HELP",
+        "margin": 5.909944534301758,
+        "top1_softmax_confidence_uncalibrated": 0.9954087233370087,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:f37c8d890e24a0ad",
+        "expected": "MOTHER",
+        "predicted": "MOTHER",
+        "margin": 0.19080829620361328,
+        "top1_softmax_confidence_uncalibrated": 0.5162096381568178,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:292fd83b24f71555",
+        "expected": "NO",
+        "predicted": "NO",
+        "margin": 9.603353500366211,
+        "top1_softmax_confidence_uncalibrated": 0.9997937361868351,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:514e0674635b3121",
+        "expected": "SCHOOL",
+        "predicted": "FOOD",
+        "margin": 0.36818695068359375,
+        "top1_softmax_confidence_uncalibrated": 0.5477679164003737,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:0c685055f53b872f",
+        "expected": "THANK_YOU",
+        "predicted": "THANK_YOU",
+        "margin": 5.8638691902160645,
+        "top1_softmax_confidence_uncalibrated": 0.995043727795198,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:0161dd5de084b9df",
+        "expected": "WATER",
+        "predicted": "WATER",
+        "margin": 1.8285789489746094,
+        "top1_softmax_confidence_uncalibrated": 0.8407539641120585,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:dcd5d67bb9657f97",
+        "expected": "WHERE",
+        "predicted": "WHERE",
+        "margin": 0.9298419952392578,
+        "top1_softmax_confidence_uncalibrated": 0.7036930720444915,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:faf506087fc8ff48",
+        "expected": "YES",
+        "predicted": "YES",
+        "margin": 6.0844831466674805,
+        "top1_softmax_confidence_uncalibrated": 0.9949872019243624,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:03d74d423de47ce0",
+        "expected": "YOU",
+        "predicted": "YOU",
+        "margin": 4.732039451599121,
+        "top1_softmax_confidence_uncalibrated": 0.9835727025023736,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:241e95de5c2b3903",
+        "expected": "I",
+        "predicted": "I",
+        "margin": 7.075096130371094,
+        "top1_softmax_confidence_uncalibrated": 0.9990020978753567,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:0c8ae0999827828a",
+        "expected": "MEDICINE",
+        "predicted": "PRICE",
+        "margin": 2.823058605194092,
+        "top1_softmax_confidence_uncalibrated": 0.8357681881306009,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:d7e688ee9e8a0fc0",
+        "expected": "PAIN",
+        "predicted": "PAIN",
+        "margin": 0.6372060775756836,
+        "top1_softmax_confidence_uncalibrated": 0.6199567567569019,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:bf7df8243fee3714",
+        "expected": "TOMORROW",
+        "predicted": "HELP",
+        "margin": 1.8829336166381836,
+        "top1_softmax_confidence_uncalibrated": 0.7635762015033439,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:b36ab80e5b736067",
+        "expected": "MEDICINE",
+        "predicted": "MEDICINE",
+        "margin": 2.7306361198425293,
+        "top1_softmax_confidence_uncalibrated": 0.8849173094769192,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:09901ea875eb9928",
+        "expected": "PAIN",
+        "predicted": "PAIN",
+        "margin": 6.792886734008789,
+        "top1_softmax_confidence_uncalibrated": 0.9976738429496969,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:9800f5a0498c7886",
+        "expected": "TOMORROW",
+        "predicted": "TODAY",
+        "margin": 1.893716812133789,
+        "top1_softmax_confidence_uncalibrated": 0.8622991018478062,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_existing_19:98bab34be2ec13ea",
+        "expected": "I",
+        "predicted": "I",
+        "margin": 3.8247928619384766,
+        "top1_softmax_confidence_uncalibrated": 0.9785919043377509,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:68773e865e51acd2",
+        "expected": "MEDICINE",
+        "predicted": "MEDICINE",
+        "margin": 6.643369674682617,
+        "top1_softmax_confidence_uncalibrated": 0.9957581539602733,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:1ee1806d34b7bda2",
+        "expected": "PAIN",
+        "predicted": "PAIN",
+        "margin": 5.754510879516602,
+        "top1_softmax_confidence_uncalibrated": 0.9908404660576255,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_existing_19:d2cd936afe464e05",
+        "expected": "TOMORROW",
+        "predicted": "TOMORROW",
+        "margin": 5.783190727233887,
+        "top1_softmax_confidence_uncalibrated": 0.9918009356511595,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:cc7932f05f1c333e",
+        "expected": "PLEASE",
+        "predicted": "PLEASE",
+        "margin": 2.7160072326660156,
+        "top1_softmax_confidence_uncalibrated": 0.9370813383836375,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:935a606dbf3d689b",
+        "expected": "PLEASE",
+        "predicted": "PLEASE",
+        "margin": 5.574859619140625,
+        "top1_softmax_confidence_uncalibrated": 0.9861414246917539,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:b1c5566f56ecc2f5",
+        "expected": "PLEASE",
+        "predicted": "PLEASE",
+        "margin": 8.155052185058594,
+        "top1_softmax_confidence_uncalibrated": 0.9997093563879174,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:5bd479d1d9277438",
+        "expected": "WAIT",
+        "predicted": "WAIT",
+        "margin": 4.1104278564453125,
+        "top1_softmax_confidence_uncalibrated": 0.9730767928216039,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:57fc4b8da1d89253",
+        "expected": "WAIT",
+        "predicted": "FRIEND",
+        "margin": 0.7380208969116211,
+        "top1_softmax_confidence_uncalibrated": 0.5887567220981813,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:2c0030e4dd504dc5",
+        "expected": "WAIT",
+        "predicted": "PAIN",
+        "margin": 1.0700559616088867,
+        "top1_softmax_confidence_uncalibrated": 0.7407755282765289,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:10bac85b587acbcd",
+        "expected": "SIT",
+        "predicted": "ROAD",
+        "margin": 1.3451042175292969,
+        "top1_softmax_confidence_uncalibrated": 0.7933280383055379,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:5d70e92f89d5e871",
+        "expected": "SIT",
+        "predicted": "SIT",
+        "margin": 1.3075075149536133,
+        "top1_softmax_confidence_uncalibrated": 0.779385751769328,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:467841927c90a7a1",
+        "expected": "SIT",
+        "predicted": "SIT",
+        "margin": 3.8991212844848633,
+        "top1_softmax_confidence_uncalibrated": 0.9717682583677137,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:b422e36bc6870f29",
+        "expected": "THIRSTY",
+        "predicted": "THIRSTY",
+        "margin": 4.828914642333984,
+        "top1_softmax_confidence_uncalibrated": 0.979102714576316,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:6c2403e9eb943ae3",
+        "expected": "THIRSTY",
+        "predicted": "THIRSTY",
+        "margin": 9.321165084838867,
+        "top1_softmax_confidence_uncalibrated": 0.9996506442972667,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:99fe6df2d8e7328c",
+        "expected": "THIRSTY",
+        "predicted": "FOOD",
+        "margin": 0.04325675964355469,
+        "top1_softmax_confidence_uncalibrated": 0.5045586249501273,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:cbc07d2547f9db1c",
+        "expected": "BATHROOM",
+        "predicted": "BATHROOM",
+        "margin": 6.008452415466309,
+        "top1_softmax_confidence_uncalibrated": 0.9939148166291385,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:62a68d9b91e86e2b",
+        "expected": "BATHROOM",
+        "predicted": "BATHROOM",
+        "margin": 4.671988487243652,
+        "top1_softmax_confidence_uncalibrated": 0.9833319991390111,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:7e5bb25c78274407",
+        "expected": "BATHROOM",
+        "predicted": "BATHROOM",
+        "margin": 5.337336540222168,
+        "top1_softmax_confidence_uncalibrated": 0.987313762341299,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:065c233024a30175",
+        "expected": "HOT",
+        "predicted": "FIRE",
+        "margin": 0.05078744888305664,
+        "top1_softmax_confidence_uncalibrated": 0.28353859673451687,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:a89ef9ebfe016e1d",
+        "expected": "HOT",
+        "predicted": "HOT",
+        "margin": 2.6766557693481445,
+        "top1_softmax_confidence_uncalibrated": 0.9247066434670348,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:4866c9a5c0796b94",
+        "expected": "HOT",
+        "predicted": "HOT",
+        "margin": 12.140130996704102,
+        "top1_softmax_confidence_uncalibrated": 0.9999920342015919,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:86ff8044c7a5e843",
+        "expected": "COLD",
+        "predicted": "COLD",
+        "margin": 5.122106552124023,
+        "top1_softmax_confidence_uncalibrated": 0.9937288495610817,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:e6b9c8c59fcbbf27",
+        "expected": "COLD",
+        "predicted": "BATHROOM",
+        "margin": 0.2598142623901367,
+        "top1_softmax_confidence_uncalibrated": 0.4865510028349636,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:2e1dd71195a2e932",
+        "expected": "COLD",
+        "predicted": "COLD",
+        "margin": 5.332653999328613,
+        "top1_softmax_confidence_uncalibrated": 0.9940596061988812,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:f267d2534083ec80",
+        "expected": "DOCTOR",
+        "predicted": "DOCTOR",
+        "margin": 4.81047248840332,
+        "top1_softmax_confidence_uncalibrated": 0.9887444286929586,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:08ae56e66318f505",
+        "expected": "DOCTOR",
+        "predicted": "DOCTOR",
+        "margin": 3.937516212463379,
+        "top1_softmax_confidence_uncalibrated": 0.9649762675496116,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:06a01f39a3616744",
+        "expected": "DOCTOR",
+        "predicted": "MEDICINE",
+        "margin": 3.002652168273926,
+        "top1_softmax_confidence_uncalibrated": 0.9386475925148421,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:e4ab302e3de8d157",
+        "expected": "BUS",
+        "predicted": "WHERE",
+        "margin": 3.156940460205078,
+        "top1_softmax_confidence_uncalibrated": 0.925789743482668,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:e4238b68a301c2f7",
+        "expected": "BUS",
+        "predicted": "BUS",
+        "margin": 4.412659645080566,
+        "top1_softmax_confidence_uncalibrated": 0.985565261121567,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:2d93a4cf6ceb15d3",
+        "expected": "BUS",
+        "predicted": "BUS",
+        "margin": 3.629823684692383,
+        "top1_softmax_confidence_uncalibrated": 0.9725076704796319,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:cfaf7c5fd72ed26d",
+        "expected": "ROAD",
+        "predicted": "HELP",
+        "margin": 5.412616729736328,
+        "top1_softmax_confidence_uncalibrated": 0.9932031546132676,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:c609bf9e9d27e5f9",
+        "expected": "ROAD",
+        "predicted": "ROAD",
+        "margin": 12.01148796081543,
+        "top1_softmax_confidence_uncalibrated": 0.9999906388346843,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:ccb0a9a1e311e32d",
+        "expected": "ROAD",
+        "predicted": "HOT",
+        "margin": 1.7607860565185547,
+        "top1_softmax_confidence_uncalibrated": 0.7660553435906612,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:26ae0105c52f8d3c",
+        "expected": "BANK",
+        "predicted": "HELP",
+        "margin": 1.3197526931762695,
+        "top1_softmax_confidence_uncalibrated": 0.751368654382207,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:1caa84ed99b9d1bc",
+        "expected": "BANK",
+        "predicted": "FIRE",
+        "margin": 0.9463081359863281,
+        "top1_softmax_confidence_uncalibrated": 0.6160038441755605,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:698d20d363bb8abf",
+        "expected": "BANK",
+        "predicted": "BANK",
+        "margin": 9.056446075439453,
+        "top1_softmax_confidence_uncalibrated": 0.9997475015819441,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:bd710c04bacc340f",
+        "expected": "PRICE",
+        "predicted": "PRICE",
+        "margin": 15.069854736328125,
+        "top1_softmax_confidence_uncalibrated": 0.9999996475194651,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:16387d4b07450b88",
+        "expected": "PRICE",
+        "predicted": "PRICE",
+        "margin": 3.0490875244140625,
+        "top1_softmax_confidence_uncalibrated": 0.951390366885105,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:c860e9b593cb093f",
+        "expected": "PRICE",
+        "predicted": "PRICE",
+        "margin": 1.9998321533203125,
+        "top1_softmax_confidence_uncalibrated": 0.8807324574191864,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:a29e59b78b3a1060",
+        "expected": "POLICE",
+        "predicted": "POLICE",
+        "margin": 2.524014472961426,
+        "top1_softmax_confidence_uncalibrated": 0.7562399747850233,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:266320612a21c18d",
+        "expected": "POLICE",
+        "predicted": "POLICE",
+        "margin": 9.929758071899414,
+        "top1_softmax_confidence_uncalibrated": 0.9998991588681841,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:5a5d3919a9aa42ed",
+        "expected": "POLICE",
+        "predicted": "POLICE",
+        "margin": 3.754434585571289,
+        "top1_softmax_confidence_uncalibrated": 0.9759593253569576,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:06efb154f59b2f33",
+        "expected": "FIRE",
+        "predicted": "HELP",
+        "margin": 3.8001346588134766,
+        "top1_softmax_confidence_uncalibrated": 0.9431979653149292,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:532f1653221502b8",
+        "expected": "FIRE",
+        "predicted": "FIRE",
+        "margin": 1.2214274406433105,
+        "top1_softmax_confidence_uncalibrated": 0.5965928863510839,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:72e565575abcfa95",
+        "expected": "FIRE",
+        "predicted": "HOT",
+        "margin": 2.1105270385742188,
+        "top1_softmax_confidence_uncalibrated": 0.8828544985598935,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:ab253588d2f58580",
+        "expected": "OPEN",
+        "predicted": "OPEN",
+        "margin": 4.375068664550781,
+        "top1_softmax_confidence_uncalibrated": 0.968580610084537,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:8c655df9b3bdf30b",
+        "expected": "OPEN",
+        "predicted": "OPEN",
+        "margin": 3.5992431640625,
+        "top1_softmax_confidence_uncalibrated": 0.9388301223318309,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:bcebf2c586d7b275",
+        "expected": "OPEN",
+        "predicted": "OPEN",
+        "margin": 4.076976776123047,
+        "top1_softmax_confidence_uncalibrated": 0.9825027573765674,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:471100f4d89da191",
+        "expected": "CLOSE",
+        "predicted": "CLOSE",
+        "margin": 5.266071319580078,
+        "top1_softmax_confidence_uncalibrated": 0.9940725612959482,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:5f1e14baa67c8893",
+        "expected": "CLOSE",
+        "predicted": "CLOSE",
+        "margin": 5.425922393798828,
+        "top1_softmax_confidence_uncalibrated": 0.9953109901125254,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:afeb0279e2877c9d",
+        "expected": "CLOSE",
+        "predicted": "CLOSE",
+        "margin": 9.974987030029297,
+        "top1_softmax_confidence_uncalibrated": 0.9998747486739534,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:9d5df4df58a0ca26",
+        "expected": "TODAY",
+        "predicted": "YOU",
+        "margin": 0.03105926513671875,
+        "top1_softmax_confidence_uncalibrated": 0.5012709217386367,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:dd22d2f8d35b570b",
+        "expected": "TODAY",
+        "predicted": "TODAY",
+        "margin": 3.5875988006591797,
+        "top1_softmax_confidence_uncalibrated": 0.9707205065048714,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:580d28d2e23ba380",
+        "expected": "TODAY",
+        "predicted": "TODAY",
+        "margin": 3.0101804733276367,
+        "top1_softmax_confidence_uncalibrated": 0.9302868596176695,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:b63140f6c2ee1068",
+        "expected": "YESTERDAY",
+        "predicted": "YESTERDAY",
+        "margin": 7.484524250030518,
+        "top1_softmax_confidence_uncalibrated": 0.9987832834384595,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:369885327a12afd3",
+        "expected": "YESTERDAY",
+        "predicted": "YESTERDAY",
+        "margin": 9.121170043945312,
+        "top1_softmax_confidence_uncalibrated": 0.999641162786256,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:7494b1bd40034df5",
+        "expected": "YESTERDAY",
+        "predicted": "YESTERDAY",
+        "margin": 4.507869720458984,
+        "top1_softmax_confidence_uncalibrated": 0.9859567633983514,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:60f4f66c67d6b54f",
+        "expected": "MORNING",
+        "predicted": "MORNING",
+        "margin": 8.039649963378906,
+        "top1_softmax_confidence_uncalibrated": 0.9993911778847748,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:1360d063fadb5244",
+        "expected": "MORNING",
+        "predicted": "MORNING",
+        "margin": 6.0091705322265625,
+        "top1_softmax_confidence_uncalibrated": 0.9975272197266475,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:e6253385275aab7b",
+        "expected": "MORNING",
+        "predicted": "MORNING",
+        "margin": 9.068172454833984,
+        "top1_softmax_confidence_uncalibrated": 0.9998641667875958,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:39c3b224f0eab367",
+        "expected": "NIGHT",
+        "predicted": "TOMORROW",
+        "margin": 1.8385381698608398,
+        "top1_softmax_confidence_uncalibrated": 0.8502608885828948,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:7f49d38e7860f2c5",
+        "expected": "NIGHT",
+        "predicted": "NIGHT",
+        "margin": 4.46449089050293,
+        "top1_softmax_confidence_uncalibrated": 0.988304276641429,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:fcfcd2a97aec90d6",
+        "expected": "NIGHT",
+        "predicted": "NIGHT",
+        "margin": 4.120332717895508,
+        "top1_softmax_confidence_uncalibrated": 0.9658018588170415,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:70be93c475568a41",
+        "expected": "WORK",
+        "predicted": "NO",
+        "margin": 0.6871395111083984,
+        "top1_softmax_confidence_uncalibrated": 0.6630696987503198,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:d86d720f302378bb",
+        "expected": "WORK",
+        "predicted": "WORK",
+        "margin": 5.50568962097168,
+        "top1_softmax_confidence_uncalibrated": 0.9923644985681969,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:f3b959f617551195",
+        "expected": "WORK",
+        "predicted": "WORK",
+        "margin": 5.877581596374512,
+        "top1_softmax_confidence_uncalibrated": 0.9951766661465707,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:c4eebf435aaa9873",
+        "expected": "FAMILY",
+        "predicted": "SCHOOL",
+        "margin": 1.1469841003417969,
+        "top1_softmax_confidence_uncalibrated": 0.7495362376657176,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:95da239e852ef7a5",
+        "expected": "FAMILY",
+        "predicted": "FAMILY",
+        "margin": 2.1418209075927734,
+        "top1_softmax_confidence_uncalibrated": 0.8063828137671305,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:0090bd9d772e121b",
+        "expected": "FAMILY",
+        "predicted": "FAMILY",
+        "margin": 0.5834999084472656,
+        "top1_softmax_confidence_uncalibrated": 0.6256668410242685,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:8dd0e5c9dc6a9522",
+        "expected": "FRIEND",
+        "predicted": "FRIEND",
+        "margin": 3.90413761138916,
+        "top1_softmax_confidence_uncalibrated": 0.9545223610265973,
+        "rejected": false
+      },
+      {
+        "sample_id": "ISL500_additional_23:d21dedc3607b8bc5",
+        "expected": "FRIEND",
+        "predicted": "FRIEND",
+        "margin": 2.0138378143310547,
+        "top1_softmax_confidence_uncalibrated": 0.8765594102731905,
+        "rejected": true
+      },
+      {
+        "sample_id": "ISL500_additional_23:e725e68c015696d4",
+        "expected": "FRIEND",
+        "predicted": "FRIEND",
+        "margin": 4.783786773681641,
+        "top1_softmax_confidence_uncalibrated": 0.9908385593579415,
+        "rejected": false
+      }
+    ]
+  },
+  "oov_test": {
+    "count": 30,
+    "correct": 0,
+    "accuracy": 0.0,
+    "false_rejection_count": 16,
+    "false_rejection_rate": 0.5333333333333333,
+    "confidence_distribution": {
+      "count": 30,
+      "mean": 0.7828419127060856,
+      "median": 0.7946048997926671,
+      "p10": 0.5348630802394307,
+      "p90": 0.9946083844942812,
+      "min": 0.42063603035403846,
+      "max": 0.9997912196120389
+    },
+    "margin_distribution": {
+      "count": 30,
+      "mean": 2.8779319127400718,
+      "median": 2.0752763748168945,
+      "p10": 0.5310291290283203,
+      "p90": 6.232606506347657,
+      "min": 0.14638614654541016,
+      "max": 9.28978157043457
+    },
+    "inference_latency_ms": {
+      "median": 0.14825,
+      "p95": 0.2066099999999999
+    },
+    "predictions": [
+      {
+        "sample_id": "OOV:bbb572551497bfb9",
+        "expected": "ANT",
+        "predicted": "TODAY",
+        "margin": 3.4952335357666016,
+        "top1_softmax_confidence_uncalibrated": 0.9644506358597585,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:927201142f1628dd",
+        "expected": "BALLET",
+        "predicted": "WHERE",
+        "margin": 5.097869873046875,
+        "top1_softmax_confidence_uncalibrated": 0.9887944414957294,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:567591848cdcbf12",
+        "expected": "CAGE",
+        "predicted": "FIRE",
+        "margin": 1.3846406936645508,
+        "top1_softmax_confidence_uncalibrated": 0.5399695156248191,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:2b3d1adcf95c4824",
+        "expected": "CANDY",
+        "predicted": "MEDICINE",
+        "margin": 1.9731121063232422,
+        "top1_softmax_confidence_uncalibrated": 0.720077839122945,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:33ef7e6ff99a82bd",
+        "expected": "CAT",
+        "predicted": "ROAD",
+        "margin": 1.652963638305664,
+        "top1_softmax_confidence_uncalibrated": 0.7119755839373847,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:20fa07002a00d278",
+        "expected": "COW",
+        "predicted": "WATER",
+        "margin": 9.28978157043457,
+        "top1_softmax_confidence_uncalibrated": 0.9997912196120389,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:3cd388ff7759a03f",
+        "expected": "DONKEY",
+        "predicted": "GO",
+        "margin": 4.414394378662109,
+        "top1_softmax_confidence_uncalibrated": 0.9865379067406719,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:a44d97d868811103",
+        "expected": "DUCK",
+        "predicted": "ROAD",
+        "margin": 6.205339431762695,
+        "top1_softmax_confidence_uncalibrated": 0.9940061378501619,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:2a1a60940e015513",
+        "expected": "EAGLE",
+        "predicted": "WHERE",
+        "margin": 2.577037811279297,
+        "top1_softmax_confidence_uncalibrated": 0.8794971398111893,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:04a2b80b86ae1bde",
+        "expected": "ELEPHANT",
+        "predicted": "PAIN",
+        "margin": 2.3524842262268066,
+        "top1_softmax_confidence_uncalibrated": 0.779946163273435,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:71361628cd7c23ea",
+        "expected": "ANT",
+        "predicted": "TODAY",
+        "margin": 6.478010177612305,
+        "top1_softmax_confidence_uncalibrated": 0.9983669292418523,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:c54d1d9c4dc3ddbd",
+        "expected": "BALLET",
+        "predicted": "TOMORROW",
+        "margin": 0.8515348434448242,
+        "top1_softmax_confidence_uncalibrated": 0.5400696035255292,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:ffadf9abbee0bf93",
+        "expected": "CAGE",
+        "predicted": "POLICE",
+        "margin": 3.257976531982422,
+        "top1_softmax_confidence_uncalibrated": 0.909757346028831,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:d5233374c9d3c37e",
+        "expected": "CANDY",
+        "predicted": "THIRSTY",
+        "margin": 5.594269752502441,
+        "top1_softmax_confidence_uncalibrated": 0.9941907684112178,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:882d55e31927241d",
+        "expected": "CAT",
+        "predicted": "POLICE",
+        "margin": 2.177440643310547,
+        "top1_softmax_confidence_uncalibrated": 0.8921525952820817,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:19cb18b7bd26e493",
+        "expected": "COW",
+        "predicted": "WATER",
+        "margin": 1.4886493682861328,
+        "top1_softmax_confidence_uncalibrated": 0.8064544598369597,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:c0d69a7a61d31066",
+        "expected": "DONKEY",
+        "predicted": "ROAD",
+        "margin": 0.2370433807373047,
+        "top1_softmax_confidence_uncalibrated": 0.5556784961309834,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:23b90f2902feba80",
+        "expected": "DUCK",
+        "predicted": "FATHER",
+        "margin": 1.2110633850097656,
+        "top1_softmax_confidence_uncalibrated": 0.7196190545930906,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:cfd3fdeba7292d09",
+        "expected": "EAGLE",
+        "predicted": "MORNING",
+        "margin": 0.5523490905761719,
+        "top1_softmax_confidence_uncalibrated": 0.42063603035403846,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:7bc542f3cf6bff17",
+        "expected": "ELEPHANT",
+        "predicted": "PLEASE",
+        "margin": 0.14638614654541016,
+        "top1_softmax_confidence_uncalibrated": 0.4889051617709349,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:39aeed62110802cc",
+        "expected": "ANT",
+        "predicted": "TODAY",
+        "margin": 5.217965126037598,
+        "top1_softmax_confidence_uncalibrated": 0.9920524322386325,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:931ad01b2fa7d489",
+        "expected": "BALLET",
+        "predicted": "TODAY",
+        "margin": 1.7727832794189453,
+        "top1_softmax_confidence_uncalibrated": 0.6622872712462254,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:2c85c4827a484efd",
+        "expected": "CAGE",
+        "predicted": "FIRE",
+        "margin": 0.33914947509765625,
+        "top1_softmax_confidence_uncalibrated": 0.427766968537726,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:f64fb7db8bb8ba9a",
+        "expected": "CANDY",
+        "predicted": "THANK_YOU",
+        "margin": 2.32000732421875,
+        "top1_softmax_confidence_uncalibrated": 0.8265157972479191,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:1d74116a27dd09a3",
+        "expected": "CAT",
+        "predicted": "FAMILY",
+        "margin": 1.8584089279174805,
+        "top1_softmax_confidence_uncalibrated": 0.6709894463162157,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:e8357192dab5d61a",
+        "expected": "COW",
+        "predicted": "WATER",
+        "margin": 7.621541976928711,
+        "top1_softmax_confidence_uncalibrated": 0.9994636291321642,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:2045632c3d2863f9",
+        "expected": "DONKEY",
+        "predicted": "YES",
+        "margin": 0.6952276229858398,
+        "top1_softmax_confidence_uncalibrated": 0.6514298172817841,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:80c76af4b2e8e837",
+        "expected": "DUCK",
+        "predicted": "YES",
+        "margin": 2.439807891845703,
+        "top1_softmax_confidence_uncalibrated": 0.8108609415526846,
+        "rejected": false
+      },
+      {
+        "sample_id": "OOV:d2ed1638936f5797",
+        "expected": "EAGLE",
+        "predicted": "GO",
+        "margin": 1.8914375305175781,
+        "top1_softmax_confidence_uncalibrated": 0.7702587093771878,
+        "rejected": true
+      },
+      {
+        "sample_id": "OOV:e75bf7d60b8bd235",
+        "expected": "ELEPHANT",
+        "predicted": "GO",
+        "margin": 1.7440476417541504,
+        "top1_softmax_confidence_uncalibrated": 0.7827553397483745,
+        "rejected": true
+      }
+    ]
+  },
+  "oov_false_acceptance_count": 14,
+  "oov_false_acceptance_rate": 0.4666666666666667,
+  "confidence_note": "Softmax over raw classifier scores is an uncalibrated ranking statistic, not calibrated probability of correctness."
+}

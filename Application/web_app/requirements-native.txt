@@ -1,0 +1,4 @@
+# Use Qt's Essentials modules without the optional WebEngine package.
+PySide6-Essentials==6.8.3
+requests>=2.31,<3
+pyserial>=3.5,<4

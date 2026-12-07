@@ -1,0 +1,8 @@
+{
+  "method": "cosine similarity on the existing 2,376-value normalized landmark feature; candidate threshold >=0.9999",
+  "clips_scanned": 629,
+  "fingerprints_created": 629,
+  "unreadable_caches": [],
+  "near_duplicate_candidates": [],
+  "note": "Feature similarity is a heuristic and may flag visually/gesturally similar signs; candidates require manual video review. Nothing was deleted or excluded based on this screen."
+}

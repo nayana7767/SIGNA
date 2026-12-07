@@ -1,0 +1,36 @@
+test_confidence_dropout_does_not_rearm_repeat (test_dual_isl.ComposerTests.test_confidence_dropout_does_not_rearm_repeat) ... ok
+test_different_letters_commit_independently (test_dual_isl.ComposerTests.test_different_letters_commit_independently) ... ok
+test_explicit_confirmation_allows_repeat (test_dual_isl.ComposerTests.test_explicit_confirmation_allows_repeat) ... ok
+test_hold_commits_once (test_dual_isl.ComposerTests.test_hold_commits_once) ... ok
+test_pause_and_manual_edit (test_dual_isl.ComposerTests.test_pause_and_manual_edit) ... ok
+test_release_allows_intentional_repeat (test_dual_isl.ComposerTests.test_release_allows_intentional_repeat) ... ok
+test_time_and_distinct_updates_required (test_dual_isl.ComposerTests.test_time_and_distinct_updates_required) ... ok
+test_unstable_or_low_confidence_no_commit (test_dual_isl.ComposerTests.test_unstable_or_low_confidence_no_commit) ... ok
+test_changes_reset_temporal_window (test_dual_isl.ContinuityTests.test_changes_reset_temporal_window) ... ok
+test_hand_change_and_loss_reset_identity (test_dual_isl.ContinuityTests.test_hand_change_and_loss_reset_identity) ... ok
+test_selected_hand_survives_list_reordering (test_dual_isl.ContinuityTests.test_selected_hand_survives_list_reordering) ... ok
+test_temporal_shape_at_30_and_sliding (test_dual_isl.ContinuityTests.test_temporal_shape_at_30_and_sliding) ... ok
+test_invalid_hand_rejected (test_dual_isl.PreprocessingTests.test_invalid_hand_rejected) ... ok
+test_mappings_keep_independent_order (test_dual_isl.PreprocessingTests.test_mappings_keep_independent_order) ... ok
+test_static_exact_against_reference (test_dual_isl.PreprocessingTests.test_static_exact_against_reference) ... ok
+test_temporal_exact_reference_without_max_scaling (test_dual_isl.PreprocessingTests.test_temporal_exact_reference_without_max_scaling) ... ok
+test_zero_hand_never_selected (test_dual_isl.PreprocessingTests.test_zero_hand_never_selected) ... ok
+test_real_archives_classes_and_inference (test_dual_isl.RealModelTests.test_real_archives_classes_and_inference) ... WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793369585.952922   28244 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793369589.941959   28244 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+C:\Users\asus\Documents\Codex\2026-10-30\referenced-chatgpt-conversation-this-is-an\outputs\samanvay_dfr1154\dual_isl_v1\models.py:55: RuntimeWarning: Trying to unpickle estimator LabelEncoder from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(warning, RuntimeWarning)
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+ok
+test_age_gate_live_dual_requests_loss_and_pause (test_dual_isl.SessionTests.test_age_gate_live_dual_requests_loss_and_pause) ... ok
+test_gui_redraw_preserves_pending_manual_edit (test_dual_isl.SessionTests.test_gui_redraw_preserves_pending_manual_edit) ... ok
+test_unchanged_working_reference (test_dual_isl.SessionTests.test_unchanged_working_reference) ... ok
+test_inflight_result_invalidated_on_hand_loss (test_dual_isl.WorkerTests.test_inflight_result_invalidated_on_hand_loss) ... ok
+test_latest_request_overwrites_and_stale_result_is_rejected (test_dual_isl.WorkerTests.test_latest_request_overwrites_and_stale_result_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 9.171s
+
+OK

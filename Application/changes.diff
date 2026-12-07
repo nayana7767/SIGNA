@@ -1,0 +1,1101 @@
+--- recovered/live_age_isl_complete.py
++++ live_age_isl_complete.py
+@@ -1,342 +1,115 @@
++"""Samanvay DFR1154 refinement of recovered live_age_isl_complete.py.
++ISL architecture, checkpoint loading and trained preprocessing are preserved.
++Run --help or --diagnose without importing the AI dependencies.
++"""
++import json
+ import sys
+ import time
+-import json
+ import signal
+-import inspect
+ from pathlib import Path
+-
+-# ============================================================
+-# WINDOWS FIX
+-# ============================================================
+-
+-if not hasattr(signal, "SIGALRM"):
+-    signal.SIGALRM = 14
+-
+-# ============================================================
+-# STANDARD IMPORTS
+-# ============================================================
+-
+-import cv2
+-import numpy as np
+-import requests
+-import torch
+-
+-# ============================================================
+-# PROJECT PATHS
+-# ============================================================
+-
+-# Automatically uses the folder where this script is saved.
+-PROJECT_DIR = Path(__file__).resolve().parent
+-
+-ISL_SOURCE_DIR = PROJECT_DIR / "ISL_Model_Source"
+-ISL_PRETRAINED_DIR = PROJECT_DIR / "ISL_Pretrained"
+-
+-ISL_CHECKPOINT = ISL_PRETRAINED_DIR / "best_model_new.pth"
+-ISL_CONFIG = ISL_PRETRAINED_DIR / "config.json"
+-ISL_METADATA = ISL_PRETRAINED_DIR / "metadata.json"
+-
+-MIVOLO_MODELS_DIR = PROJECT_DIR / "MiVOLO" / "models"
+-MIVOLO_DIR = MIVOLO_MODELS_DIR / "mivolo_v2"
+-YOLO_MODEL_PATH = MIVOLO_MODELS_DIR / "yolov8x_person_face.pt"
+-
+-HAND_MODEL = PROJECT_DIR / "hand_landmarker.task"
+-POSE_MODEL = PROJECT_DIR / "pose_landmarker.task"
+-
+-STREAM_URL = "http://192.168.18.83/stream"
+-
+-# ============================================================
+-# REQUIRED PROJECT FILE CHECK
+-# ============================================================
+-
+-REQUIRED_PATHS = [
+-    ISL_SOURCE_DIR,
+-    ISL_CHECKPOINT,
+-    ISL_CONFIG,
+-    ISL_METADATA,
+-    MIVOLO_DIR,
+-    YOLO_MODEL_PATH,
+-    HAND_MODEL,
+-    POSE_MODEL,
+-]
+-
+-missing_paths = [p for p in REQUIRED_PATHS if not p.exists()]
+-
+-if missing_paths:
+-    print("\n" + "=" * 70)
+-    print("REQUIRED PROJECT FILES ARE MISSING")
+-    print("=" * 70)
+-
+-    for p in missing_paths:
+-        print("MISSING:", p)
+-
+-    print("\nExpected project folder:")
+-    print(PROJECT_DIR)
+-
+-    print(
+-        "\nCopy the missing trained-model folders/files into this project "
+-        "folder, then run the script again."
+-    )
+-    print("=" * 70)
+-
+-    sys.exit(1)
+-
+-# ============================================================
+-# PYTHON PATH FOR LOCAL PROJECT MODULES
+-# ============================================================
+-
+-sys.path.insert(0, str(ISL_SOURCE_DIR))
+-sys.path.insert(0, str(MIVOLO_MODELS_DIR))
+-
+-# ============================================================
+-# THIRD-PARTY / LOCAL IMPORTS
+-# ============================================================
+-
+-from transformers import AutoImageProcessor
+-from ultralytics import YOLO
+-
+-from configs.config import Config
+-from models.two_stream_transformer import TwoStreamTransformer
+-
+-from mivolo_v2.configuration_mivolo import MiVOLOConfig
+-from mivolo_v2.modeling_mivolo import MiVOLOForImageClassification
+-
+-import mediapipe as mp
+-from mediapipe.tasks import python as mp_python
+-from mediapipe.tasks.python import vision
+-
+-# ============================================================
+-# DEVICE
+-# ============================================================
+-
+-DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+-
+-print("=" * 70)
+-print("LIVE XIAO ESP32-S3 + MiVOLO + ISL")
+-print("=" * 70)
+-print("Project:", PROJECT_DIR)
+-print("Device :", DEVICE)
+-
+-# ============================================================
+-# LOAD ISL METADATA
+-# ============================================================
+-
+-print("\nLoading ISL metadata...")
+-
+-with open(ISL_METADATA, "r", encoding="utf-8") as f:
+-    isl_metadata = json.load(f)
+-
+-CLASS_NAMES = isl_metadata.get(
+-    "class_names",
+-    [
+-        "Hospital",
+-        "How_Are_You_",
+-        "Monday",
+-        "Night",
+-        "Shoe",
+-        "Street",
+-        "Thank You",
+-        "Yellow",
+-    ],
+-)
+-
+-print("ISL classes:")
+-for i, name in enumerate(CLASS_NAMES):
+-    print(f"{i}: {str(name).strip()}")
+-
+-# ============================================================
+-# LOAD ISL CONFIGURATION
+-# ============================================================
+-
+-print("\nLoading ISL configuration...")
+-
+-with open(ISL_CONFIG, "r", encoding="utf-8") as f:
+-    isl_config_json = json.load(f)
+-
+-config = Config()
+-
+-# Support both lower-case and upper-case JSON styles.
+-num_classes = isl_config_json.get(
+-    "num_classes",
+-    isl_config_json.get("NUM_CLASSES", len(CLASS_NAMES)),
+-)
+-
+-num_frames = isl_config_json.get(
+-    "num_frames",
+-    isl_config_json.get("NUM_FRAMES", getattr(config, "NUM_FRAMES", 30)),
+-)
+-
+-image_size = isl_config_json.get(
+-    "image_size",
+-    isl_config_json.get("FRAME_SIZE", getattr(config, "FRAME_SIZE", (128, 128))),
+-)
+-
+-config.NUM_CLASSES = int(num_classes)
+-config.NUM_FRAMES = int(num_frames)
+-
+-if isinstance(image_size, int):
+-    config.FRAME_SIZE = (image_size, image_size)
+-else:
+-    config.FRAME_SIZE = tuple(image_size)
+-
+-print("NUM_CLASSES:", config.NUM_CLASSES)
+-print("NUM_FRAMES :", config.NUM_FRAMES)
+-print("FRAME_SIZE :", config.FRAME_SIZE)
+-
+-# ============================================================
+-# LOAD ISL MODEL
+-# ============================================================
+-
+-print("\nCreating ISL model...")
+-
+-isl_model = TwoStreamTransformer(config).to(DEVICE)
+-
+-checkpoint = torch.load(
+-    ISL_CHECKPOINT,
+-    map_location=DEVICE,
+-    weights_only=False,
+-)
+-
+-# If checkpoint carries the class configuration, it must agree.
+-if isinstance(checkpoint, dict) and "config" in checkpoint:
+-    ckpt_cfg = checkpoint["config"]
+-    if hasattr(ckpt_cfg, "NUM_CLASSES"):
+-        ckpt_classes = int(ckpt_cfg.NUM_CLASSES)
+-        if ckpt_classes != config.NUM_CLASSES:
+-            raise RuntimeError(
+-                f"ISL class mismatch: config has {config.NUM_CLASSES}, "
+-                f"checkpoint has {ckpt_classes}"
+-            )
+-
+-state_dict = checkpoint["model_state_dict"]
+-isl_model.load_state_dict(state_dict, strict=True)
+-isl_model.eval()
+-
+-print("ISL model loaded successfully.")
+-
+-# ============================================================
+-# LOAD MiVOLO PROCESSOR / MODEL
+-# ============================================================
+-
+-print("\nLoading MiVOLO processor...")
+-
+-processor = AutoImageProcessor.from_pretrained(
+-    str(MIVOLO_DIR),
+-    local_files_only=True,
+-    trust_remote_code=True,
+-)
+-
+-print("MiVOLO processor loaded successfully.")
+-
+-print("\nLoading MiVOLO config...")
+-
+-mivolo_config = MiVOLOConfig.from_pretrained(
+-    str(MIVOLO_DIR),
+-    local_files_only=True,
+-)
+-
+-print("MiVOLO config loaded successfully.")
+-
+-print("\nLoading MiVOLO model...")
+-
+-mivolo_model = MiVOLOForImageClassification.from_pretrained(
+-    str(MIVOLO_DIR),
+-    config=mivolo_config,
+-    local_files_only=True,
+-).to(DEVICE)
+-
+-mivolo_model.eval()
+-
+-print("MiVOLO model loaded successfully.")
+-
+-# ============================================================
+-# LOAD YOLO
+-# ============================================================
+-
+-print("\nLoading YOLO person/face detector...")
+-
+-yolo = YOLO(str(YOLO_MODEL_PATH))
+-
+-print("YOLO loaded successfully.")
+-
+-# ============================================================
+-# LOAD MEDIAPIPE TASKS
+-# ============================================================
+-
+-print("\nLoading MediaPipe Tasks...")
+-
+-hand_options = vision.HandLandmarkerOptions(
+-    base_options=mp_python.BaseOptions(
+-        model_asset_path=str(HAND_MODEL)
+-    ),
+-    running_mode=vision.RunningMode.IMAGE,
+-    num_hands=2,
+-)
+-
+-pose_options = vision.PoseLandmarkerOptions(
+-    base_options=mp_python.BaseOptions(
+-        model_asset_path=str(POSE_MODEL)
+-    ),
+-    running_mode=vision.RunningMode.IMAGE,
+-)
+-
+-hand_landmarker = vision.HandLandmarker.create_from_options(hand_options)
+-pose_landmarker = vision.PoseLandmarker.create_from_options(pose_options)
+-
+-print("MediaPipe loaded successfully.")
+-
+-# ============================================================
+-# MJPEG STREAM
+-# ============================================================
+-
+-def mjpeg_frames(url):
+-    print("\nConnecting to XIAO stream:")
+-    print(url)
+-
+-    response = requests.get(
+-        url,
+-        stream=True,
+-        timeout=15,
+-    )
+-    response.raise_for_status()
+-
+-    print("XIAO stream connected.")
+-
+-    buffer = b""
+-
+-    for chunk in response.iter_content(chunk_size=4096):
+-        if not chunk:
+-            continue
+-
+-        buffer += chunk
+-
+-        while True:
+-            start = buffer.find(b"\xff\xd8")
+-
+-            if start == -1:
+-                break
+-
+-            end = buffer.find(b"\xff\xd9", start + 2)
+-
+-            if end == -1:
+-                break
+-
+-            jpg = buffer[start:end + 2]
+-            buffer = buffer[end + 2:]
+-
+-            frame = cv2.imdecode(
+-                np.frombuffer(jpg, dtype=np.uint8),
+-                cv2.IMREAD_COLOR,
+-            )
+-
+-            if frame is not None:
+-                yield frame
+-
+-# ============================================================
+-# MEDIAPIPE LANDMARK EXTRACTION
+-# 63 left + 63 right + 28 pose = 154
+-# ============================================================
+-
+-def extract_landmarks(frame):
++from dfr1154_camera import CameraConfig, MJPEGCamera
++from age_lock import AgeLock, ClipContinuity
++from dfr1154_cli import parse_args, diagnose, emit_metrics
++
++
++def load_models(args):
++    global cv2, np, torch, mp, config, DEVICE, isl_model, CLASS_NAMES
++    global processor, mivolo_model, yolo, hand_landmarker, pose_landmarker
++    if not hasattr(signal, "SIGALRM"):
++        signal.SIGALRM = 14
++    project = args.project_dir
++    source_dir = args.isl_source_dir or project / 'ISL_Model_Source'
++    pretrained = args.isl_pretrained_dir or project / 'ISL_Pretrained'
++    mivolo_models = args.mivolo_models_dir or project / 'MiVOLO' / 'models'
++    required = [source_dir, pretrained / 'best_model_new.pth', pretrained / 'config.json',
++                pretrained / 'metadata.json', project / 'hand_landmarker.task', project / 'pose_landmarker.task']
++    if not args.skip_age and args.age is None:
++        required += [mivolo_models / 'mivolo_v2', mivolo_models / 'yolov8x_person_face.pt']
++    missing = [str(p) for p in required if not p.exists()]
++    if missing:
++        raise FileNotFoundError('Required project assets missing:\n' + '\n'.join(missing))
++    import cv2
++    import numpy as np
++    import torch
++    import mediapipe as mp
++    from mediapipe.tasks import python as mp_python
++    from mediapipe.tasks.python import vision
++    # The recovered custom image processor imports mivolo.data.misc.
++    sys.path.insert(0, str(mivolo_models.parent))
++    sys.path.insert(0, str(mivolo_models))
++    sys.path.insert(0, str(source_dir))
++    from configs.config import Config
++    from models.two_stream_transformer import TwoStreamTransformer
++    DEVICE = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
++    metadata = json.loads((pretrained / 'metadata.json').read_text(encoding='utf-8'))
++    CLASS_NAMES = metadata.get('class_names')
++    if not CLASS_NAMES:
++        raise ValueError('metadata.json must contain the checkpoint class_names; no invented label fallback')
++    data = json.loads((pretrained / 'config.json').read_text(encoding='utf-8'))
++    config = Config()
++    config.NUM_CLASSES = int(data.get('num_classes', data.get('NUM_CLASSES', len(CLASS_NAMES))))
++    config.NUM_FRAMES = int(data.get('num_frames', data.get('NUM_FRAMES', getattr(config, 'NUM_FRAMES', 30))))
++    size = data.get('image_size', data.get('FRAME_SIZE', getattr(config, 'FRAME_SIZE', (128, 128))))
++    config.FRAME_SIZE = (size, size) if isinstance(size, int) else tuple(size)
++    if len(CLASS_NAMES) != config.NUM_CLASSES or config.NUM_FRAMES < 1:
++        raise ValueError('Metadata/config class count or frame count mismatch')
++    isl_model = TwoStreamTransformer(config).to(DEVICE)
++    checkpoint = torch.load(pretrained / 'best_model_new.pth', map_location=DEVICE, weights_only=False)
++    if isinstance(checkpoint, dict) and 'config' in checkpoint:
++        ckpt_cfg = checkpoint['config']
++        count = ckpt_cfg.get('NUM_CLASSES', ckpt_cfg.get('num_classes')) if isinstance(ckpt_cfg, dict) else getattr(ckpt_cfg, 'NUM_CLASSES', None)
++        if count is not None and int(count) != config.NUM_CLASSES:
++            raise ValueError('Checkpoint/config class count mismatch')
++    isl_model.load_state_dict(checkpoint['model_state_dict'], strict=True)
++    isl_model.eval()
++    if not args.skip_age and args.age is None:
++        from transformers import AutoImageProcessor
++        from ultralytics import YOLO
++        from mivolo_v2.configuration_mivolo import MiVOLOConfig
++        from mivolo_v2.modeling_mivolo import MiVOLOForImageClassification
++        path = str(mivolo_models / 'mivolo_v2')
++        processor = AutoImageProcessor.from_pretrained(path, local_files_only=True, trust_remote_code=True)
++        age_config = MiVOLOConfig.from_pretrained(path, local_files_only=True)
++        mivolo_model = MiVOLOForImageClassification.from_pretrained(path, config=age_config, local_files_only=True).to(DEVICE)
++        mivolo_model.eval()
++        yolo = YOLO(str(mivolo_models / 'yolov8x_person_face.pt'))
++        names = yolo.names.values() if isinstance(yolo.names, dict) else yolo.names
++        if 'face' not in [str(v).lower() for v in names]:
++            raise ValueError('Age detector must expose a face class; ordinary YOLO person-only weights cannot be used')
++    load_tracking(args)
++
++
++def load_tracking(args):
++    global cv2, np, mp, hand_landmarker, pose_landmarker
++    global TRACKING_MODE, TRACKING_TIMESTAMP, TRACKING_COUNTS
++    import cv2
++    import numpy as np
++    import mediapipe as mp
++    from mediapipe.tasks import python as mp_python
++    from mediapipe.tasks.python import vision
++    project = args.project_dir
++    TRACKING_MODE = args.tracking_mode
++    TRACKING_TIMESTAMP = -1
++    TRACKING_COUNTS = dict(frames=0, hands=0, pose=0, errors=0)
++    mode = vision.RunningMode.VIDEO if TRACKING_MODE == 'video' else vision.RunningMode.IMAGE
++    hand_landmarker = vision.HandLandmarker.create_from_options(vision.HandLandmarkerOptions(
++        base_options=mp_python.BaseOptions(model_asset_path=str(project / 'hand_landmarker.task')),
++        running_mode=mode, num_hands=2,
++        min_hand_detection_confidence=args.tracking_confidence,
++        min_hand_presence_confidence=args.tracking_confidence,
++        min_tracking_confidence=args.tracking_confidence))
++    try:
++        pose_landmarker = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
++            base_options=mp_python.BaseOptions(model_asset_path=str(project / 'pose_landmarker.task')),
++            running_mode=mode, num_poses=1, min_pose_detection_confidence=args.tracking_confidence,
++            min_pose_presence_confidence=args.tracking_confidence,
++            min_tracking_confidence=args.tracking_confidence))
++    except Exception:
++        hand_landmarker.close()
++        raise
++
++def extract_landmarks(frame, timestamp_ms=None):
++    global TRACKING_TIMESTAMP
+     try:
+         rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+ 
+@@ -355,8 +128,17 @@
+             data=square,
+         )
+ 
+-        hand_result = hand_landmarker.detect(mp_image)
+-        pose_result = pose_landmarker.detect(mp_image)
++        if TRACKING_MODE == 'video':
++            timestamp = max(TRACKING_TIMESTAMP + 1, int(timestamp_ms if timestamp_ms is not None else time.monotonic() * 1000))
++            TRACKING_TIMESTAMP = timestamp
++            hand_result = hand_landmarker.detect_for_video(mp_image, timestamp)
++            pose_result = pose_landmarker.detect_for_video(mp_image, timestamp)
++        else:
++            hand_result = hand_landmarker.detect(mp_image)
++            pose_result = pose_landmarker.detect(mp_image)
++        TRACKING_COUNTS['frames'] += 1
++        TRACKING_COUNTS['hands'] += len(hand_result.hand_landmarks)
++        TRACKING_COUNTS['pose'] += bool(pose_result.pose_landmarks)
+ 
+         left_hand = np.zeros(63, dtype=np.float32)
+         right_hand = np.zeros(63, dtype=np.float32)
+@@ -451,12 +233,10 @@
+         return output
+ 
+     except Exception as e:
++        TRACKING_COUNTS['errors'] += 1
+         print("Landmark extraction warning:", repr(e))
+         return np.zeros(154, dtype=np.float32)
+ 
+-# ============================================================
+-# LANDMARK INTERPOLATION
+-# ============================================================
+ 
+ def interpolate_landmarks(landmarks_seq):
+     arr = np.array(landmarks_seq, dtype=np.float32)
+@@ -492,9 +272,6 @@
+ 
+     return out
+ 
+-# ============================================================
+-# LANDMARK NORMALIZATION
+-# ============================================================
+ 
+ def normalize_landmarks(landmarks):
+     landmarks = np.asarray(
+@@ -575,9 +352,6 @@
+ 
+     return normalized
+ 
+-# ============================================================
+-# VISUAL PREPROCESSING
+-# ============================================================
+ 
+ def prepare_frames(frames):
+     processed = []
+@@ -610,9 +384,6 @@
+ 
+     return np.stack(processed).astype(np.float32)
+ 
+-# ============================================================
+-# ISL PREDICTION
+-# ============================================================
+ 
+ def predict_isl(frames, landmarks):
+     visual = prepare_frames(frames)
+@@ -664,9 +435,6 @@
+         probabilities.cpu().numpy(),
+     )
+ 
+-# ============================================================
+-# MiVOLO UTILITIES
+-# ============================================================
+ 
+ def to_tensor(value):
+     if isinstance(value, torch.Tensor):
+@@ -697,58 +465,6 @@
+     return inputs
+ 
+ 
+-def run_mivolo(processed):
+-    """
+-    Support both known MiVOLO forward APIs:
+-      1) model(faces_input=..., body_input=...)
+-      2) model(pixel_values=...)
+-      3) model(**processor_output)
+-    """
+-    inputs = processor_to_inputs(processed)
+-
+-    forward_params = inspect.signature(
+-        mivolo_model.forward
+-    ).parameters
+-
+-    # Most local MiVOLO custom implementations expose pixel_values
+-    # from the image processor and expect face/body inputs.
+-    if (
+-        "faces_input" in forward_params
+-        and "body_input" in forward_params
+-    ):
+-        pixel_values = inputs.get("pixel_values")
+-
+-        if pixel_values is None:
+-            if len(inputs) == 1:
+-                pixel_values = next(iter(inputs.values()))
+-            else:
+-                raise KeyError(
+-                    "MiVOLO processor did not return pixel_values."
+-                )
+-
+-        return mivolo_model(
+-            faces_input=pixel_values,
+-            body_input=pixel_values.clone(),
+-        )
+-
+-    if "pixel_values" in forward_params:
+-        pixel_values = inputs.get("pixel_values")
+-
+-        if pixel_values is None:
+-            if len(inputs) == 1:
+-                pixel_values = next(iter(inputs.values()))
+-            else:
+-                raise KeyError(
+-                    "MiVOLO processor did not return pixel_values."
+-                )
+-
+-        return mivolo_model(
+-            pixel_values=pixel_values
+-        )
+-
+-    return mivolo_model(**inputs)
+-
+-
+ def extract_age_from_output(output):
+     if hasattr(output, "age_output"):
+         value = output.age_output
+@@ -782,86 +498,6 @@
+ 
+     return None
+ 
+-# ============================================================
+-# MiVOLO AGE PREDICTION
+-# ============================================================
+-
+-def predict_age(frame):
+-    try:
+-        # ---------------- YOLO ----------------
+-
+-        results = yolo(
+-            frame,
+-            verbose=False,
+-        )
+-
+-        best_crop = None
+-        best_area = 0
+-
+-        for result in results:
+-            if result.boxes is None:
+-                continue
+-
+-            for box in result.boxes:
+-                xyxy = (
+-                    box.xyxy[0]
+-                    .detach()
+-                    .cpu()
+-                    .numpy()
+-                )
+-
+-                x1, y1, x2, y2 = map(int, xyxy)
+-
+-                x1 = max(0, x1)
+-                y1 = max(0, y1)
+-                x2 = min(frame.shape[1], x2)
+-                y2 = min(frame.shape[0], y2)
+-
+-                if x2 <= x1 or y2 <= y1:
+-                    continue
+-
+-                area = (x2 - x1) * (y2 - y1)
+-
+-                if area > best_area:
+-                    best_area = area
+-                    best_crop = frame[y1:y2, x1:x2]
+-
+-        if best_crop is None or best_crop.size == 0:
+-            return None
+-
+-        # The local custom processor previously required
+-        # List[numpy.ndarray], not PIL and not return_tensors="pt".
+-        rgb = cv2.cvtColor(
+-            best_crop,
+-            cv2.COLOR_BGR2RGB,
+-        )
+-
+-        processed = processor(
+-            images=[rgb]
+-        )
+-
+-        with torch.no_grad():
+-            output = run_mivolo(processed)
+-
+-        age = extract_age_from_output(output)
+-
+-        if age is None:
+-            print("\nMiVOLO output did not expose an age value.")
+-            print("Output type:", type(output))
+-            print(output)
+-
+-        return age
+-
+-    except Exception as e:
+-        print(
+-            "\nAge prediction error:",
+-            repr(e),
+-        )
+-        return None
+-
+-# ============================================================
+-# AGE GROUP
+-# ============================================================
+ 
+ def get_age_group(age):
+     if age is None:
+@@ -878,244 +514,187 @@
+ 
+     return "Senior"
+ 
+-# ============================================================
+-# MAIN
+-# ============================================================
+-
+-def main():
+-    print("\n" + "=" * 70)
+-    print("STARTING LIVE SYSTEM")
+-    print("=" * 70)
+-
+-    stream = mjpeg_frames(STREAM_URL)
+-
+-    print("\nWaiting for XIAO camera frame...")
+-
++
++def predict_tracked_age(frame, state, now):
++    """Estimate only the selected face, paired with its containing person crop."""
++    faces, persons = [], []
++    h, w = frame.shape[:2]
++    for result in yolo(frame, verbose=False):
++        if result.boxes is None:
++            continue
++        for box in result.boxes:
++            if float(box.conf[0].item()) < 0.5:
++                continue
++            label = str(yolo.names[int(box.cls[0].item())]).lower()
++            if label not in ('face', 'person'):
++                continue
++            x1, y1, x2, y2 = map(int, box.xyxy[0].detach().cpu().tolist())
++            bbox = (max(0, x1), max(0, y1), min(w, x2), min(h, y2))
++            if bbox[2] - bbox[0] < 24 or bbox[3] - bbox[1] < 24:
++                continue
++            (faces if label == 'face' else persons).append(bbox)
++    chosen = state.select(faces, now, frame.shape)
++    if chosen is None:
++        return None
++    x1, y1, x2, y2 = chosen
++    face = frame[y1:y2, x1:x2]
++    containing = [p for p in persons if p[0] <= x1 and p[1] <= y1 and p[2] >= x2 and p[3] >= y2]
++    person = min(containing, key=lambda p: (p[2] - p[0]) * (p[3] - p[1])) if containing else None
++    body = frame[person[1]:person[3], person[0]:person[2]] if person else None
++    # The recovered custom processor's prepare_classification_images performs
++    # BGR->RGB itself. Supply BGR and never duplicate a face as the body input.
++    face_inputs = processor_to_inputs(processor(images=[face]))
++    body_inputs = processor_to_inputs(processor(images=[body]))
++    with torch.no_grad():
++        output = mivolo_model(faces_input=face_inputs['pixel_values'], body_input=body_inputs['pixel_values'])
++    return extract_age_from_output(output)
++
++
++def run(args):
++    load_models(args)
++    sequence = 0
++    age = args.age
++    age_state = AgeLock(seconds=args.age_seconds)
++    frames, landmarks, frame_times = [], [], []
++    continuity = ClipContinuity(args.max_clip_gap)
++    now = time.monotonic()
++    started = last_report = now
++    age_deadline = now + args.age_timeout
++    waiting_deadline = now + args.startup_timeout
++    phase = 'age' if age is None and not args.skip_age else 'isl'
++    clip_deadline = None
++    last_epoch = None
++    processed = 0
++    process_ms = 0.0
++    frame_age_at_start_ms = 0.0
++    clip_resets = 0
+     try:
+-        first_frame = next(stream)
+-
+-    except StopIteration:
+-        print("ERROR: Could not get a camera frame.")
+-        return
+-
+-    print("Camera frame:", first_frame.shape)
+-
+-    # ========================================================
+-    # AGE PHASE
+-    # Startup only. Age is then locked.
+-    # ========================================================
+-
+-    print("\n" + "=" * 70)
+-    print("AGE ESTIMATION PHASE")
+-    print("=" * 70)
+-
+-    age_samples = []
+-    age_start = time.time()
+-
+-    while time.time() - age_start < 7:
+-        try:
+-            frame = next(stream)
+-
+-        except StopIteration:
+-            break
+-
+-        age = predict_age(frame)
+-
+-        if age is not None and np.isfinite(age):
+-            age_samples.append(float(age))
+-
+-            print(
+-                f"\rAge sample: {age:.1f}",
+-                end="",
+-                flush=True,
+-            )
+-
+-    print()
+-
+-    if age_samples:
+-        age = float(np.median(age_samples))
+-        age_group = get_age_group(age)
+-
+-        print(f"Estimated age: {age:.1f}")
+-        print(f"Age group    : {age_group}")
+-        print(f"Samples used : {len(age_samples)}")
+-
+-    else:
+-        age = None
+-        age_group = "Unknown"
+-
+-        print("Could not estimate age.")
+-
+-    print("\nAge estimation finished.")
+-    print("Age is now locked; MiVOLO will not run during ISL recognition.")
+-
+-    # ========================================================
+-    # ISL PHASE
+-    # ========================================================
+-
+-    print("\n" + "=" * 70)
+-    print(
+-        f"COLLECTING {config.NUM_FRAMES} FRAMES FOR ISL"
+-    )
+-    print("=" * 70)
+-
+-    frames = []
+-    landmarks_seq = []
+-
+-    while len(frames) < config.NUM_FRAMES:
+-        try:
+-            frame = next(stream)
+-
+-        except StopIteration:
+-            print("Camera stream ended.")
+-            return
+-
+-        landmarks = extract_landmarks(frame)
+-
+-        frames.append(frame)
+-        landmarks_seq.append(landmarks)
+-
+-        print(
+-            f"\rFrame {len(frames):02d}/{config.NUM_FRAMES}",
+-            end="",
+-            flush=True,
+-        )
+-
+-    print()
+-
+-    # ========================================================
+-    # VERIFY INPUTS
+-    # ========================================================
+-
+-    print("\nPreparing ISL input...")
+-
+-    visual_test = prepare_frames(frames)
+-
+-    landmarks_test = normalize_landmarks(
+-        interpolate_landmarks(
+-            landmarks_seq
+-        )
+-    )
+-
+-    print("Visual input   :", visual_test.shape)
+-    print("Landmark input :", landmarks_test.shape)
+-
+-    # ========================================================
+-    # PREDICT SIGN
+-    # ========================================================
+-
+-    print("\nRunning ISL model...")
+-
+-    (
+-        predicted_index,
+-        predicted_sign,
+-        confidence,
+-        probabilities,
+-    ) = predict_isl(
+-        frames,
+-        landmarks_seq,
+-    )
+-
+-    # ========================================================
+-    # RESULT
+-    # ========================================================
+-
+-    print("\n" + "=" * 70)
+-    print("FINAL RESULT")
+-    print("=" * 70)
+-
+-    if age is not None:
+-        print(f"Age            : {age:.1f}")
+-    else:
+-        print("Age            : Unknown")
+-
+-    print(f"Age group      : {age_group}")
+-    print(
+-        f"Predicted sign : "
+-        f"{str(predicted_sign).strip()}"
+-    )
+-    print(
+-        f"Confidence     : "
+-        f"{confidence * 100:.2f}%"
+-    )
+-
+-    print("\nAll class probabilities:")
+-
+-    for i, prob in enumerate(probabilities):
+-        name = str(CLASS_NAMES[i]).strip()
+-
+-        print(
+-            f"{i}: "
+-            f"{name:20s} "
+-            f"{prob * 100:.2f}%"
+-        )
+-
+-    print("=" * 70)
+-
+-    # ========================================================
+-    # DISPLAY FINAL FRAME
+-    # ========================================================
+-
+-    display_frame = frames[-1].copy()
+-
+-    age_text = (
+-        f"Age: {age:.1f} ({age_group})"
+-        if age is not None
+-        else "Age: Unknown"
+-    )
+-
+-    cv2.putText(
+-        display_frame,
+-        age_text,
+-        (20, 40),
+-        cv2.FONT_HERSHEY_SIMPLEX,
+-        0.8,
+-        (0, 255, 0),
+-        2,
+-    )
+-
+-    cv2.putText(
+-        display_frame,
+-        f"Sign: {str(predicted_sign).strip()}",
+-        (20, 80),
+-        cv2.FONT_HERSHEY_SIMPLEX,
+-        0.8,
+-        (0, 255, 0),
+-        2,
+-    )
+-
+-    cv2.putText(
+-        display_frame,
+-        f"Confidence: {confidence * 100:.1f}%",
+-        (20, 120),
+-        cv2.FONT_HERSHEY_SIMPLEX,
+-        0.75,
+-        (0, 255, 0),
+-        2,
+-    )
+-
+-    cv2.imshow(
+-        "XIAO ISL System",
+-        display_frame,
+-    )
+-
+-    print("\nPress Q or ESC to close.")
+-
+-    while True:
+-        key = cv2.waitKey(100) & 0xFF
+-
+-        if key in (
+-            ord("q"),
+-            ord("Q"),
+-            27,
+-        ):
+-            break
+-
+-    cv2.destroyAllWindows()
+-
+-# ============================================================
+-# RUN
+-# ============================================================
+-
+-if __name__ == "__main__":
+-    main()
++        with MJPEGCamera(args.camera) as camera:
++            while True:
++                packet = camera.read(sequence, timeout=.25)
++                now = time.monotonic()
++                if packet is None:
++                    if phase == 'age' and now >= age_deadline:
++                        print('No stable age lock before deadline; continuing with age Unknown.')
++                        phase = 'isl'
++                    if now >= waiting_deadline:
++                        raise TimeoutError('No fresh camera frame before deadline: ' + str(camera.stats()))
++                else:
++                    sequence = packet.sequence
++                    waiting_deadline = now + args.startup_timeout
++                    frame_age_at_start_ms = (now - packet.received_at) * 1000
++                    if last_epoch is not None and packet.epoch != last_epoch:
++                        if age_state.value is None:
++                            age_state.reset()
++                    last_epoch = packet.epoch
++                    began = time.monotonic()
++                    frame = packet.frame
++                    if phase == 'age':
++                        if now >= age_deadline:
++                            print('No stable age lock before deadline; continuing with age Unknown.')
++                            phase = 'isl'
++                        else:
++                            candidate = predict_tracked_age(frame, age_state, packet.received_at)
++                            age = age_state.add(candidate, packet.received_at)
++                            if age is not None:
++                                print(f'Age locked: {age:.1f}; {len(age_state.samples)} samples. MiVOLO stops for ISL.')
++                                phase = 'isl'
++                            process_ms = (time.monotonic() - began) * 1000
++                            processed += 1
++                            # Do not reuse a slow age-inference frame in a sign clip.
++                            if phase == 'isl':
++                                continue
++                    if phase == 'isl':
++                        if clip_deadline is None:
++                            clip_deadline = now + args.clip_timeout
++                        if not continuity.accept(packet):
++                            frames.clear()
++                            landmarks.clear()
++                            frame_times.clear()
++                            clip_resets += 1
++                        landmarks.append(extract_landmarks(frame, int(packet.received_at * 1000)))
++                        frames.append(frame)
++                        frame_times.append(packet.received_at)
++                        process_ms = (time.monotonic() - began) * 1000
++                        processed += 1
++                    if not args.no_display:
++                        display = frame.copy()
++                        text = (f'Age measuring: {len(age_state.samples)} valid samples' if phase == 'age'
++                                else f'ISL: {len(frames)}/{config.NUM_FRAMES}; Age: {age if age is not None else "Unknown"}')
++                        cv2.putText(display, text, (12, 30), cv2.FONT_HERSHEY_SIMPLEX, .6, (0, 255, 0), 2)
++                        cv2.imshow('Samanvay DFR1154', display)
++                if now - last_report >= 1:
++                    emit_metrics(args.metrics, dict(phase=phase, elapsed_seconds=now - started,
++                        processing_fps=processed / max(.001, now - started), process_ms=process_ms,
++                        frame_age_at_start_ms=frame_age_at_start_ms, clip_frames=len(frames),
++                        clip_resets=clip_resets, age_samples=len(age_state.samples), tracking=dict(TRACKING_COUNTS),
++                        **camera.stats()))
++                    last_report = now
++                if not args.no_display:
++                    key = cv2.waitKey(1) & 0xff
++                    if key in (ord('q'), 27):
++                        return 0
++                    if key == ord('r'):
++                        age_state.reset()
++                        age = args.age
++                        frames.clear()
++                        landmarks.clear()
++                        frame_times.clear()
++                        continuity = ClipContinuity(args.max_clip_gap)
++                        clip_deadline = None
++                        phase = 'age' if age is None and not args.skip_age else 'isl'
++                        age_deadline = time.monotonic() + args.age_timeout
++                        print('Session reset requested.')
++                if len(frames) >= config.NUM_FRAMES:
++                    capture_stats = camera.stats()
++                    break
++                if clip_deadline is not None and time.monotonic() >= clip_deadline:
++                    raise TimeoutError('Could not collect a continuous ISL clip; inspect FPS and max-clip-gap')
++            # Release the HTTP stream before inference and final display.
++        began = time.monotonic()
++        index, sign, confidence, probabilities = predict_isl(frames, landmarks)
++        result = dict(phase='result', age=age, age_group=get_age_group(age), sign=str(sign).strip(),
++                      class_index=index, confidence=confidence, probabilities=probabilities.tolist(),
++                      clip_seconds=frame_times[-1] - frame_times[0],
++                      frame_timestamps=frame_times, tracking=dict(TRACKING_COUNTS),
++                      inference_ms=(time.monotonic() - began) * 1000, **capture_stats)
++        emit_metrics(args.metrics, result)
++        if not args.no_display:
++            display = frames[-1].copy()
++            cv2.putText(display, f'{str(sign).strip()} ({confidence * 100:.1f}%)', (12, 65),
++                        cv2.FONT_HERSHEY_SIMPLEX, .8, (0, 255, 0), 2)
++            cv2.imshow('Samanvay DFR1154', display)
++            print('Press Q or Escape to close.')
++            while cv2.waitKey(100) & 0xff not in (ord('q'), 27):
++                pass
++        return 0
++    finally:
++        hand_landmarker.close()
++        pose_landmarker.close()
++        if not args.no_display:
++            cv2.destroyAllWindows()
++
++
++def main(argv=None):
++    args = parse_args(argv)
++    try:
++        if args.diagnose_tracking:
++            load_tracking(args)
++            try:
++                return diagnose(args, lambda p: extract_landmarks(p.frame, int(p.received_at * 1000)),
++                                lambda: dict(TRACKING_COUNTS))
++            finally:
++                hand_landmarker.close()
++                pose_landmarker.close()
++        return diagnose(args) if args.diagnose else run(args)
++    except KeyboardInterrupt:
++        return 130
++    except Exception as exc:
++        print(f'Samanvay: {type(exc).__name__}: {exc}', file=sys.stderr)
++        return 2
++
++
++if __name__ == '__main__':
++    raise SystemExit(main())
++
++

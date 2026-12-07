@@ -1,0 +1,701 @@
+{
+  "dataset": "INCLUDE / AI4Bharat OpenHands labelled poses",
+  "zenodo_record": "https://zenodo.org/records/6674324",
+  "original_dataset_record": "https://zenodo.org/records/4010759",
+  "license": "CC-BY-4.0",
+  "target_labels": [
+    "AFTERNOON",
+    "CARD",
+    "HOSPITAL",
+    "MONEY",
+    "TRAIN"
+  ],
+  "official_split_counts": {
+    "AFTERNOON": {
+      "train": 13,
+      "test": 1
+    },
+    "CARD": {
+      "train": 11,
+      "test": 3
+    },
+    "HOSPITAL": {
+      "train": 16,
+      "test": 4
+    },
+    "MONEY": {
+      "train": 11,
+      "test": 3
+    },
+    "TRAIN": {
+      "train": 17,
+      "test": 4
+    }
+  },
+  "files": [
+    {
+      "label": "AFTERNOON",
+      "split": "test",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_5514.pkl",
+      "file": "data\\AFTERNOON\\MVI_5514.pkl",
+      "bytes": 122648,
+      "sha256": "6cf8cb0b5060e943c4ccee3ed510fa88a7c1230f1c21d0b6811ec2819f433748"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_4655.pkl",
+      "file": "data\\AFTERNOON\\MVI_4655.pkl",
+      "bytes": 110648,
+      "sha256": "bb4c17cedc1ffa38d807aa52685eb87b3f9a7385c9496b6f4719cf856fd87751"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_4656.pkl",
+      "file": "data\\AFTERNOON\\MVI_4656.pkl",
+      "bytes": 113048,
+      "sha256": "318fc22df622d824bc71e65b3e4d445b3d6aab3cdc34e53ca7cebdd485e6d1ee"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_4657.pkl",
+      "file": "data\\AFTERNOON\\MVI_4657.pkl",
+      "bytes": 122648,
+      "sha256": "f8ffc2fe5837d93692fbe5adf081f9c88ea108f6b3d112ecb278513b2aa5cc4c"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_4658.pkl",
+      "file": "data\\AFTERNOON\\MVI_4658.pkl",
+      "bytes": 115448,
+      "sha256": "8c3c5863b4954caff7befc1f325f020be0af13596c528bc9d9a2d91f2c55cc08"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_5063.pkl",
+      "file": "data\\AFTERNOON\\MVI_5063.pkl",
+      "bytes": 125048,
+      "sha256": "99e542c7dd68e2d439cdf42f8fc13172a01a7b321e3753aead59b809dca3d69d"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_5064.pkl",
+      "file": "data\\AFTERNOON\\MVI_5064.pkl",
+      "bytes": 115448,
+      "sha256": "5f97310d312dc46e44500c50a7e9886b3b7fe2abb56237811dbdef738c09a151"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_5065.pkl",
+      "file": "data\\AFTERNOON\\MVI_5065.pkl",
+      "bytes": 120248,
+      "sha256": "67d6c6409132f111056c35d969d064110510878436f40f8c9b4624526d52d038"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_5511.pkl",
+      "file": "data\\AFTERNOON\\MVI_5511.pkl",
+      "bytes": 96248,
+      "sha256": "4e64a1e78a0f264061f660066ffabb1f79eaf17304d037db5358c111ddf5645a"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_5512.pkl",
+      "file": "data\\AFTERNOON\\MVI_5512.pkl",
+      "bytes": 101048,
+      "sha256": "9c1cc541a99a17ff71fa0e328b69cd235fa69a4cec2fc7a08d6a05544404d56a"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_5513.pkl",
+      "file": "data\\AFTERNOON\\MVI_5513.pkl",
+      "bytes": 91448,
+      "sha256": "85fb825d7a17e6a6ca567fce46f963014b6c31d6c4bd591968dfd9f8d965ba80"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_9191.pkl",
+      "file": "data\\AFTERNOON\\MVI_9191.pkl",
+      "bytes": 129848,
+      "sha256": "797f013c773e669a6c196492eced5055d1ae9b3bc49684faceffe03ab1aa1b41"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_9192.pkl",
+      "file": "data\\AFTERNOON\\MVI_9192.pkl",
+      "bytes": 137048,
+      "sha256": "05dd0fc00c88bb50e51b1866a3a4775232cf225030db9d23ef60255079e50b5e"
+    },
+    {
+      "label": "AFTERNOON",
+      "split": "train",
+      "source_member": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_9193.pkl",
+      "file": "data\\AFTERNOON\\MVI_9193.pkl",
+      "bytes": 149048,
+      "sha256": "1372c9fdd3ceea380cf290a344cdcd7561269afca1a8421447a813a1e22cd6a2"
+    },
+    {
+      "label": "CARD",
+      "split": "test",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_4447.pkl",
+      "file": "data\\CARD\\MVI_4447.pkl",
+      "bytes": 149048,
+      "sha256": "2da9daf2d34fbb655a3b78cbe7d2b6be33b07be6fb9eb5d0b8a371c9038b1497"
+    },
+    {
+      "label": "CARD",
+      "split": "test",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_4448.pkl",
+      "file": "data\\CARD\\MVI_4448.pkl",
+      "bytes": 149048,
+      "sha256": "05629d6d2cb69904fc841eca2999bb2006cc442d1d555874745003fbfcde6416"
+    },
+    {
+      "label": "CARD",
+      "split": "test",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_8852.pkl",
+      "file": "data\\CARD\\MVI_8852.pkl",
+      "bytes": 211448,
+      "sha256": "3944d402e34ee98122e4ce93b36a6e5bdb3c303ed489da0b407db7d0f4996b94"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_4445.pkl",
+      "file": "data\\CARD\\MVI_4445.pkl",
+      "bytes": 129848,
+      "sha256": "53bed3c0c3db90f878f19b489a5576444d6d20f8227c063502b4aee5a84e3a52"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_4446.pkl",
+      "file": "data\\CARD\\MVI_4446.pkl",
+      "bytes": 134648,
+      "sha256": "46a155df6d92f76dee02e52a44e0a42b227407e4de3e212c78678d3e0c4fa029"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_4950.pkl",
+      "file": "data\\CARD\\MVI_4950.pkl",
+      "bytes": 158648,
+      "sha256": "e4854719aca6f0eb63f7996805a963c32c07fb80feed48f811c00d6f390254bc"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_4951.pkl",
+      "file": "data\\CARD\\MVI_4951.pkl",
+      "bytes": 168248,
+      "sha256": "0cf6b48a84d9fe232a6917aea57db8b2d07d3b3ed05173d8025aaba6196fa73b"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_4952.pkl",
+      "file": "data\\CARD\\MVI_4952.pkl",
+      "bytes": 146648,
+      "sha256": "c6010494de54a5e18e02ad81582920cd261d9ac6c01ab9f9df2fbf9445940021"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_8851.pkl",
+      "file": "data\\CARD\\MVI_8851.pkl",
+      "bytes": 199448,
+      "sha256": "e1e509f601ce32ef527fe382a3cada2c8f11d9bf29e0c6d682fa56774c147789"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_8853.pkl",
+      "file": "data\\CARD\\MVI_8853.pkl",
+      "bytes": 194648,
+      "sha256": "bdffa98e76dbc7cc3513eabe2817604a8a60a80599899b4522e7e9cc12ba1aa9"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_8854.pkl",
+      "file": "data\\CARD\\MVI_8854.pkl",
+      "bytes": 199448,
+      "sha256": "841ffa8b3dbefd30fa3cecda4f46a72a5e8711a2f44729e6b99d9cbb5b52fbf2"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_9082.pkl",
+      "file": "data\\CARD\\MVI_9082.pkl",
+      "bytes": 175448,
+      "sha256": "b174392ae5e69e69056a36db5e0c06890bb45ac111db22f8eda89c01deddc314"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_9083.pkl",
+      "file": "data\\CARD\\MVI_9083.pkl",
+      "bytes": 189848,
+      "sha256": "24e75d104d3f01974587774457a9e65ff4bfecdc9fe80390e800a20a2345478d"
+    },
+    {
+      "label": "CARD",
+      "split": "train",
+      "source_member": "Pose_Signs/Home/48. Card/MVI_9084.pkl",
+      "file": "data\\CARD\\MVI_9084.pkl",
+      "bytes": 192248,
+      "sha256": "ef0d055044210afb398ba2a6043718d1c402514af26197b6e061d8caf6de6635"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "test",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3481.pkl",
+      "file": "data\\HOSPITAL\\MVI_3481.pkl",
+      "bytes": 165848,
+      "sha256": "fa2a825eda1a834e17db49384673abdad6634cb953abf7f2471f725c02f3f1d0"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "test",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3483.pkl",
+      "file": "data\\HOSPITAL\\MVI_3483.pkl",
+      "bytes": 146648,
+      "sha256": "ea300f8ce08fbea844c39743152de43dfb1bcdcf46eaa6087ba423040d8b640a"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "test",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3639.pkl",
+      "file": "data\\HOSPITAL\\MVI_3639.pkl",
+      "bytes": 129848,
+      "sha256": "edd4221fc3811e7535d5f9db4efa45d8452e96990b6cb75632f7b42eacec15c8"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "test",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3640.pkl",
+      "file": "data\\HOSPITAL\\MVI_3640.pkl",
+      "bytes": 134648,
+      "sha256": "cd6f7163c8f16c1f7600d1301aafa03ede38d956fe7037cbe17d0d4b3bdb96c2"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3315.pkl",
+      "file": "data\\HOSPITAL\\MVI_3315.pkl",
+      "bytes": 194648,
+      "sha256": "363b46b76c04129ff3b131e692e6c1477979df925d0810d426a504bf4ef61285"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3316.pkl",
+      "file": "data\\HOSPITAL\\MVI_3316.pkl",
+      "bytes": 180248,
+      "sha256": "3a1a0ef3f3993bbc2320924742ed775ca4915a884e3d4662f5d94bcbb372d96d"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3317.pkl",
+      "file": "data\\HOSPITAL\\MVI_3317.pkl",
+      "bytes": 170648,
+      "sha256": "f56f08c5407f56a3470d3a0ad65ddafba3a673d34a33796ddaec31af84ff7913"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3318.pkl",
+      "file": "data\\HOSPITAL\\MVI_3318.pkl",
+      "bytes": 173048,
+      "sha256": "8fa9d1fa801551aeb725bf617f28c8a4dc20cfb61411ac5b05f2ac30eed8d7b5"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3397.pkl",
+      "file": "data\\HOSPITAL\\MVI_3397.pkl",
+      "bytes": 187448,
+      "sha256": "e7771506be7cc9b9cecb13d6ff41a4cdad56edd3afd23e2da0f641e066e68ba2"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3398.pkl",
+      "file": "data\\HOSPITAL\\MVI_3398.pkl",
+      "bytes": 168248,
+      "sha256": "5acce8d44cecd5ceabd3fb346449291507d0ecf85df9669c7c81ac62c0d9ff10"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3399.pkl",
+      "file": "data\\HOSPITAL\\MVI_3399.pkl",
+      "bytes": 156248,
+      "sha256": "8f2ed28ce856bf0cddeea5fa5cc1297db9164657bd7108c9303f27ad2e5f00ff"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3400.pkl",
+      "file": "data\\HOSPITAL\\MVI_3400.pkl",
+      "bytes": 170648,
+      "sha256": "1d70d4fcdc8a6ee27cc469394983002adfc9b2bd1089b7ca3197230cc21baab9"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3480.pkl",
+      "file": "data\\HOSPITAL\\MVI_3480.pkl",
+      "bytes": 158648,
+      "sha256": "cb3065026c839edf1a57913dca0230b59bb0b0150959c45d731047472b2f684b"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3482.pkl",
+      "file": "data\\HOSPITAL\\MVI_3482.pkl",
+      "bytes": 151448,
+      "sha256": "da7f9e95df0df96e0cf874a9a464943a182f926b9655f90fcdf4387481255530"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3560.pkl",
+      "file": "data\\HOSPITAL\\MVI_3560.pkl",
+      "bytes": 141848,
+      "sha256": "691ff823119b0b5606722a3d105a2d1ace9eb3115085787844aee83986244a4d"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3561.pkl",
+      "file": "data\\HOSPITAL\\MVI_3561.pkl",
+      "bytes": 134648,
+      "sha256": "745cd661d8be525d6265c5db82aa617c4e9ac792d17644e1b5b16e3cd8d080d4"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3562.pkl",
+      "file": "data\\HOSPITAL\\MVI_3562.pkl",
+      "bytes": 141848,
+      "sha256": "8dfe1887408172f4291810633c4bb49dc1e3af3685e023452b19bfe33730de60"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3563.pkl",
+      "file": "data\\HOSPITAL\\MVI_3563.pkl",
+      "bytes": 156248,
+      "sha256": "44bce13c7a20a87a322ab592748acd17b2829f2f95ec6fb187bf8dd464feb6ba"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3638.pkl",
+      "file": "data\\HOSPITAL\\MVI_3638.pkl",
+      "bytes": 156248,
+      "sha256": "250fe5c765f017a33248a077cce0b130a671cd57fb78bee09952c4f09fd2bb93"
+    },
+    {
+      "label": "HOSPITAL",
+      "split": "train",
+      "source_member": "Pose_Signs/Places/30. Hospital/MVI_3641.pkl",
+      "file": "data\\HOSPITAL\\MVI_3641.pkl",
+      "bytes": 139448,
+      "sha256": "1fc2ec8556b8e994623235f26e6ee9a13b8d8d75bd7f210167d7dafdb587c53d"
+    },
+    {
+      "label": "MONEY",
+      "split": "test",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_4265.pkl",
+      "file": "data\\MONEY\\MVI_4265.pkl",
+      "bytes": 117848,
+      "sha256": "fb3795b566db8904bd313bb730419329e59050ccd8ed62bf05a4bf01b9ae218e"
+    },
+    {
+      "label": "MONEY",
+      "split": "test",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_4806.pkl",
+      "file": "data\\MONEY\\MVI_4806.pkl",
+      "bytes": 156248,
+      "sha256": "6e936e738bd094af88cfba918156184c7aaacde006204fa913aae00792bb41b5"
+    },
+    {
+      "label": "MONEY",
+      "split": "test",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_8669.pkl",
+      "file": "data\\MONEY\\MVI_8669.pkl",
+      "bytes": 158648,
+      "sha256": "c9ccfcc23aba733936a333a36b6f871fd60a41ea6d2e5800260bbe3f598341a5"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_4263.pkl",
+      "file": "data\\MONEY\\MVI_4263.pkl",
+      "bytes": 113048,
+      "sha256": "19f60fd2af5badef624cb5f48ab4cf4e1b28dcd33ef406dcf95a5b1b09a4fdb6"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_4264.pkl",
+      "file": "data\\MONEY\\MVI_4264.pkl",
+      "bytes": 105848,
+      "sha256": "d498a063366588c030f55e1645068e93793d03f3e95401f1e60af640d5180c27"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_4266.pkl",
+      "file": "data\\MONEY\\MVI_4266.pkl",
+      "bytes": 98648,
+      "sha256": "7f2dd95f420281ff4cc034cff3a5b5c993ed94d4f210b8f2c2b2ace30e3e3583"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_4807.pkl",
+      "file": "data\\MONEY\\MVI_4807.pkl",
+      "bytes": 149048,
+      "sha256": "19541fb4b76611600f490c055285a499c866393796d35e735c954e26e61dbfb4"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_4808.pkl",
+      "file": "data\\MONEY\\MVI_4808.pkl",
+      "bytes": 125048,
+      "sha256": "6971e3ba584b2adae3e93327be1ae0668284d09571b7e09c277923c0ca3ca68d"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_8670.pkl",
+      "file": "data\\MONEY\\MVI_8670.pkl",
+      "bytes": 141848,
+      "sha256": "5e4c072e65ca8c49b3edbf5a239fb7bb21167a4b0878ac75700555177f8c5439"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_8671.pkl",
+      "file": "data\\MONEY\\MVI_8671.pkl",
+      "bytes": 153848,
+      "sha256": "c4420a3ba14960749d673ef001dfa07f35884f8aa113849060d5cfd7e93f2caf"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_8672.pkl",
+      "file": "data\\MONEY\\MVI_8672.pkl",
+      "bytes": 161048,
+      "sha256": "e8217b8a437e06cb6764bbc7fa55ba20e228b75107ba305c82510aa12793ab3f"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_8936.pkl",
+      "file": "data\\MONEY\\MVI_8936.pkl",
+      "bytes": 139448,
+      "sha256": "06f68157bd5dd03c46dc778b21345cf542228598e09735eb8338cb97f5c3b53a"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_8937.pkl",
+      "file": "data\\MONEY\\MVI_8937.pkl",
+      "bytes": 134648,
+      "sha256": "47caf7aa14fe534b76a7c344556eceafd5248b35dc68eabf1252fbc941ca6072"
+    },
+    {
+      "label": "MONEY",
+      "split": "train",
+      "source_member": "Pose_Signs/Society/4. Money/MVI_8938.pkl",
+      "file": "data\\MONEY\\MVI_8938.pkl",
+      "bytes": 132248,
+      "sha256": "2986a17ec50e7fe458a21f94cfe6b04322714bfc9e65f95c19fb918e2fe255a9"
+    },
+    {
+      "label": "TRAIN",
+      "split": "test",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3112.pkl",
+      "file": "data\\TRAIN\\MVI_3112.pkl",
+      "bytes": 201848,
+      "sha256": "31957b1421b8bedb60c583ebed2568f61ba753ba3653305f886fae091683ae77"
+    },
+    {
+      "label": "TRAIN",
+      "split": "test",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3139.pkl",
+      "file": "data\\TRAIN\\MVI_3139.pkl",
+      "bytes": 228248,
+      "sha256": "888e955009d83cd38483ed8572136caba06599eef738375058b7f697e5200d03"
+    },
+    {
+      "label": "TRAIN",
+      "split": "test",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3168.pkl",
+      "file": "data\\TRAIN\\MVI_3168.pkl",
+      "bytes": 185048,
+      "sha256": "f5799208b8b3948c4edc60e5781d67f0c7783948935d8ed4e9b41249cf4ff445"
+    },
+    {
+      "label": "TRAIN",
+      "split": "test",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3230.pkl",
+      "file": "data\\TRAIN\\MVI_3230.pkl",
+      "bytes": 216248,
+      "sha256": "410612f38d56a0847af3fe5cc8b120601f78548d3426a9d2ff6d01cdb9dcb1ea"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3110.pkl",
+      "file": "data\\TRAIN\\MVI_3110.pkl",
+      "bytes": 185048,
+      "sha256": "46acf78dc7d8e1988fe31d347174695d185e2411fe3b9123d922cf5ff2e712f5"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3111.pkl",
+      "file": "data\\TRAIN\\MVI_3111.pkl",
+      "bytes": 209048,
+      "sha256": "03d7d021f2b82175ddd2badaced5acadf02714a3515d6bd2dac986e0b7fc2fdf"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3140.pkl",
+      "file": "data\\TRAIN\\MVI_3140.pkl",
+      "bytes": 197048,
+      "sha256": "6a8f2b5bed3f429c34c08b1450c3fb8fe8518958e1947a8ad32c71d3807a7891"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3141.pkl",
+      "file": "data\\TRAIN\\MVI_3141.pkl",
+      "bytes": 194648,
+      "sha256": "d68b71ab1ece7de62f68fdec5d6c99cd9a97848e8af85195e3b48f1f20985011"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3169.pkl",
+      "file": "data\\TRAIN\\MVI_3169.pkl",
+      "bytes": 204248,
+      "sha256": "8b843e04887a766f5ba37453718b770e97ae55a555d570e608254a6d5b6c9579"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3170.pkl",
+      "file": "data\\TRAIN\\MVI_3170.pkl",
+      "bytes": 182648,
+      "sha256": "46d766f456d28bf3c832f69b6c5eb60c78d7f1f784c5e3cf8346d28c3f1930d6"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3202.pkl",
+      "file": "data\\TRAIN\\MVI_3202.pkl",
+      "bytes": 223448,
+      "sha256": "a97deef112dbcabd18b9512b40d8cf3566e14dcc076369faefe98d7ea882ce6b"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3203.pkl",
+      "file": "data\\TRAIN\\MVI_3203.pkl",
+      "bytes": 182648,
+      "sha256": "5d38e5749f2b430d708fd47a3d902bc80f13b81ba2db7bd3a6965d9e32f47129"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3204.pkl",
+      "file": "data\\TRAIN\\MVI_3204.pkl",
+      "bytes": 163448,
+      "sha256": "0a5829c25e698109e0ea8d3e574ed80dfa4f2a1e85ff3a8f0fc9fc6e8aff0725"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3231.pkl",
+      "file": "data\\TRAIN\\MVI_3231.pkl",
+      "bytes": 170648,
+      "sha256": "0e460cbd471fde7bc0db3db417b3648b538acce59ed454a1a49ecde871e2a43b"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3232.pkl",
+      "file": "data\\TRAIN\\MVI_3232.pkl",
+      "bytes": 141848,
+      "sha256": "dffb2839d3fefd11ed3653613a80f7507b05b46a3f6f695b17d286299e11993a"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3233.pkl",
+      "file": "data\\TRAIN\\MVI_3233.pkl",
+      "bytes": 194648,
+      "sha256": "18b7b4dfdf2bb9691720dd4d6dfc717ef8812bddb5967b4901d6e084ff48b02a"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_4170.pkl",
+      "file": "data\\TRAIN\\MVI_4170.pkl",
+      "bytes": 151448,
+      "sha256": "46ae83a0e0cd2229566899cf94997c1bf5dd66b3e5b0504cb5edcc75f47e7012"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_4171.pkl",
+      "file": "data\\TRAIN\\MVI_4171.pkl",
+      "bytes": 141848,
+      "sha256": "cd78b390b888cdf1901f5672d4047cb7a0e83387cebbfb60706cb13d8056e121"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_4172.pkl",
+      "file": "data\\TRAIN\\MVI_4172.pkl",
+      "bytes": 125048,
+      "sha256": "c7ea0586b5c20b10b164dc82e56ffc3f0d1ccb2542dbb3925f192f4d5784f7ab"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_8579.pkl",
+      "file": "data\\TRAIN\\MVI_8579.pkl",
+      "bytes": 165848,
+      "sha256": "b3a7ac4a317a4df87e505f8d83e88d20490b0a36efc69a0307b51be9a083a3ad"
+    },
+    {
+      "label": "TRAIN",
+      "split": "train",
+      "source_member": "Pose_Signs/Means_of_Transportation/9. Train/MVI_8580.pkl",
+      "file": "data\\TRAIN\\MVI_8580.pkl",
+      "bytes": 137048,
+      "sha256": "6a8e0d6250bbc79d73af75ddc68b1a0e1d3e5f8297f47810258a53d251a7f943"
+    }
+  ]
+}

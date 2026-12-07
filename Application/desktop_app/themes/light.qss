@@ -1,0 +1,33 @@
+QWidget {
+    background: #f3f6f7;
+    color: #263642;
+    font-family: "Segoe UI";
+    font-size: 13px;
+}
+QMainWindow { background: #f3f6f7; }
+#sidebar { background: #ffffff; border-right: 1px solid #dbe4e7; }
+#brand { color: #2c4a54; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; }
+#mark { background: #3e817a; color: #ffffff; border-radius: 12px; font-size: 23px; font-weight: 800; }
+#sidebarToggle { color: #758791; background: transparent; border: 0; text-align: left; padding: 9px 8px; }
+#nav { color: #5d707a; background: transparent; text-align: left; border: 0; border-radius: 9px; padding: 11px 12px; min-height: 20px; }
+#nav:hover { background: #eff5f5; color: #29474d; }
+#nav:checked { color: #245d58; background: #e0efed; border-left: 3px solid #4c8d86; }
+#pageTitle { color: #203540; font-size: 25px; font-weight: 700; }
+#hero { color: #2d6461; font-size: 27px; font-weight: 650; padding: 5px 0; }
+#card { background: #ffffff; border: 1px solid #dfe7e9; border-radius: 14px; }
+#cardTitle { color: #29414b; font-size: 15px; font-weight: 650; }
+#muted { color: #6c7e87; font-size: 12px; }
+#bigValue { color: #34766f; font-size: 18px; font-weight: 650; }
+#preview { background: #e7edef; color: #627680; border: 1px solid #ccd9dd; border-radius: 11px; }
+QLineEdit, QTextEdit, QComboBox, QListWidget {
+    background: #ffffff; color: #263642; border: 1px solid #cbd8dc;
+    border-radius: 8px; padding: 9px; selection-background-color: #74aaa4;
+}
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus { border: 1px solid #52958d; }
+QPushButton#action { background: #f0f4f5; color: #334d57; border: 1px solid #d5e0e3; border-radius: 8px; padding: 10px 14px; }
+QPushButton#action:hover { background: #e6f0ef; border-color: #80aaa6; }
+QPushButton#primary { background: #3f827b; color: #ffffff; border: 0; border-radius: 8px; padding: 11px 16px; font-weight: 700; }
+QPushButton#primary:hover { background: #34736d; }
+QPushButton:disabled { color: #91a0a6; background: #e8edef; }
+QStatusBar { color: #5d727b; border-top: 1px solid #dbe4e7; }
+QToolTip { background: #ffffff; color: #263642; border: 1px solid #a8c0c2; padding: 5px; }

@@ -1,0 +1,41 @@
+{
+  "physical_camera": {
+    "url": "http://192.168.18.133:81/stream",
+    "previous_url_http_status": 404,
+    "age_bypassed_for_connectivity_check": true,
+    "processed_frames": 431,
+    "hand_frames": 0,
+    "pose_frames": 0,
+    "received": 599,
+    "decoded": 599,
+    "decode_errors": 0,
+    "content_type": "multipart/x-mixed-replace;boundary=signaframe",
+    "failures": 0
+  },
+  "physical_tft_tested": false,
+  "cached_retraining_byte_identical": true,
+  "mjpeg_replay": {
+    "labels": [
+      "I",
+      "TOMORROW",
+      "SCHOOL",
+      "GO"
+    ],
+    "finished": "I will go to school tomorrow.",
+    "tft_loopback": [
+      {
+        "message": [
+          "I will go to school tomorrow."
+        ]
+      }
+    ],
+    "age_samples": 3,
+    "hand_frames": 172,
+    "pose_frames": 185,
+    "inference_calls": 89,
+    "alphabet_outputs": [
+      "lstm",
+      "static"
+    ]
+  }
+}

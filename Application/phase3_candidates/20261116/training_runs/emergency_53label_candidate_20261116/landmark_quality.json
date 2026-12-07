@@ -1,0 +1,2218 @@
+{
+  "manifest_clips": 258,
+  "cache_rows_found": 258,
+  "missing_cache_rows": [],
+  "source_archive_sha256": "e184cf331b624ae28f6b891e5230e84cbf7a5a3f4445e585960089aa4f2ba4f9",
+  "per_label_split": {
+    "DOCTOR": {
+      "test": {
+        "clips": 10,
+        "hand_frames": 379,
+        "sampled_frames": 453,
+        "pose_frames": 33,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      },
+      "train": {
+        "clips": 32,
+        "hand_frames": 1192,
+        "sampled_frames": 1448,
+        "pose_frames": 28,
+        "clips_with_hands": 31,
+        "clips_without_hands": 1
+      },
+      "validation": {
+        "clips": 10,
+        "hand_frames": 352,
+        "sampled_frames": 434,
+        "pose_frames": 0,
+        "clips_with_hands": 8,
+        "clips_without_hands": 2
+      }
+    },
+    "HELP": {
+      "test": {
+        "clips": 10,
+        "hand_frames": 387,
+        "sampled_frames": 399,
+        "pose_frames": 0,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      },
+      "train": {
+        "clips": 32,
+        "hand_frames": 1157,
+        "sampled_frames": 1278,
+        "pose_frames": 0,
+        "clips_with_hands": 32,
+        "clips_without_hands": 0
+      },
+      "validation": {
+        "clips": 10,
+        "hand_frames": 305,
+        "sampled_frames": 387,
+        "pose_frames": 4,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      }
+    },
+    "HOT": {
+      "test": {
+        "clips": 10,
+        "hand_frames": 422,
+        "sampled_frames": 424,
+        "pose_frames": 0,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      },
+      "train": {
+        "clips": 32,
+        "hand_frames": 1266,
+        "sampled_frames": 1272,
+        "pose_frames": 9,
+        "clips_with_hands": 32,
+        "clips_without_hands": 0
+      },
+      "validation": {
+        "clips": 10,
+        "hand_frames": 374,
+        "sampled_frames": 386,
+        "pose_frames": 1,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      }
+    },
+    "LOST": {
+      "test": {
+        "clips": 10,
+        "hand_frames": 348,
+        "sampled_frames": 348,
+        "pose_frames": 14,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      },
+      "train": {
+        "clips": 32,
+        "hand_frames": 1176,
+        "sampled_frames": 1193,
+        "pose_frames": 22,
+        "clips_with_hands": 32,
+        "clips_without_hands": 0
+      },
+      "validation": {
+        "clips": 8,
+        "hand_frames": 292,
+        "sampled_frames": 295,
+        "pose_frames": 8,
+        "clips_with_hands": 8,
+        "clips_without_hands": 0
+      }
+    },
+    "PAIN": {
+      "test": {
+        "clips": 10,
+        "hand_frames": 385,
+        "sampled_frames": 385,
+        "pose_frames": 0,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      },
+      "train": {
+        "clips": 32,
+        "hand_frames": 1199,
+        "sampled_frames": 1266,
+        "pose_frames": 1,
+        "clips_with_hands": 32,
+        "clips_without_hands": 0
+      },
+      "validation": {
+        "clips": 10,
+        "hand_frames": 421,
+        "sampled_frames": 424,
+        "pose_frames": 9,
+        "clips_with_hands": 10,
+        "clips_without_hands": 0
+      }
+    }
+  },
+  "per_label_rows": {
+    "DOCTOR": [
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_001_01.avi",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_001_02.avi",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_002_01.avi",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_002_02.avi",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_003_01.avi",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 59,
+        "hand_frames": 58,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_003_02.avi",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 47,
+        "hand_frames": 21,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_004_01.avi",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 34,
+        "hand_frames": 18,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_004_02.avi",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 36,
+        "hand_frames": 6,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_005_01.avi",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_005_02.avi",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 25,
+        "hand_frames": 25,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_006_01.avi",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 40,
+        "hand_frames": 11,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_006_02.avi",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 42,
+        "hand_frames": 40,
+        "pose_frames": 14
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_007_01.avi",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 53,
+        "hand_frames": 52,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_007_02.avi",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 66,
+        "hand_frames": 66,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_008_01.avi",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 60,
+        "hand_frames": 26,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_008_02.avi",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_009_01.avi",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 46,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_009_02.avi",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 45,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_010_01.avi",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 47,
+        "hand_frames": 13,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_010_02.avi",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 40,
+        "hand_frames": 17,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_011_01.avi",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 49,
+        "hand_frames": 49,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_011_02.avi",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 46,
+        "hand_frames": 46,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_012_01.avi",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_012_02.avi",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 39,
+        "hand_frames": 0,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_013_01.avi",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 49,
+        "hand_frames": 49,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_013_02.avi",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 48,
+        "hand_frames": 43,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_014_01.avi",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 55,
+        "hand_frames": 50,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_014_02.avi",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 45,
+        "hand_frames": 44,
+        "pose_frames": 13
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_015_01.avi",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 47,
+        "hand_frames": 46,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_015_02.avi",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 54,
+        "hand_frames": 54,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_016_01.avi",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_016_02.avi",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 45,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_017_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 40,
+        "hand_frames": 0,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_017_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 36,
+        "hand_frames": 0,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_018_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_018_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 44,
+        "hand_frames": 43,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_019_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_019_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_020_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_020_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 56,
+        "hand_frames": 56,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_021_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 46,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_021_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 54,
+        "hand_frames": 53,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_022_01.avi",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 58,
+        "hand_frames": 20,
+        "pose_frames": 4
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_022_02.avi",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 46,
+        "hand_frames": 14,
+        "pose_frames": 12
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_023_01.avi",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_023_02.avi",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 38,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_024_01.avi",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_024_02.avi",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_025_01.avi",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_025_02.avi",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_026_01.avi",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 49,
+        "hand_frames": 49,
+        "pose_frames": 7
+      },
+      {
+        "path": "Videos/DOCTOR/doctor_Crop_026_02.avi",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 43,
+        "hand_frames": 43,
+        "pose_frames": 10
+      }
+    ],
+    "HELP": [
+      {
+        "path": "Videos/HELP/help_Crop_001_01.avi",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 47,
+        "hand_frames": 47,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_001_02.avi",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 45,
+        "hand_frames": 43,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_002_01.avi",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 44,
+        "hand_frames": 43,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_002_02.avi",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_003_01.avi",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_003_02.avi",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_004_01.avi",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_004_02.avi",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_005_01.avi",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_005_02.avi",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 37,
+        "hand_frames": 29,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_006_01.avi",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_006_02.avi",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_007_01.avi",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_007_02.avi",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 38,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_008_01.avi",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_008_02.avi",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_009_01.avi",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 41,
+        "hand_frames": 12,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_009_02.avi",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 41,
+        "hand_frames": 15,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_010_01.avi",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_010_02.avi",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_011_01.avi",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_011_02.avi",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 43,
+        "hand_frames": 43,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_012_01.avi",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 41,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_012_02.avi",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 41,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_013_01.avi",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 38,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_013_02.avi",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 51,
+        "hand_frames": 47,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_014_01.avi",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_014_02.avi",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_015_01.avi",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_015_02.avi",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 36,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_016_01.avi",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 44,
+        "hand_frames": 7,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_016_02.avi",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 34,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_017_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_017_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 33,
+        "hand_frames": 32,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_018_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_018_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_019_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 38,
+        "hand_frames": 27,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_019_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 36,
+        "hand_frames": 30,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_020_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HELP/help_Crop_020_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 2
+      },
+      {
+        "path": "Videos/HELP/help_Crop_021_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 42,
+        "hand_frames": 10,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_021_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 42,
+        "hand_frames": 10,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_022_01.avi",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_022_02.avi",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 38,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_023_01.avi",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_023_02.avi",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_024_01.avi",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 38,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_024_02.avi",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_025_01.avi",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_025_02.avi",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 42,
+        "hand_frames": 32,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_026_01.avi",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 48,
+        "hand_frames": 48,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HELP/help_Crop_026_02.avi",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 43,
+        "hand_frames": 43,
+        "pose_frames": 0
+      }
+    ],
+    "HOT": [
+      {
+        "path": "Videos/HOT/hot_Crop_001_01.avi",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_001_02.avi",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_002_01.avi",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_002_02.avi",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_003_01.avi",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 40,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_003_02.avi",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_004_01.avi",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 39,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_004_02.avi",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_005_01.avi",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_005_02.avi",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_006_01.avi",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_006_02.avi",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_007_01.avi",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 40,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_007_02.avi",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_008_01.avi",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_008_02.avi",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_009_01.avi",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_009_02.avi",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 43,
+        "hand_frames": 43,
+        "pose_frames": 3
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_010_01.avi",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_010_02.avi",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 56,
+        "hand_frames": 56,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_011_01.avi",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_011_02.avi",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_012_01.avi",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 39,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_012_02.avi",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_013_01.avi",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 48,
+        "hand_frames": 48,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_013_02.avi",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 43,
+        "hand_frames": 43,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_014_01.avi",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_014_02.avi",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_015_01.avi",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_015_02.avi",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_016_01.avi",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_016_02.avi",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 40,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_017_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 38,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_017_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_018_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 41,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_018_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_019_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 46,
+        "hand_frames": 46,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_019_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 41,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_020_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_020_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_021_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 32,
+        "hand_frames": 28,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_021_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 33,
+        "hand_frames": 29,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_022_01.avi",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 46,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_022_02.avi",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_023_01.avi",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_023_02.avi",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_024_01.avi",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_024_02.avi",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_025_01.avi",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 65,
+        "hand_frames": 64,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_025_02.avi",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_026_01.avi",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/HOT/hot_Crop_026_02.avi",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      }
+    ],
+    "LOST": [
+      {
+        "path": "Videos/LOST/lose_Crop_001_01.avi",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_001_02.avi",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_002_01.avi",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_002_02.avi",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_003_01.avi",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_003_02.avi",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_004_01.avi",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 10
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_004_02.avi",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_005_01.avi",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_005_02.avi",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_006_01.avi",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_006_02.avi",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_007_01.avi",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_007_02.avi",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 33,
+        "hand_frames": 31,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_008_01.avi",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_008_02.avi",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 48,
+        "hand_frames": 48,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_009_01.avi",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 44,
+        "hand_frames": 43,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_009_02.avi",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 50,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_010_01.avi",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_010_02.avi",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 6
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_011_01.avi",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_011_02.avi",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_012_01.avi",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_012_02.avi",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_013_01.avi",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_013_02.avi",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_014_01.avi",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_014_02.avi",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 50,
+        "hand_frames": 50,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_015_01.avi",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_015_02.avi",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_016_01.avi",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 32,
+        "hand_frames": 28,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_016_02.avi",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 30,
+        "hand_frames": 30,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_017_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_017_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 34,
+        "hand_frames": 31,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_018_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_018_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_020_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_020_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_021_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_021_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 8
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_022_01.avi",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 28,
+        "hand_frames": 28,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_022_02.avi",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 28,
+        "hand_frames": 28,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_023_01.avi",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_023_02.avi",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_024_01.avi",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_024_02.avi",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_025_01.avi",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 7
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_025_02.avi",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 7
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_026_01.avi",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/LOST/lose_Crop_026_02.avi",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 32,
+        "hand_frames": 32,
+        "pose_frames": 0
+      }
+    ],
+    "PAIN": [
+      {
+        "path": "Videos/PAIN/pain_Crop_001_01.avi",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_001_02.avi",
+        "split": "train",
+        "signer": "Emergency-P001",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_002_01.avi",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 44,
+        "hand_frames": 43,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_002_02.avi",
+        "split": "train",
+        "signer": "Emergency-P002",
+        "frames": 39,
+        "hand_frames": 37,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_003_01.avi",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_003_02.avi",
+        "split": "train",
+        "signer": "Emergency-P003",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_004_01.avi",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_004_02.avi",
+        "split": "train",
+        "signer": "Emergency-P004",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_005_01.avi",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_005_02.avi",
+        "split": "train",
+        "signer": "Emergency-P005",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_006_01.avi",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_006_02.avi",
+        "split": "train",
+        "signer": "Emergency-P006",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_007_01.avi",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_007_02.avi",
+        "split": "train",
+        "signer": "Emergency-P007",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_008_01.avi",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_008_02.avi",
+        "split": "train",
+        "signer": "Emergency-P008",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_009_01.avi",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 44,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_009_02.avi",
+        "split": "train",
+        "signer": "Emergency-P009",
+        "frames": 39,
+        "hand_frames": 14,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_010_01.avi",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 40,
+        "hand_frames": 26,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_010_02.avi",
+        "split": "train",
+        "signer": "Emergency-P010",
+        "frames": 44,
+        "hand_frames": 29,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_011_01.avi",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 42,
+        "hand_frames": 42,
+        "pose_frames": 1
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_011_02.avi",
+        "split": "train",
+        "signer": "Emergency-P011",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_012_01.avi",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_012_02.avi",
+        "split": "train",
+        "signer": "Emergency-P012",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_013_01.avi",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_013_02.avi",
+        "split": "train",
+        "signer": "Emergency-P013",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_014_01.avi",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_014_02.avi",
+        "split": "train",
+        "signer": "Emergency-P014",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_015_01.avi",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_015_02.avi",
+        "split": "train",
+        "signer": "Emergency-P015",
+        "frames": 44,
+        "hand_frames": 44,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_016_01.avi",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 39,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_016_02.avi",
+        "split": "train",
+        "signer": "Emergency-P016",
+        "frames": 39,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_017_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 40,
+        "hand_frames": 40,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_017_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P017",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 9
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_018_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 45,
+        "hand_frames": 45,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_018_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P018",
+        "frames": 41,
+        "hand_frames": 41,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_019_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 50,
+        "hand_frames": 50,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_019_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P019",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_020_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 59,
+        "hand_frames": 59,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_020_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P020",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_021_01.avi",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 37,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_021_02.avi",
+        "split": "validation",
+        "signer": "Emergency-P021",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_022_01.avi",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 59,
+        "hand_frames": 59,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_022_02.avi",
+        "split": "test",
+        "signer": "Emergency-P022",
+        "frames": 39,
+        "hand_frames": 39,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_023_01.avi",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_023_02.avi",
+        "split": "test",
+        "signer": "Emergency-P023",
+        "frames": 38,
+        "hand_frames": 38,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_024_01.avi",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 33,
+        "hand_frames": 33,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_024_02.avi",
+        "split": "test",
+        "signer": "Emergency-P024",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_025_01.avi",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 35,
+        "hand_frames": 35,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_025_02.avi",
+        "split": "test",
+        "signer": "Emergency-P025",
+        "frames": 34,
+        "hand_frames": 34,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_026_01.avi",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 36,
+        "hand_frames": 36,
+        "pose_frames": 0
+      },
+      {
+        "path": "Videos/PAIN/pain_Crop_026_02.avi",
+        "split": "test",
+        "signer": "Emergency-P026",
+        "frames": 37,
+        "hand_frames": 37,
+        "pose_frames": 0
+      }
+    ]
+  },
+  "limitations": [
+    "Hand and pose frame counts are from SIGNA's existing MediaPipe extraction pipeline on cropped source clips.",
+    "Zero detected poses are expected for close hand crops and are not automatically treated as extraction failure."
+  ]
+}

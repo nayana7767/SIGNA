@@ -1,74 +1,69 @@
-# SIGNA bidirectional communication prototype
+# SIGNA Native Desktop Application
 
-This local web app integrates the existing Phase 2 eight-label ISL pilot. Sign recognition uses the pretrained `phase2/pilot_model.npz` and the existing `dual_isl_v1.pilot.describe` feature pipeline. The ESP32 MJPEG stream is the only camera source; the laptop webcam is never opened. Sampled frames and landmarks remain in a short in-memory window and are discarded when stopped. No video is saved.
+## Run the existing browser app
 
-## Frontend
+For the current SIGNA web-app work, use the original interface in `web_app/index.html` with `web_app/run_webapp.py`; the native desktop wrapper is a separate app. Double-click `web_app/Launch_SIGNA_Browser.cmd` to start the browser server with the existing `.venv` in `OneDrive\Desktop\ISL_Project` and open `http://127.0.0.1:8765/`. The server console stays open so it can be stopped with Ctrl+C. If your project environment is elsewhere, set `SIGNA_PROJECT_DIR` to the folder containing `.venv`, `hand_landmarker.task`, `pose_landmarker.task`, and `MiVOLO` before launching.
 
-The dashboard is implemented in React under `web_app/react`. Its JSX, CSS and
-browser-side service integration live in `react/src`; the existing Python
-service continues to provide camera recognition and message APIs.
+The Wi-Fi stream address remains editable in the browser app. Use **Test connection** for a single status request, or update the address and select **Save & connect**. Age calibration duration can be set in the app and is applied on the next calibration.
 
-For frontend development, run the Python service and the React dev server in
-separate PowerShell windows. From `web_app/react`, install the dependencies
-once, then start the dev server:
+SIGNA now has a real Windows desktop interface built with PySide6. It uses native Windows controls and starts the existing Python recognition service locally when needed. It does not open a browser window or embed a website. The original web interface remains available as a backup in web_app/index.html.
 
-```powershell
-npm install
-npm run dev
-```
+## Launch SIGNA
 
-Vite proxies `/api` and `/assets/signs` to the Python service on port 8765.
-For a standalone launch, create the production frontend first:
+1. If this is the first launch and the native interface dependency is missing, double-click Application/Install_SIGNA_Native.cmd once.
+2. Double-click Application/launch_signa.bat. Start_SIGNA_Native.cmd is an equivalent shortcut.
+3. In Settings, verify the current ESP32 camera address and run a one-shot camera, microphone, or speaker test as needed.
+4. Open Sign Recognition, choose Laptop webcam or Wi-Fi camera, and start recognition.
 
-```powershell
-npm install
-npm run build
-```
+The launcher uses the existing project environment in OneDrive/Desktop/ISL_Project or Desktop/ISL_Project. If the project has moved, set SIGNA_PROJECT_DIR to the folder containing .venv, hand_landmarker.task, pose_landmarker.task, and the MiVOLO assets before launch. The launcher checks the required desktop and recognition libraries and shows a clear message if the environment is missing.
 
-Run those commands while in `web_app/react`.
+## Application structure
 
-The Python service then serves the React build at `http://127.0.0.1:8765`.
+- desktop_app/main.py — native PySide6 window, pages, threaded service calls, camera preview, audio playback, preferences, and shutdown.
+- desktop_app/themes/dark.qss and light.qss — persistent dark and light themes.
+- desktop_app/assets/signa.ico — application/window icon.
+- desktop_app/requirements-native.txt — native interface dependencies; it does not include Qt WebEngine.
+- launch_signa.bat — double-click launcher that discovers the project environment and starts the native window without a console.
+- Install_SIGNA_Native.cmd — one-time installation of the Qt Essentials UI dependency.
+- Build_SIGNA_Native.cmd and Run_SIGNA_Packaged.cmd — onedir executable build and companion launcher.
+- web_app/run_webapp.py — existing local backend and HTTP API, based on Python's ThreadingHTTPServer.
+- web_app/settings.json — camera, model, audio, and recognition settings.
+- web_app/index.html and the other existing web files — preserved browser interface.
 
-## Launch on this computer
+The desktop UI calls the local service at 127.0.0.1:8765 using worker threads. It reuses the configured model, MediaPipe tasks, age runtime, sentence composer, microphone capture service, and DFR1154 speaker queue. Video frames are not recorded. Closing the app stops the service process that the desktop app started; if it found a service that was already running, it leaves that external service running.
 
-Open PowerShell and run:
+## Included functionality
 
-```powershell
-$app = 'C:\Users\jyoth\Documents\Codex\SIGNA_Phase2\application_source\Application'
-$project = 'C:\Users\jyoth\OneDrive\Desktop\ISL_Project'
-$python = Join-Path $project '.venv\Scripts\python.exe'
-Set-Location (Join-Path $app 'web_app\react')
-npm run build
-Set-Location (Join-Path $app 'web_app')
-& $python .\run_webapp.py --application-dir $app --project-dir $project --host 0.0.0.0 --port 8765
-```
+- Home dashboard with service, camera, microphone, speaker, model, and speech-language states. Hardware is shown as untested until a real test action or capture occurs.
+- Sign Recognition with camera selection, a live preview, stabilized sign, raw uncalibrated score margin, hand/pose status, session glosses, start/stop, clear, and finish controls.
+- Speech Communication with a single three-second ESP32 recording request, WAV validation, laptop playback, and download. Recording is stored in a temporary file for playback and removed when SIGNA closes.
+- Sentence Composer with the existing reviewed sentence rules and age-aware wording when session age information is available. Unsupported or incomplete phrases stay available for correction; the app does not invent a translation.
+- Voice Output with independently selectable laptop or DFR1154 destinations for each communication direction. DFR1154 dynamic sentence output is staged behind the standalone I²S hardware test; laptop browser speech remains available.
+- Local message history with search and clear controls. Records are stored under %LOCALAPPDATA%/SIGNA/history.json.
+- Settings for the current ESP32 IP/stream URL, one-shot hardware checks, optional offline transcription language, theme, and automatic speaking after a completed supported sign phrase.
 
-Keep the PowerShell window open. On this computer, visit [http://127.0.0.1:8765](http://127.0.0.1:8765); from another device on the same Wi-Fi/LAN, visit [http://192.168.0.110:8765](http://192.168.0.110:8765). If this computer uses a different project location, change only `$project` to the folder containing `.venv`, `hand_landmarker.task`, `pose_landmarker.task`, and `MiVOLO`. The extracted Phase 2 `$app` path should remain as written.
+The camera address is editable in Settings. Saving a new private Wi-Fi stream host updates the shared ESP32 address used by the microphone and speaker pages; no permanent device IP is embedded in the UI. Camera streaming starts only when sign recognition is started. Camera connection testing makes a single status request. Microphone capture is one request per button press, and speaker status checks are bounded to the active playback request.
 
-Required installed packages are NumPy, OpenCV, MediaPipe, Requests, PyTorch, Transformers, Hugging Face Hub, and Ultralytics. The checked `.venv` already contains these. Age estimation uses the local MiVOLO directory and YOLO face/person checkpoint under the project folder. It starts on the first live frame, calibrates for 10 seconds, then terminates its inference process; if model loading fails, the audience age is locked as unknown. **Continue with age unknown** is available during calibration.
+## Current model and speech limits
 
-## Run checks
+The active model is read from web_app/settings.json and currently resolves to phase2_daily_life/artifacts/expanded_pilot_model.npz. It contains 19 labels: DRINK, EAT, FATHER, FOOD, GO, HELLO, HELP, I, MEDICINE, MOTHER, NO, PAIN, SCHOOL, THANK_YOU, TOMORROW, WATER, WHERE, YES, and YOU. The original eight-label phase2/pilot_model.npz and all existing model files are preserved.
 
-```powershell
-& $python -m unittest discover -s (Join-Path $app 'web_app\tests') -v
-& $python -m unittest discover -s (Join-Path $app 'tests') -v
-& $python -m unittest discover -s (Join-Path $app 'tests_dual_v1') -v
-```
+The expanded model's held-out isolated-clip evaluation is 47/57 (82.5%, macro F1 0.822) across three unseen signers. This is not a live-camera accuracy guarantee. The score gap shown in the UI is not a calibrated probability. EAT and MOTHER each scored 1/3 in that small split and need additional signer trials.
 
-## What the app does
+The sentence composer uses explicit reviewed rules. It can turn supported sign sequences into English and adjust selected wording using the locked session age category. It is not a general-purpose ISL translator. Partial phrases and unsupported labels remain visible for human correction.
 
-- **Sign → Speech:** configurable ESP32 MJPEG URL (default `http://192.168.0.105/stream`), local preview proxy with hand/pose landmark overlay, live camera/frame/task/input/error diagnostics, hand and shoulder landmark tracking, three-window stable predictions, commit/rearm, undo, clear, sentence preview, supported sentence history, browser text-to-speech, and optional display-controller message send.
-- **Speech → Sign:** browser microphone speech recognition when supported, editable typed text fallback, exact phrase mapping for the model's eight labels, and only signer-approved licensed clips listed as verified in `assets/signs/manifest.json`.
-- **Testing & setup:** eight repeatable camera-only label trials with per-trial expected/predicted labels, raw uncalibrated score gaps and pass/fail results; sentence-rule checks; and a separate manual composer. Manual words are never counted as live-camera test results.
+The original ESP32 microphone route uses local Vosk speech recognition. A small English (India) model is now installed in `web_app/speech_models/vosk-model-small-en-in-0.4`; run the service with the project `.venv` so its `vosk` package is available. The computer/browser microphone remains a separate Web Speech Recognition path whose availability depends on the browser/provider. The separate `Camera_Firmware_SIGNA_SpeakerTest` sketch streams a known laptop WAV over Wi-Fi to the DFR1154 onboard I²S amplifier. See `Camera_Firmware_SIGNA_SpeakerTest/README.md`. Dynamic sentence streaming is not enabled until physical test playback is confirmed.
 
-The existing model supports **GO, HELLO, I, SCHOOL, THANK_YOU, TOMORROW, WHERE, YOU** only. The recorded evaluation was 20/24 held-out clips (83.3%; macro F1 0.838). It is a small isolated-clip result, not a live accuracy estimate or an 85% guarantee. The classifier returns Ridge decision scores, not calibrated probabilities; the UI shows their raw top-score gap and never calls it confidence. The configured margin threshold is therefore an uncalibrated screening control.
+## Developer checks
 
-Sentence output is restricted to the existing rules: `HELLO`; `THANK_YOU`; `WHERE YOU GO`; `YOU WHERE GO`; and `I TOMORROW SCHOOL GO`. Other sequences remain unsupported rather than being rewritten as invented English. The age estimate does not generate or change the English sentence; users select the audience wording preference themselves.
+Run the project checks using the same Python interpreter that the launcher uses:
 
-## Current limits and device protocol
+- web_app/tests — service, model, sentence, audio, and native UI regressions.
+- tests — legacy camera, age, parser, and integration tests.
+- tests_dual_v1 — legacy sequence, model, and sentence tests.
 
-There are no bundled verified ISL signing videos. `assets/signs/manifest.json` names the eight needed labels and intentionally marks each clip missing/unverified. Supply signer-approved ISL clips there before the app will display them. The speech recognizer is the browser's Web Speech implementation where available; browser/provider audio handling depends on that browser. The Speak action uses the computer's browser audio output.
+The latest detailed results and hardware limitations are recorded in web_app/test_report.md. Tests that need physical camera, microphone, speaker, or display hardware must be repeated on the device; an automated or mocked test is not a hardware demonstration.
 
-The existing `dual_isl_v1.signa.SignaSender` sends a completed sentence as an HTTP GET to `<display-base>/update?message=...` and marks it acknowledged only when the device responds HTTP 200 with JSON `{"ok":true}`. This updates the receiving display message only; the available project source does not include touchscreen firmware or a speaker/TTS trigger command. Configure a display base URL in the app only when its receiver implements this endpoint. Physical display, touch input, and ESP32 speaker output still require the corresponding firmware and hardware validation.
+## Windows executable status
 
-If camera reception shows frames but no landmarks, inspect the diagnostics preview and confirm the signer, face, shoulders and hands are in frame. The diagnostics panel distinguishes decoded frames from actual detections and shows the exact RGB input, task modes, errors and landmark overlay; it does not convert a camera connection into a successful recognition claim. The current supplied ESP32 image shows a tilted ceiling view, which explains the observed zero detections. That firmware reports grayscale and IR=90%; its `/control` path returns 404, and camera firmware source was not present to change modes. The camera may be on another Wi-Fi subnet; update the stream URL in the UI or `settings.json`. All tunable sampling, stabilization, detector-confidence, camera-default, and score-gap values are in `settings.json`.
+A Windows onedir package has been built and smoke-tested at ISL_Project/signa-native-build/dist/SIGNA. It includes SIGNA.exe, Run_SIGNA.cmd, the native window resources, and the application icon. Run_SIGNA.cmd starts it with the existing Application folder and project environment so it can reuse the current model, MediaPipe task assets, and age-estimation files. Build_SIGNA_Native.cmd can recreate the package. This is a machine-dependent application package, not a standalone installer: the project assets and Python environment must remain available. A clean-machine installation and physical hardware validation are still required before distributing it.

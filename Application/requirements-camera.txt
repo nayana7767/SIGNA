@@ -1,0 +1,6 @@
+# Camera diagnostics and automated tests only. Keep the project's existing AI
+# environment for real inference; this does not pin or upgrade its AI libraries.
+requests>=2.32,<3
+urllib3>=2.2,<3
+numpy>=1.24,<3
+opencv-python>=4.8,<5

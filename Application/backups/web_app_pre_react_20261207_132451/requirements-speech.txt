@@ -1,0 +1,3 @@
+# Optional offline English speech recognition. Audio capture itself uses the
+# existing requests dependency and the Python standard library.
+vosk==0.3.45

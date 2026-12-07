@@ -1,0 +1,33 @@
+test_ambiguous_acquisition (test_refinement.AgeTests.test_ambiguous_acquisition) ... ok
+test_clip_breaks_on_epoch_gap_shape (test_refinement.AgeTests.test_clip_breaks_on_epoch_gap_shape) ... ok
+test_invalid_age_and_too_few_samples_cannot_lock (test_refinement.AgeTests.test_invalid_age_and_too_few_samples_cannot_lock) ... ok
+test_invalid_output_gap_restarts_measurement (test_refinement.AgeTests.test_invalid_output_gap_restarts_measurement) ... ok
+test_median_zero_mad_outlier (test_refinement.AgeTests.test_median_zero_mad_outlier) ... ok
+test_subject_replacement_clears_samples (test_refinement.AgeTests.test_subject_replacement_clears_samples) ... ok
+test_valid_measurement_and_frozen_lock (test_refinement.AgeTests.test_valid_measurement_and_frozen_lock) ... ok
+test_camera_diagnostic_cli (test_refinement.CameraTests.test_camera_diagnostic_cli) ... ok
+test_no_duplicate_packet (test_refinement.CameraTests.test_no_duplicate_packet) ... ok
+test_reconnect_after_disconnect_and_http_error (test_refinement.CameraTests.test_reconnect_after_disconnect_and_http_error) ... ok
+test_stale_packet_not_returned (test_refinement.CameraTests.test_stale_packet_not_returned) ... ok
+test_unique_fresh_frames_and_overwrite (test_refinement.CameraTests.test_unique_fresh_frames_and_overwrite) ... ok
+test_wrong_protocol_and_timeout_recovery (test_refinement.CameraTests.test_wrong_protocol_and_timeout_recovery) ... ok
+test_age_inference_stops_and_isl_does_not_reuse_age_frame (test_refinement.IntegrationTests.test_age_inference_stops_and_isl_does_not_reuse_age_frame) ... Age locked: 20.0; 21 samples. MiVOLO stops for ISL.
+ok
+test_face_body_crops_and_bgr_are_not_duplicated (test_refinement.IntegrationTests.test_face_body_crops_and_bgr_are_not_duplicated) ... ok
+test_missing_assets_report_precedes_ai_import (test_refinement.IntegrationTests.test_missing_assets_report_precedes_ai_import) ... ok
+test_bad_lengths_and_types (test_refinement.ParserTests.test_bad_lengths_and_types) ... ok
+test_config_rejects_invalid_values (test_refinement.ParserTests.test_config_rejects_invalid_values) ... ok
+test_embedded_eoi_does_not_truncate (test_refinement.ParserTests.test_embedded_eoi_does_not_truncate) ... ok
+test_fragmented_and_coalesced_frames (test_refinement.ParserTests.test_fragmented_and_coalesced_frames) ... ok
+test_html_and_missing_boundary_rejected (test_refinement.ParserTests.test_html_and_missing_boundary_rejected) ... ok
+test_missing_headers_and_partial_data_bounded (test_refinement.ParserTests.test_missing_headers_and_partial_data_bounded) ... ok
+test_quoted_boundary (test_refinement.ParserTests.test_quoted_boundary) ... ok
+test_import_and_help_need_no_ai_dependencies (test_refinement.PreservationTests.test_import_and_help_need_no_ai_dependencies) ... ok
+test_isl_preprocessing_and_model_call_unchanged (test_refinement.PreservationTests.test_isl_preprocessing_and_model_call_unchanged) ... ok
+test_no_default_ip (test_refinement.PreservationTests.test_no_default_ip) ... ok
+test_numerical_preprocessing_and_shapes (test_refinement.PreservationTests.test_numerical_preprocessing_and_shapes) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 7.115s
+
+OK

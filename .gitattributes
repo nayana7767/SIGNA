@@ -1,0 +1,2 @@
+Runtime_Assets/MiVOLO/models/yolov8x_person_face.pt filter=lfs diff=lfs merge=lfs -text
+Runtime_Assets/MiVOLO/models/mivolo_v2/model.safetensors filter=lfs diff=lfs merge=lfs -text

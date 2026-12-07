@@ -1,0 +1,1633 @@
+{
+  "candidate": "24-class SIGNA PilotModel candidate (19 existing + five new labels)",
+  "created_utc": "2026-11-15T13:32:55.376255+00:00",
+  "model": "Ridge alpha=1000",
+  "model_sha256": "f06244e3368c9a857fd0bc8946f46b211dd0edaed7843c5507490994f6e179ff",
+  "baseline_19_model_sha256_before_training": "e9218dec67a4338908ec0fa74e2a16c32cc0ac250c2ee31093fda0672411bc4f",
+  "feature_schema": 1,
+  "feature_count": 2376,
+  "labels": [
+    "AFTERNOON",
+    "CARD",
+    "DRINK",
+    "EAT",
+    "FATHER",
+    "FOOD",
+    "GO",
+    "HELLO",
+    "HELP",
+    "HOSPITAL",
+    "I",
+    "MEDICINE",
+    "MONEY",
+    "MOTHER",
+    "NO",
+    "PAIN",
+    "SCHOOL",
+    "THANK_YOU",
+    "TOMORROW",
+    "TRAIN",
+    "WATER",
+    "WHERE",
+    "YES",
+    "YOU"
+  ],
+  "new_labels": [
+    "AFTERNOON",
+    "CARD",
+    "HOSPITAL",
+    "MONEY",
+    "TRAIN"
+  ],
+  "old_dataset": "ISL500/ISL-DATA 19-class train/validation/test cache, unchanged",
+  "new_dataset": "INCLUDE / AI4Bharat OpenHands pose subset, CC-BY-4.0",
+  "new_source_official_split": {
+    "AFTERNOON": {
+      "train": 13,
+      "test": 1
+    },
+    "CARD": {
+      "train": 11,
+      "test": 3
+    },
+    "HOSPITAL": {
+      "train": 16,
+      "test": 4
+    },
+    "MONEY": {
+      "train": 11,
+      "test": 3
+    },
+    "TRAIN": {
+      "train": 17,
+      "test": 4
+    }
+  },
+  "new_validation_policy": "Two deterministic samples per new label were held out from the official training list; official test list remained untouched.",
+  "clips": {
+    "train": 248,
+    "validation": 48,
+    "test": 72,
+    "usable_train": 248,
+    "new_train": 58,
+    "new_validation": 10,
+    "new_test": 15
+  },
+  "validation": {
+    "clips": 48,
+    "correct": 40,
+    "accuracy": 0.8333333333333334,
+    "macro_f1": 0.8125,
+    "no_prediction": 0,
+    "predictions": [
+      {
+        "source": "normalized/drink/drink__ISL500__00351__Drink__session142__clip028.mp4",
+        "expected": "DRINK",
+        "predicted": "DRINK"
+      },
+      {
+        "source": "normalized/eat/eat__ISL500__00352__Eat__session257__clip013.mp4",
+        "expected": "EAT",
+        "predicted": "MEDICINE"
+      },
+      {
+        "source": "normalized/father/father__ISL500__00353__Father__session195__clip013.mp4",
+        "expected": "FATHER",
+        "predicted": "FATHER"
+      },
+      {
+        "source": "normalized/food/food__ISL500__00354__Food__session134__clip000.mp4",
+        "expected": "FOOD",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/go/go__ISL500__00356__Go__session178__clip004.mp4",
+        "expected": "GO",
+        "predicted": "GO"
+      },
+      {
+        "source": "normalized/hello/hello__ISL500__00357__Hello__session172__clip006.mp4",
+        "expected": "HELLO",
+        "predicted": "HELLO"
+      },
+      {
+        "source": "normalized/help/help__ISL500__00358__Help__session159__clip001.mp4",
+        "expected": "HELP",
+        "predicted": "HELP"
+      },
+      {
+        "source": "normalized/mother/mother__ISL500__00361__Mother__session153__clip028.mp4",
+        "expected": "MOTHER",
+        "predicted": "MOTHER"
+      },
+      {
+        "source": "normalized/no/no__ISL500__00362__No__session179__clip008.mp4",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/school/school__ISL500__00364__School__session141__clip003.mp4",
+        "expected": "SCHOOL",
+        "predicted": "SCHOOL"
+      },
+      {
+        "source": "normalized/thank_you/thank_you__ISL500__00371__Thankyou__session119__clip002.mp4",
+        "expected": "THANK_YOU",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "source": "normalized/water/water__ISL500__00373__Water__session127__clip006.mp4",
+        "expected": "WATER",
+        "predicted": "WATER"
+      },
+      {
+        "source": "normalized/where/where__ISL500__00375__Where__session133__clip003.mp4",
+        "expected": "WHERE",
+        "predicted": "WHERE"
+      },
+      {
+        "source": "normalized/yes/yes__ISL500__00376__Yes__session133__clip016.mp4",
+        "expected": "YES",
+        "predicted": "YES"
+      },
+      {
+        "source": "normalized/you/you__ISL500__00377__You__session133__clip018.mp4",
+        "expected": "YOU",
+        "predicted": "YOU"
+      },
+      {
+        "source": "normalized/drink/drink__ISL500__00378__Drink__session231__clip006.mp4",
+        "expected": "DRINK",
+        "predicted": "WATER"
+      },
+      {
+        "source": "normalized/eat/eat__ISL500__00379__Eat__session249__clip004.mp4",
+        "expected": "EAT",
+        "predicted": "EAT"
+      },
+      {
+        "source": "normalized/father/father__ISL500__00380__Father__session231__clip012.mp4",
+        "expected": "FATHER",
+        "predicted": "MOTHER"
+      },
+      {
+        "source": "normalized/food/food__ISL500__00381__Food__session217__clip003.mp4",
+        "expected": "FOOD",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/go/go__ISL500__00383__Go__session305__clip001.mp4",
+        "expected": "GO",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "source": "normalized/hello/hello__ISL500__00384__Hello__session105__clip008.mp4",
+        "expected": "HELLO",
+        "predicted": "HELLO"
+      },
+      {
+        "source": "normalized/help/help__ISL500__00385__Help__session105__clip009.mp4",
+        "expected": "HELP",
+        "predicted": "HELP"
+      },
+      {
+        "source": "normalized/mother/mother__ISL500__00388__Mother__session136__clip001.mp4",
+        "expected": "MOTHER",
+        "predicted": "MOTHER"
+      },
+      {
+        "source": "normalized/no/no__ISL500__00389__No__session145__clip005.mp4",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/school/school__ISL500__00391__School__session169__clip001.mp4",
+        "expected": "SCHOOL",
+        "predicted": "SCHOOL"
+      },
+      {
+        "source": "normalized/thank_you/thank_you__ISL500__00398__Thankyou__session186__clip000.mp4",
+        "expected": "THANK_YOU",
+        "predicted": "SCHOOL"
+      },
+      {
+        "source": "normalized/water/water__ISL500__00400__Water__session208__clip003.mp4",
+        "expected": "WATER",
+        "predicted": "WATER"
+      },
+      {
+        "source": "normalized/where/where__ISL500__00402__Where__session212__clip001.mp4",
+        "expected": "WHERE",
+        "predicted": "WHERE"
+      },
+      {
+        "source": "normalized/yes/yes__ISL500__00403__Yes__session213__clip009.mp4",
+        "expected": "YES",
+        "predicted": "YES"
+      },
+      {
+        "source": "normalized/you/you__ISL500__00404__You__session213__clip011.mp4",
+        "expected": "YOU",
+        "predicted": "YOU"
+      },
+      {
+        "source": "raw/User011/I__session170__clip010.mp4",
+        "expected": "I",
+        "predicted": "I"
+      },
+      {
+        "source": "raw/User011/Medicine__session189__clip002.mp4",
+        "expected": "MEDICINE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "source": "raw/User011/Pain__session167__clip011.mp4",
+        "expected": "PAIN",
+        "predicted": "PAIN"
+      },
+      {
+        "source": "raw/User011/Tomorrow__session119__clip016.mp4",
+        "expected": "TOMORROW",
+        "predicted": "TOMORROW"
+      },
+      {
+        "source": "raw/User012/I__session105__clip021.mp4",
+        "expected": "I",
+        "predicted": "I"
+      },
+      {
+        "source": "raw/User012/Medicine__session133__clip003.mp4",
+        "expected": "MEDICINE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "source": "raw/User012/Pain__session152__clip001.mp4",
+        "expected": "PAIN",
+        "predicted": "PAIN"
+      },
+      {
+        "source": "raw/User012/Tomorrow__session191__clip000.mp4",
+        "expected": "TOMORROW",
+        "predicted": "TOMORROW"
+      },
+      {
+        "source": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_4655.pkl",
+        "expected": "AFTERNOON",
+        "predicted": "AFTERNOON"
+      },
+      {
+        "source": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_4656.pkl",
+        "expected": "AFTERNOON",
+        "predicted": "AFTERNOON"
+      },
+      {
+        "source": "Pose_Signs/Home/48. Card/MVI_4445.pkl",
+        "expected": "CARD",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Home/48. Card/MVI_4446.pkl",
+        "expected": "CARD",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Places/30. Hospital/MVI_3315.pkl",
+        "expected": "HOSPITAL",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Places/30. Hospital/MVI_3316.pkl",
+        "expected": "HOSPITAL",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Society/4. Money/MVI_4263.pkl",
+        "expected": "MONEY",
+        "predicted": "TRAIN"
+      },
+      {
+        "source": "Pose_Signs/Society/4. Money/MVI_4264.pkl",
+        "expected": "MONEY",
+        "predicted": "MONEY"
+      },
+      {
+        "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3110.pkl",
+        "expected": "TRAIN",
+        "predicted": "TRAIN"
+      },
+      {
+        "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3111.pkl",
+        "expected": "TRAIN",
+        "predicted": "TRAIN"
+      }
+    ]
+  },
+  "test": {
+    "clips": 72,
+    "correct": 61,
+    "accuracy": 0.8472222222222222,
+    "macro_f1": 0.8492063492063492,
+    "no_prediction": 1,
+    "predictions": [
+      {
+        "source": "normalized/drink/drink__ISL500__00405__Drink__session188__clip007.mp4",
+        "expected": "DRINK",
+        "predicted": "DRINK"
+      },
+      {
+        "source": "normalized/eat/eat__ISL500__00406__Eat__session199__clip015.mp4",
+        "expected": "EAT",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/father/father__ISL500__00407__Father__session188__clip013.mp4",
+        "expected": "FATHER",
+        "predicted": "FATHER"
+      },
+      {
+        "source": "normalized/food/food__ISL500__00408__Food__session175__clip002.mp4",
+        "expected": "FOOD",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/go/go__ISL500__00410__Go__session264__clip001.mp4",
+        "expected": "GO",
+        "predicted": "GO"
+      },
+      {
+        "source": "normalized/hello/hello__ISL500__00411__Hello__session238__clip005.mp4",
+        "expected": "HELLO",
+        "predicted": "HELLO"
+      },
+      {
+        "source": "normalized/help/help__ISL500__00412__Help__session230__clip002.mp4",
+        "expected": "HELP",
+        "predicted": "HELP"
+      },
+      {
+        "source": "normalized/mother/mother__ISL500__00415__Mother__session121__clip003.mp4",
+        "expected": "MOTHER",
+        "predicted": "MOTHER"
+      },
+      {
+        "source": "normalized/no/no__ISL500__00416__No__session125__clip005.mp4",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/school/school__ISL500__00418__School__session140__clip002.mp4",
+        "expected": "SCHOOL",
+        "predicted": "PAIN"
+      },
+      {
+        "source": "normalized/thank_you/thank_you__ISL500__00425__Thankyou__session159__clip001.mp4",
+        "expected": "THANK_YOU",
+        "predicted": "SCHOOL"
+      },
+      {
+        "source": "normalized/water/water__ISL500__00427__Water__session169__clip005.mp4",
+        "expected": "WATER",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/where/where__ISL500__00429__Where__session169__clip016.mp4",
+        "expected": "WHERE",
+        "predicted": "WHERE"
+      },
+      {
+        "source": "normalized/yes/yes__ISL500__00430__Yes__session169__clip028.mp4",
+        "expected": "YES",
+        "predicted": "YES"
+      },
+      {
+        "source": "normalized/you/you__ISL500__00431__You__session169__clip030.mp4",
+        "expected": "YOU",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/drink/drink__ISL500__00432__Drink__session111__clip004.mp4",
+        "expected": "DRINK",
+        "predicted": "DRINK"
+      },
+      {
+        "source": "normalized/eat/eat__ISL500__00433__Eat__session148__clip008.mp4",
+        "expected": "EAT",
+        "predicted": "EAT"
+      },
+      {
+        "source": "normalized/father/father__ISL500__00434__Father__session157__clip032.mp4",
+        "expected": "FATHER",
+        "predicted": "FATHER"
+      },
+      {
+        "source": "normalized/food/food__ISL500__00435__Food__session157__clip033.mp4",
+        "expected": "FOOD",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/go/go__ISL500__00437__Go__session168__clip001.mp4",
+        "expected": "GO",
+        "predicted": "GO"
+      },
+      {
+        "source": "normalized/hello/hello__ISL500__00438__Hello__session166__clip005.mp4",
+        "expected": "HELLO",
+        "predicted": "HELLO"
+      },
+      {
+        "source": "normalized/help/help__ISL500__00439__Help__session149__clip021.mp4",
+        "expected": "HELP",
+        "predicted": "HELP"
+      },
+      {
+        "source": "normalized/mother/mother__ISL500__00442__Mother__session132__clip018.mp4",
+        "expected": "MOTHER",
+        "predicted": "CARD"
+      },
+      {
+        "source": "normalized/no/no__ISL500__00443__No__session131__clip002.mp4",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/school/school__ISL500__00445__School__session108__clip021.mp4",
+        "expected": "SCHOOL",
+        "predicted": "SCHOOL"
+      },
+      {
+        "source": "normalized/thank_you/thank_you__ISL500__00452__Thankyou__session121__clip014.mp4",
+        "expected": "THANK_YOU",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "source": "normalized/water/water__ISL500__00454__Water__session112__clip016.mp4",
+        "expected": "WATER",
+        "predicted": "WATER"
+      },
+      {
+        "source": "normalized/where/where__ISL500__00456__Where__session145__clip008.mp4",
+        "expected": "WHERE",
+        "predicted": "WHERE"
+      },
+      {
+        "source": "normalized/yes/yes__ISL500__00457__Yes__session139__clip024.mp4",
+        "expected": "YES",
+        "predicted": "YES"
+      },
+      {
+        "source": "normalized/you/you__ISL500__00458__You__session132__clip026.mp4",
+        "expected": "YOU",
+        "predicted": "YOU"
+      },
+      {
+        "source": "normalized/drink/drink__ISL500__00459__Drink__session112__clip002.mp4",
+        "expected": "DRINK",
+        "predicted": "DRINK"
+      },
+      {
+        "source": "normalized/eat/eat__ISL500__00460__Eat__session100__clip012.mp4",
+        "expected": "EAT",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/father/father__ISL500__00461__Father__session152__clip031.mp4",
+        "expected": "FATHER",
+        "predicted": "FATHER"
+      },
+      {
+        "source": "normalized/food/food__ISL500__00462__Food__session152__clip032.mp4",
+        "expected": "FOOD",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/go/go__ISL500__00464__Go__session159__clip029.mp4",
+        "expected": "GO",
+        "predicted": "GO"
+      },
+      {
+        "source": "normalized/hello/hello__ISL500__00465__Hello__session102__clip009.mp4",
+        "expected": "HELLO",
+        "predicted": "HELLO"
+      },
+      {
+        "source": "normalized/help/help__ISL500__00466__Help__session102__clip026.mp4",
+        "expected": "HELP",
+        "predicted": "HELP"
+      },
+      {
+        "source": "normalized/mother/mother__ISL500__00469__Mother__session123__clip016.mp4",
+        "expected": "MOTHER",
+        "predicted": "MOTHER"
+      },
+      {
+        "source": "normalized/no/no__ISL500__00470__No__session122__clip024.mp4",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/school/school__ISL500__00472__School__session111__clip010.mp4",
+        "expected": "SCHOOL",
+        "predicted": "SCHOOL"
+      },
+      {
+        "source": "normalized/thank_you/thank_you__ISL500__00479__Thankyou__session121__clip026.mp4",
+        "expected": "THANK_YOU",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "source": "normalized/water/water__ISL500__00481__Water__session119__clip002.mp4",
+        "expected": "WATER",
+        "predicted": "WATER"
+      },
+      {
+        "source": "normalized/where/where__ISL500__00483__Where__session136__clip004.mp4",
+        "expected": "WHERE",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "source": "normalized/yes/yes__ISL500__00484__Yes__session127__clip006.mp4",
+        "expected": "YES",
+        "predicted": "YES"
+      },
+      {
+        "source": "normalized/you/you__ISL500__00485__You__session123__clip023.mp4",
+        "expected": "YOU",
+        "predicted": "YOU"
+      },
+      {
+        "source": "raw/User013/I__session102__clip005.mp4",
+        "expected": "I",
+        "predicted": "I"
+      },
+      {
+        "source": "raw/User013/Medicine__session119__clip006.mp4",
+        "expected": "MEDICINE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "source": "raw/User013/Pain__session127__clip001.mp4",
+        "expected": "PAIN",
+        "predicted": "PAIN"
+      },
+      {
+        "source": "raw/User013/Tomorrow__session160__clip004.mp4",
+        "expected": "TOMORROW",
+        "predicted": "YOU"
+      },
+      {
+        "source": "raw/User014/I__session152__clip012.mp4",
+        "expected": "I",
+        "predicted": null
+      },
+      {
+        "source": "raw/User014/Medicine__session164__clip027.mp4",
+        "expected": "MEDICINE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "source": "raw/User014/Pain__session157__clip020.mp4",
+        "expected": "PAIN",
+        "predicted": "PAIN"
+      },
+      {
+        "source": "raw/User014/Tomorrow__session139__clip021.mp4",
+        "expected": "TOMORROW",
+        "predicted": "TOMORROW"
+      },
+      {
+        "source": "raw/User015/I__session147__clip003.mp4",
+        "expected": "I",
+        "predicted": "I"
+      },
+      {
+        "source": "raw/User015/Medicine__session156__clip023.mp4",
+        "expected": "MEDICINE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "source": "raw/User015/Pain__session102__clip000.mp4",
+        "expected": "PAIN",
+        "predicted": "PAIN"
+      },
+      {
+        "source": "raw/User015/Tomorrow__session127__clip003.mp4",
+        "expected": "TOMORROW",
+        "predicted": "TOMORROW"
+      },
+      {
+        "source": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_5514.pkl",
+        "expected": "AFTERNOON",
+        "predicted": "AFTERNOON"
+      },
+      {
+        "source": "Pose_Signs/Home/48. Card/MVI_4447.pkl",
+        "expected": "CARD",
+        "predicted": "CARD"
+      },
+      {
+        "source": "Pose_Signs/Home/48. Card/MVI_4448.pkl",
+        "expected": "CARD",
+        "predicted": "CARD"
+      },
+      {
+        "source": "Pose_Signs/Home/48. Card/MVI_8852.pkl",
+        "expected": "CARD",
+        "predicted": "CARD"
+      },
+      {
+        "source": "Pose_Signs/Places/30. Hospital/MVI_3481.pkl",
+        "expected": "HOSPITAL",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Places/30. Hospital/MVI_3483.pkl",
+        "expected": "HOSPITAL",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Places/30. Hospital/MVI_3639.pkl",
+        "expected": "HOSPITAL",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Places/30. Hospital/MVI_3640.pkl",
+        "expected": "HOSPITAL",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Society/4. Money/MVI_4265.pkl",
+        "expected": "MONEY",
+        "predicted": "MONEY"
+      },
+      {
+        "source": "Pose_Signs/Society/4. Money/MVI_4806.pkl",
+        "expected": "MONEY",
+        "predicted": "MONEY"
+      },
+      {
+        "source": "Pose_Signs/Society/4. Money/MVI_8669.pkl",
+        "expected": "MONEY",
+        "predicted": "TOMORROW"
+      },
+      {
+        "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3112.pkl",
+        "expected": "TRAIN",
+        "predicted": "TRAIN"
+      },
+      {
+        "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3139.pkl",
+        "expected": "TRAIN",
+        "predicted": "TRAIN"
+      },
+      {
+        "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3168.pkl",
+        "expected": "TRAIN",
+        "predicted": "TRAIN"
+      },
+      {
+        "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3230.pkl",
+        "expected": "TRAIN",
+        "predicted": "TRAIN"
+      }
+    ]
+  },
+  "test_existing_19": {
+    "clips": 57,
+    "correct": 47,
+    "accuracy": 0.8245614035087719,
+    "macro_f1": 0.8345864661654134,
+    "no_prediction": 1,
+    "predictions": [
+      {
+        "source": "normalized/drink/drink__ISL500__00405__Drink__session188__clip007.mp4",
+        "expected": "DRINK",
+        "predicted": "DRINK"
+      },
+      {
+        "source": "normalized/eat/eat__ISL500__00406__Eat__session199__clip015.mp4",
+        "expected": "EAT",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/father/father__ISL500__00407__Father__session188__clip013.mp4",
+        "expected": "FATHER",
+        "predicted": "FATHER"
+      },
+      {
+        "source": "normalized/food/food__ISL500__00408__Food__session175__clip002.mp4",
+        "expected": "FOOD",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/go/go__ISL500__00410__Go__session264__clip001.mp4",
+        "expected": "GO",
+        "predicted": "GO"
+      },
+      {
+        "source": "normalized/hello/hello__ISL500__00411__Hello__session238__clip005.mp4",
+        "expected": "HELLO",
+        "predicted": "HELLO"
+      },
+      {
+        "source": "normalized/help/help__ISL500__00412__Help__session230__clip002.mp4",
+        "expected": "HELP",
+        "predicted": "HELP"
+      },
+      {
+        "source": "normalized/mother/mother__ISL500__00415__Mother__session121__clip003.mp4",
+        "expected": "MOTHER",
+        "predicted": "MOTHER"
+      },
+      {
+        "source": "normalized/no/no__ISL500__00416__No__session125__clip005.mp4",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/school/school__ISL500__00418__School__session140__clip002.mp4",
+        "expected": "SCHOOL",
+        "predicted": "PAIN"
+      },
+      {
+        "source": "normalized/thank_you/thank_you__ISL500__00425__Thankyou__session159__clip001.mp4",
+        "expected": "THANK_YOU",
+        "predicted": "SCHOOL"
+      },
+      {
+        "source": "normalized/water/water__ISL500__00427__Water__session169__clip005.mp4",
+        "expected": "WATER",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/where/where__ISL500__00429__Where__session169__clip016.mp4",
+        "expected": "WHERE",
+        "predicted": "WHERE"
+      },
+      {
+        "source": "normalized/yes/yes__ISL500__00430__Yes__session169__clip028.mp4",
+        "expected": "YES",
+        "predicted": "YES"
+      },
+      {
+        "source": "normalized/you/you__ISL500__00431__You__session169__clip030.mp4",
+        "expected": "YOU",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/drink/drink__ISL500__00432__Drink__session111__clip004.mp4",
+        "expected": "DRINK",
+        "predicted": "DRINK"
+      },
+      {
+        "source": "normalized/eat/eat__ISL500__00433__Eat__session148__clip008.mp4",
+        "expected": "EAT",
+        "predicted": "EAT"
+      },
+      {
+        "source": "normalized/father/father__ISL500__00434__Father__session157__clip032.mp4",
+        "expected": "FATHER",
+        "predicted": "FATHER"
+      },
+      {
+        "source": "normalized/food/food__ISL500__00435__Food__session157__clip033.mp4",
+        "expected": "FOOD",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/go/go__ISL500__00437__Go__session168__clip001.mp4",
+        "expected": "GO",
+        "predicted": "GO"
+      },
+      {
+        "source": "normalized/hello/hello__ISL500__00438__Hello__session166__clip005.mp4",
+        "expected": "HELLO",
+        "predicted": "HELLO"
+      },
+      {
+        "source": "normalized/help/help__ISL500__00439__Help__session149__clip021.mp4",
+        "expected": "HELP",
+        "predicted": "HELP"
+      },
+      {
+        "source": "normalized/mother/mother__ISL500__00442__Mother__session132__clip018.mp4",
+        "expected": "MOTHER",
+        "predicted": "CARD"
+      },
+      {
+        "source": "normalized/no/no__ISL500__00443__No__session131__clip002.mp4",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/school/school__ISL500__00445__School__session108__clip021.mp4",
+        "expected": "SCHOOL",
+        "predicted": "SCHOOL"
+      },
+      {
+        "source": "normalized/thank_you/thank_you__ISL500__00452__Thankyou__session121__clip014.mp4",
+        "expected": "THANK_YOU",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "source": "normalized/water/water__ISL500__00454__Water__session112__clip016.mp4",
+        "expected": "WATER",
+        "predicted": "WATER"
+      },
+      {
+        "source": "normalized/where/where__ISL500__00456__Where__session145__clip008.mp4",
+        "expected": "WHERE",
+        "predicted": "WHERE"
+      },
+      {
+        "source": "normalized/yes/yes__ISL500__00457__Yes__session139__clip024.mp4",
+        "expected": "YES",
+        "predicted": "YES"
+      },
+      {
+        "source": "normalized/you/you__ISL500__00458__You__session132__clip026.mp4",
+        "expected": "YOU",
+        "predicted": "YOU"
+      },
+      {
+        "source": "normalized/drink/drink__ISL500__00459__Drink__session112__clip002.mp4",
+        "expected": "DRINK",
+        "predicted": "DRINK"
+      },
+      {
+        "source": "normalized/eat/eat__ISL500__00460__Eat__session100__clip012.mp4",
+        "expected": "EAT",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/father/father__ISL500__00461__Father__session152__clip031.mp4",
+        "expected": "FATHER",
+        "predicted": "FATHER"
+      },
+      {
+        "source": "normalized/food/food__ISL500__00462__Food__session152__clip032.mp4",
+        "expected": "FOOD",
+        "predicted": "FOOD"
+      },
+      {
+        "source": "normalized/go/go__ISL500__00464__Go__session159__clip029.mp4",
+        "expected": "GO",
+        "predicted": "GO"
+      },
+      {
+        "source": "normalized/hello/hello__ISL500__00465__Hello__session102__clip009.mp4",
+        "expected": "HELLO",
+        "predicted": "HELLO"
+      },
+      {
+        "source": "normalized/help/help__ISL500__00466__Help__session102__clip026.mp4",
+        "expected": "HELP",
+        "predicted": "HELP"
+      },
+      {
+        "source": "normalized/mother/mother__ISL500__00469__Mother__session123__clip016.mp4",
+        "expected": "MOTHER",
+        "predicted": "MOTHER"
+      },
+      {
+        "source": "normalized/no/no__ISL500__00470__No__session122__clip024.mp4",
+        "expected": "NO",
+        "predicted": "NO"
+      },
+      {
+        "source": "normalized/school/school__ISL500__00472__School__session111__clip010.mp4",
+        "expected": "SCHOOL",
+        "predicted": "SCHOOL"
+      },
+      {
+        "source": "normalized/thank_you/thank_you__ISL500__00479__Thankyou__session121__clip026.mp4",
+        "expected": "THANK_YOU",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "source": "normalized/water/water__ISL500__00481__Water__session119__clip002.mp4",
+        "expected": "WATER",
+        "predicted": "WATER"
+      },
+      {
+        "source": "normalized/where/where__ISL500__00483__Where__session136__clip004.mp4",
+        "expected": "WHERE",
+        "predicted": "THANK_YOU"
+      },
+      {
+        "source": "normalized/yes/yes__ISL500__00484__Yes__session127__clip006.mp4",
+        "expected": "YES",
+        "predicted": "YES"
+      },
+      {
+        "source": "normalized/you/you__ISL500__00485__You__session123__clip023.mp4",
+        "expected": "YOU",
+        "predicted": "YOU"
+      },
+      {
+        "source": "raw/User013/I__session102__clip005.mp4",
+        "expected": "I",
+        "predicted": "I"
+      },
+      {
+        "source": "raw/User013/Medicine__session119__clip006.mp4",
+        "expected": "MEDICINE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "source": "raw/User013/Pain__session127__clip001.mp4",
+        "expected": "PAIN",
+        "predicted": "PAIN"
+      },
+      {
+        "source": "raw/User013/Tomorrow__session160__clip004.mp4",
+        "expected": "TOMORROW",
+        "predicted": "YOU"
+      },
+      {
+        "source": "raw/User014/I__session152__clip012.mp4",
+        "expected": "I",
+        "predicted": null
+      },
+      {
+        "source": "raw/User014/Medicine__session164__clip027.mp4",
+        "expected": "MEDICINE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "source": "raw/User014/Pain__session157__clip020.mp4",
+        "expected": "PAIN",
+        "predicted": "PAIN"
+      },
+      {
+        "source": "raw/User014/Tomorrow__session139__clip021.mp4",
+        "expected": "TOMORROW",
+        "predicted": "TOMORROW"
+      },
+      {
+        "source": "raw/User015/I__session147__clip003.mp4",
+        "expected": "I",
+        "predicted": "I"
+      },
+      {
+        "source": "raw/User015/Medicine__session156__clip023.mp4",
+        "expected": "MEDICINE",
+        "predicted": "MEDICINE"
+      },
+      {
+        "source": "raw/User015/Pain__session102__clip000.mp4",
+        "expected": "PAIN",
+        "predicted": "PAIN"
+      },
+      {
+        "source": "raw/User015/Tomorrow__session127__clip003.mp4",
+        "expected": "TOMORROW",
+        "predicted": "TOMORROW"
+      }
+    ]
+  },
+  "test_new_5": {
+    "clips": 15,
+    "correct": 14,
+    "accuracy": 0.9333333333333333,
+    "macro_f1": 0.96,
+    "no_prediction": 0,
+    "predictions": [
+      {
+        "source": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_5514.pkl",
+        "expected": "AFTERNOON",
+        "predicted": "AFTERNOON"
+      },
+      {
+        "source": "Pose_Signs/Home/48. Card/MVI_4447.pkl",
+        "expected": "CARD",
+        "predicted": "CARD"
+      },
+      {
+        "source": "Pose_Signs/Home/48. Card/MVI_4448.pkl",
+        "expected": "CARD",
+        "predicted": "CARD"
+      },
+      {
+        "source": "Pose_Signs/Home/48. Card/MVI_8852.pkl",
+        "expected": "CARD",
+        "predicted": "CARD"
+      },
+      {
+        "source": "Pose_Signs/Places/30. Hospital/MVI_3481.pkl",
+        "expected": "HOSPITAL",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Places/30. Hospital/MVI_3483.pkl",
+        "expected": "HOSPITAL",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Places/30. Hospital/MVI_3639.pkl",
+        "expected": "HOSPITAL",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Places/30. Hospital/MVI_3640.pkl",
+        "expected": "HOSPITAL",
+        "predicted": "HOSPITAL"
+      },
+      {
+        "source": "Pose_Signs/Society/4. Money/MVI_4265.pkl",
+        "expected": "MONEY",
+        "predicted": "MONEY"
+      },
+      {
+        "source": "Pose_Signs/Society/4. Money/MVI_4806.pkl",
+        "expected": "MONEY",
+        "predicted": "MONEY"
+      },
+      {
+        "source": "Pose_Signs/Society/4. Money/MVI_8669.pkl",
+        "expected": "MONEY",
+        "predicted": "TOMORROW"
+      },
+      {
+        "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3112.pkl",
+        "expected": "TRAIN",
+        "predicted": "TRAIN"
+      },
+      {
+        "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3139.pkl",
+        "expected": "TRAIN",
+        "predicted": "TRAIN"
+      },
+      {
+        "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3168.pkl",
+        "expected": "TRAIN",
+        "predicted": "TRAIN"
+      },
+      {
+        "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3230.pkl",
+        "expected": "TRAIN",
+        "predicted": "TRAIN"
+      }
+    ]
+  },
+  "test_per_label": {
+    "AFTERNOON": {
+      "clips": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "Pose_Signs/Days_and_Time/83. Afternoon/MVI_5514.pkl",
+          "expected": "AFTERNOON",
+          "predicted": "AFTERNOON"
+        }
+      ]
+    },
+    "CARD": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "Pose_Signs/Home/48. Card/MVI_4447.pkl",
+          "expected": "CARD",
+          "predicted": "CARD"
+        },
+        {
+          "source": "Pose_Signs/Home/48. Card/MVI_4448.pkl",
+          "expected": "CARD",
+          "predicted": "CARD"
+        },
+        {
+          "source": "Pose_Signs/Home/48. Card/MVI_8852.pkl",
+          "expected": "CARD",
+          "predicted": "CARD"
+        }
+      ]
+    },
+    "DRINK": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "normalized/drink/drink__ISL500__00405__Drink__session188__clip007.mp4",
+          "expected": "DRINK",
+          "predicted": "DRINK"
+        },
+        {
+          "source": "normalized/drink/drink__ISL500__00432__Drink__session111__clip004.mp4",
+          "expected": "DRINK",
+          "predicted": "DRINK"
+        },
+        {
+          "source": "normalized/drink/drink__ISL500__00459__Drink__session112__clip002.mp4",
+          "expected": "DRINK",
+          "predicted": "DRINK"
+        }
+      ]
+    },
+    "EAT": {
+      "clips": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "predictions": [
+        {
+          "source": "normalized/eat/eat__ISL500__00406__Eat__session199__clip015.mp4",
+          "expected": "EAT",
+          "predicted": "FOOD"
+        },
+        {
+          "source": "normalized/eat/eat__ISL500__00433__Eat__session148__clip008.mp4",
+          "expected": "EAT",
+          "predicted": "EAT"
+        },
+        {
+          "source": "normalized/eat/eat__ISL500__00460__Eat__session100__clip012.mp4",
+          "expected": "EAT",
+          "predicted": "FOOD"
+        }
+      ]
+    },
+    "FATHER": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "normalized/father/father__ISL500__00407__Father__session188__clip013.mp4",
+          "expected": "FATHER",
+          "predicted": "FATHER"
+        },
+        {
+          "source": "normalized/father/father__ISL500__00434__Father__session157__clip032.mp4",
+          "expected": "FATHER",
+          "predicted": "FATHER"
+        },
+        {
+          "source": "normalized/father/father__ISL500__00461__Father__session152__clip031.mp4",
+          "expected": "FATHER",
+          "predicted": "FATHER"
+        }
+      ]
+    },
+    "FOOD": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "normalized/food/food__ISL500__00408__Food__session175__clip002.mp4",
+          "expected": "FOOD",
+          "predicted": "FOOD"
+        },
+        {
+          "source": "normalized/food/food__ISL500__00435__Food__session157__clip033.mp4",
+          "expected": "FOOD",
+          "predicted": "FOOD"
+        },
+        {
+          "source": "normalized/food/food__ISL500__00462__Food__session152__clip032.mp4",
+          "expected": "FOOD",
+          "predicted": "FOOD"
+        }
+      ]
+    },
+    "GO": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "normalized/go/go__ISL500__00410__Go__session264__clip001.mp4",
+          "expected": "GO",
+          "predicted": "GO"
+        },
+        {
+          "source": "normalized/go/go__ISL500__00437__Go__session168__clip001.mp4",
+          "expected": "GO",
+          "predicted": "GO"
+        },
+        {
+          "source": "normalized/go/go__ISL500__00464__Go__session159__clip029.mp4",
+          "expected": "GO",
+          "predicted": "GO"
+        }
+      ]
+    },
+    "HELLO": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "normalized/hello/hello__ISL500__00411__Hello__session238__clip005.mp4",
+          "expected": "HELLO",
+          "predicted": "HELLO"
+        },
+        {
+          "source": "normalized/hello/hello__ISL500__00438__Hello__session166__clip005.mp4",
+          "expected": "HELLO",
+          "predicted": "HELLO"
+        },
+        {
+          "source": "normalized/hello/hello__ISL500__00465__Hello__session102__clip009.mp4",
+          "expected": "HELLO",
+          "predicted": "HELLO"
+        }
+      ]
+    },
+    "HELP": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "normalized/help/help__ISL500__00412__Help__session230__clip002.mp4",
+          "expected": "HELP",
+          "predicted": "HELP"
+        },
+        {
+          "source": "normalized/help/help__ISL500__00439__Help__session149__clip021.mp4",
+          "expected": "HELP",
+          "predicted": "HELP"
+        },
+        {
+          "source": "normalized/help/help__ISL500__00466__Help__session102__clip026.mp4",
+          "expected": "HELP",
+          "predicted": "HELP"
+        }
+      ]
+    },
+    "HOSPITAL": {
+      "clips": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "Pose_Signs/Places/30. Hospital/MVI_3481.pkl",
+          "expected": "HOSPITAL",
+          "predicted": "HOSPITAL"
+        },
+        {
+          "source": "Pose_Signs/Places/30. Hospital/MVI_3483.pkl",
+          "expected": "HOSPITAL",
+          "predicted": "HOSPITAL"
+        },
+        {
+          "source": "Pose_Signs/Places/30. Hospital/MVI_3639.pkl",
+          "expected": "HOSPITAL",
+          "predicted": "HOSPITAL"
+        },
+        {
+          "source": "Pose_Signs/Places/30. Hospital/MVI_3640.pkl",
+          "expected": "HOSPITAL",
+          "predicted": "HOSPITAL"
+        }
+      ]
+    },
+    "I": {
+      "clips": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "source": "raw/User013/I__session102__clip005.mp4",
+          "expected": "I",
+          "predicted": "I"
+        },
+        {
+          "source": "raw/User014/I__session152__clip012.mp4",
+          "expected": "I",
+          "predicted": null
+        },
+        {
+          "source": "raw/User015/I__session147__clip003.mp4",
+          "expected": "I",
+          "predicted": "I"
+        }
+      ]
+    },
+    "MEDICINE": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "raw/User013/Medicine__session119__clip006.mp4",
+          "expected": "MEDICINE",
+          "predicted": "MEDICINE"
+        },
+        {
+          "source": "raw/User014/Medicine__session164__clip027.mp4",
+          "expected": "MEDICINE",
+          "predicted": "MEDICINE"
+        },
+        {
+          "source": "raw/User015/Medicine__session156__clip023.mp4",
+          "expected": "MEDICINE",
+          "predicted": "MEDICINE"
+        }
+      ]
+    },
+    "MONEY": {
+      "clips": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "source": "Pose_Signs/Society/4. Money/MVI_4265.pkl",
+          "expected": "MONEY",
+          "predicted": "MONEY"
+        },
+        {
+          "source": "Pose_Signs/Society/4. Money/MVI_4806.pkl",
+          "expected": "MONEY",
+          "predicted": "MONEY"
+        },
+        {
+          "source": "Pose_Signs/Society/4. Money/MVI_8669.pkl",
+          "expected": "MONEY",
+          "predicted": "TOMORROW"
+        }
+      ]
+    },
+    "MOTHER": {
+      "clips": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "source": "normalized/mother/mother__ISL500__00415__Mother__session121__clip003.mp4",
+          "expected": "MOTHER",
+          "predicted": "MOTHER"
+        },
+        {
+          "source": "normalized/mother/mother__ISL500__00442__Mother__session132__clip018.mp4",
+          "expected": "MOTHER",
+          "predicted": "CARD"
+        },
+        {
+          "source": "normalized/mother/mother__ISL500__00469__Mother__session123__clip016.mp4",
+          "expected": "MOTHER",
+          "predicted": "MOTHER"
+        }
+      ]
+    },
+    "NO": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "normalized/no/no__ISL500__00416__No__session125__clip005.mp4",
+          "expected": "NO",
+          "predicted": "NO"
+        },
+        {
+          "source": "normalized/no/no__ISL500__00443__No__session131__clip002.mp4",
+          "expected": "NO",
+          "predicted": "NO"
+        },
+        {
+          "source": "normalized/no/no__ISL500__00470__No__session122__clip024.mp4",
+          "expected": "NO",
+          "predicted": "NO"
+        }
+      ]
+    },
+    "PAIN": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "raw/User013/Pain__session127__clip001.mp4",
+          "expected": "PAIN",
+          "predicted": "PAIN"
+        },
+        {
+          "source": "raw/User014/Pain__session157__clip020.mp4",
+          "expected": "PAIN",
+          "predicted": "PAIN"
+        },
+        {
+          "source": "raw/User015/Pain__session102__clip000.mp4",
+          "expected": "PAIN",
+          "predicted": "PAIN"
+        }
+      ]
+    },
+    "SCHOOL": {
+      "clips": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "source": "normalized/school/school__ISL500__00418__School__session140__clip002.mp4",
+          "expected": "SCHOOL",
+          "predicted": "PAIN"
+        },
+        {
+          "source": "normalized/school/school__ISL500__00445__School__session108__clip021.mp4",
+          "expected": "SCHOOL",
+          "predicted": "SCHOOL"
+        },
+        {
+          "source": "normalized/school/school__ISL500__00472__School__session111__clip010.mp4",
+          "expected": "SCHOOL",
+          "predicted": "SCHOOL"
+        }
+      ]
+    },
+    "THANK_YOU": {
+      "clips": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "source": "normalized/thank_you/thank_you__ISL500__00425__Thankyou__session159__clip001.mp4",
+          "expected": "THANK_YOU",
+          "predicted": "SCHOOL"
+        },
+        {
+          "source": "normalized/thank_you/thank_you__ISL500__00452__Thankyou__session121__clip014.mp4",
+          "expected": "THANK_YOU",
+          "predicted": "THANK_YOU"
+        },
+        {
+          "source": "normalized/thank_you/thank_you__ISL500__00479__Thankyou__session121__clip026.mp4",
+          "expected": "THANK_YOU",
+          "predicted": "THANK_YOU"
+        }
+      ]
+    },
+    "TOMORROW": {
+      "clips": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "source": "raw/User013/Tomorrow__session160__clip004.mp4",
+          "expected": "TOMORROW",
+          "predicted": "YOU"
+        },
+        {
+          "source": "raw/User014/Tomorrow__session139__clip021.mp4",
+          "expected": "TOMORROW",
+          "predicted": "TOMORROW"
+        },
+        {
+          "source": "raw/User015/Tomorrow__session127__clip003.mp4",
+          "expected": "TOMORROW",
+          "predicted": "TOMORROW"
+        }
+      ]
+    },
+    "TRAIN": {
+      "clips": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3112.pkl",
+          "expected": "TRAIN",
+          "predicted": "TRAIN"
+        },
+        {
+          "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3139.pkl",
+          "expected": "TRAIN",
+          "predicted": "TRAIN"
+        },
+        {
+          "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3168.pkl",
+          "expected": "TRAIN",
+          "predicted": "TRAIN"
+        },
+        {
+          "source": "Pose_Signs/Means_of_Transportation/9. Train/MVI_3230.pkl",
+          "expected": "TRAIN",
+          "predicted": "TRAIN"
+        }
+      ]
+    },
+    "WATER": {
+      "clips": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "source": "normalized/water/water__ISL500__00427__Water__session169__clip005.mp4",
+          "expected": "WATER",
+          "predicted": "NO"
+        },
+        {
+          "source": "normalized/water/water__ISL500__00454__Water__session112__clip016.mp4",
+          "expected": "WATER",
+          "predicted": "WATER"
+        },
+        {
+          "source": "normalized/water/water__ISL500__00481__Water__session119__clip002.mp4",
+          "expected": "WATER",
+          "predicted": "WATER"
+        }
+      ]
+    },
+    "WHERE": {
+      "clips": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "source": "normalized/where/where__ISL500__00429__Where__session169__clip016.mp4",
+          "expected": "WHERE",
+          "predicted": "WHERE"
+        },
+        {
+          "source": "normalized/where/where__ISL500__00456__Where__session145__clip008.mp4",
+          "expected": "WHERE",
+          "predicted": "WHERE"
+        },
+        {
+          "source": "normalized/where/where__ISL500__00483__Where__session136__clip004.mp4",
+          "expected": "WHERE",
+          "predicted": "THANK_YOU"
+        }
+      ]
+    },
+    "YES": {
+      "clips": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "source": "normalized/yes/yes__ISL500__00430__Yes__session169__clip028.mp4",
+          "expected": "YES",
+          "predicted": "YES"
+        },
+        {
+          "source": "normalized/yes/yes__ISL500__00457__Yes__session139__clip024.mp4",
+          "expected": "YES",
+          "predicted": "YES"
+        },
+        {
+          "source": "normalized/yes/yes__ISL500__00484__Yes__session127__clip006.mp4",
+          "expected": "YES",
+          "predicted": "YES"
+        }
+      ]
+    },
+    "YOU": {
+      "clips": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "source": "normalized/you/you__ISL500__00431__You__session169__clip030.mp4",
+          "expected": "YOU",
+          "predicted": "NO"
+        },
+        {
+          "source": "normalized/you/you__ISL500__00458__You__session132__clip026.mp4",
+          "expected": "YOU",
+          "predicted": "YOU"
+        },
+        {
+          "source": "normalized/you/you__ISL500__00485__You__session123__clip023.mp4",
+          "expected": "YOU",
+          "predicted": "YOU"
+        }
+      ]
+    }
+  },
+  "model_selection": [
+    {
+      "model": "Ridge alpha=10",
+      "accuracy": 0.7916666666666666,
+      "macro_f1": 0.7763888888888889
+    },
+    {
+      "model": "Ridge alpha=100",
+      "accuracy": 0.8125,
+      "macro_f1": 0.8138888888888888
+    },
+    {
+      "model": "Ridge alpha=1000",
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8125
+    }
+  ],
+  "warnings": [],
+  "limitations": [
+    "This is an offline candidate and was not installed in the application.",
+    "The five new labels use official INCLUDE train/test samples; signer identifiers are not provided, so this is not signer-independent evaluation.",
+    "The official test has only 1 to 4 clips per new label; per-label scores are preliminary.",
+    "Exact English label matching does not prove that the sign variant matches the app vocabulary; an ISL-fluent review is still needed.",
+    "The 100-label target is not complete; the candidate has 24 labels and requires new verified data for the remaining 76 labels.",
+    "The source dataset license is CC-BY-4.0; attribution and license terms must be retained."
+  ],
+  "source_manifest_sha256": "4cde10c402e1ee9e94f4e9f4c6569a75e422cdbf86eef782bf6efea0a0da3b37",
+  "old_manifest_sha256": "d13ac425b678061fc47bbb4fcaf5fa8a1cdd4f887a5965974e9b85aeee6cbf14",
+  "training_script_sha256": "0b7007384e8bf7dae5e2f2290d29590de3d90eb542274edbc5a44230419b5f37",
+  "random_seed": null,
+  "determinism": "RidgeClassifier with fixed data/split order"
+}

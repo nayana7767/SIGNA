@@ -1,0 +1,4186 @@
+{
+  "dataset": "ISL500/ISL-DATA",
+  "revision": "bf1fc5a65ce5ccccdd25eba01f55558db2ccbf32",
+  "licence": "Research and academic use only per dataset card; commercial use requires contacting authors.",
+  "target_count": 100,
+  "videos_seen": 7500,
+  "dataset_labels_seen": 500,
+  "rows": [
+    {
+      "sign": "GO",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Go"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Go__session118__clip011.mp4",
+          "size": 21031464
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Go__session160__clip026.mp4",
+          "size": 10931562
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Go__session10__clip004.mp4",
+          "size": 28206549
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Go__session103__clip023.mp4",
+          "size": 12176932
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Go__session160__clip002.mp4",
+          "size": 18275397
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Go__session109__clip032.mp4",
+          "size": 20168162
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Go__000001__c545daf6-s108-001_Go.mp4",
+          "size": 13242650
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Go__session109__clip000.mp4",
+          "size": 10170821
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Go__000001.mp4",
+          "size": 8193310
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Go__000001.mp4",
+          "size": 10298922
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Go__session178__clip004.mp4",
+          "size": 14426173
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Go__session305__clip001.mp4",
+          "size": 17848057
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Go__session264__clip001.mp4",
+          "size": 16411381
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Go__session168__clip001.mp4",
+          "size": 9935258
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Go__session159__clip029.mp4",
+          "size": 12839140
+        }
+      ]
+    },
+    {
+      "sign": "HELLO",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Hello"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Hello__session101__clip021.mp4",
+          "size": 21723549
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Hello__session159__clip015.mp4",
+          "size": 10573141
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Hello__session13__clip003.mp4",
+          "size": 31509560
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Hello__session106__clip018.mp4",
+          "size": 9482977
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Hello__session152__clip002.mp4",
+          "size": 16931538
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Hello__session107__clip006.mp4",
+          "size": 23516312
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Hello__000001__c545daf6-s115-003_Hello.mp4",
+          "size": 13622144
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Hello__session112__clip010.mp4",
+          "size": 14577177
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Hello__000001.mp4",
+          "size": 8619742
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Hello__000001.mp4",
+          "size": 12711214
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Hello__session172__clip006.mp4",
+          "size": 13324500
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Hello__session105__clip008.mp4",
+          "size": 17244269
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Hello__session238__clip005.mp4",
+          "size": 21715284
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Hello__session166__clip005.mp4",
+          "size": 10154093
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Hello__session102__clip009.mp4",
+          "size": 16332269
+        }
+      ]
+    },
+    {
+      "sign": "I",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "I"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/I__session101__clip013.mp4",
+          "size": 21086248
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/I__session158__clip011.mp4",
+          "size": 9713624
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/I__session13__clip017.mp4",
+          "size": 29603853
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/I__session111__clip004.mp4",
+          "size": 10900244
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/I__session148__clip012.mp4",
+          "size": 18453744
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/I__session145__clip021.mp4",
+          "size": 22427992
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/I__000001__c545daf6-s119-008_I.mp4",
+          "size": 14499327
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/I__session105__clip032.mp4",
+          "size": 13882560
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/I__clip005.mp4",
+          "size": 8918924
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/I__clip000.mp4",
+          "size": 11910206
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/I__session170__clip010.mp4",
+          "size": 13459893
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/I__session105__clip021.mp4",
+          "size": 15812475
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/I__session102__clip005.mp4",
+          "size": 13756246
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/I__session152__clip012.mp4",
+          "size": 11410062
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/I__session147__clip003.mp4",
+          "size": 17256816
+        }
+      ]
+    },
+    {
+      "sign": "SCHOOL",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "School"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/School__session103__clip006.mp4",
+          "size": 21839264
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/School__session116__clip001.mp4",
+          "size": 21864761
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/School__session100__clip010.mp4",
+          "size": 29718968
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/School__session104__clip020.mp4",
+          "size": 10889465
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/School__session118__clip013.mp4",
+          "size": 19493154
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/School__session107__clip012.mp4",
+          "size": 23725135
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/School__000001__c545daf6-s152-002_School.mp4",
+          "size": 6502031
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/School__000001.mp4",
+          "size": 15620468
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/School__000001.mp4",
+          "size": 8876053
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/School__000001.mp4",
+          "size": 10517275
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/School__session141__clip003.mp4",
+          "size": 17590075
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/School__session169__clip001.mp4",
+          "size": 15995169
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/School__session140__clip002.mp4",
+          "size": 20784812
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/School__session108__clip021.mp4",
+          "size": 17529635
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/School__session111__clip010.mp4",
+          "size": 18578228
+        }
+      ]
+    },
+    {
+      "sign": "THANK_YOU",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Thankyou"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Thankyou__session122__clip016.mp4",
+          "size": 18168619
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Thankyou__session128__clip004.mp4",
+          "size": 16671570
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Thankyou__session106__clip006.mp4",
+          "size": 24386635
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Thankyou__session104__clip023.mp4",
+          "size": 9478387
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Thankyou__session101__clip015.mp4",
+          "size": 22874816
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Thankyou__session107__clip017.mp4",
+          "size": 23224547
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Thankyou__000001__c545daf6-s159-003_Thankyou.mp4",
+          "size": 6320266
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Thankyou__000001.mp4",
+          "size": 14830551
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Thankyou__000001.mp4",
+          "size": 4381597
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Thankyou__000001.mp4",
+          "size": 9896977
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Thankyou__session119__clip002.mp4",
+          "size": 17774212
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Thankyou__session186__clip000.mp4",
+          "size": 11275523
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Thankyou__session159__clip001.mp4",
+          "size": 20708579
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Thankyou__session121__clip014.mp4",
+          "size": 16529275
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Thankyou__session121__clip026.mp4",
+          "size": 22259511
+        }
+      ]
+    },
+    {
+      "sign": "TOMORROW",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Tomorrow"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Tomorrow__session101__clip001.mp4",
+          "size": 21904507
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Tomorrow__session141__clip010.mp4",
+          "size": 16404236
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Tomorrow__session113__clip028.mp4",
+          "size": 21316847
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Tomorrow__session104__clip011.mp4",
+          "size": 10118753
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Tomorrow__session101__clip028.mp4",
+          "size": 25153025
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Tomorrow__session151__clip003.mp4",
+          "size": 24288617
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Tomorrow__000001__c545daf6-s159-018_Tomorrow.mp4",
+          "size": 6754342
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Tomorrow__000001.mp4",
+          "size": 12364183
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Tomorrow__000001.mp4",
+          "size": 5449372
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Tomorrow__000001.mp4",
+          "size": 10333111
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Tomorrow__session119__clip016.mp4",
+          "size": 18982156
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Tomorrow__session191__clip000.mp4",
+          "size": 13989965
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Tomorrow__session160__clip004.mp4",
+          "size": 17000682
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Tomorrow__session139__clip021.mp4",
+          "size": 14578560
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Tomorrow__session127__clip003.mp4",
+          "size": 25098461
+        }
+      ]
+    },
+    {
+      "sign": "WHERE",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Where"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Where__session103__clip012.mp4",
+          "size": 22335008
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Where__session174__clip001.mp4",
+          "size": 15433504
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Where__session131__clip015.mp4",
+          "size": 25338370
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Where__session108__clip007.mp4",
+          "size": 14735730
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Where__session112__clip000.mp4",
+          "size": 20145509
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Where__session139__clip036.mp4",
+          "size": 26228095
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Where__000001__c545daf6-s166-018_Where.mp4",
+          "size": 7272265
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Where__000001.mp4",
+          "size": 12521178
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Where__000001.mp4",
+          "size": 7675031
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Where__000001.mp4",
+          "size": 9801411
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Where__session133__clip003.mp4",
+          "size": 17747459
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Where__session212__clip001.mp4",
+          "size": 15209011
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Where__session169__clip016.mp4",
+          "size": 17437947
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Where__session145__clip008.mp4",
+          "size": 12256933
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Where__session136__clip004.mp4",
+          "size": 17604681
+        }
+      ]
+    },
+    {
+      "sign": "YOU",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "You"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/You__session117__clip011.mp4",
+          "size": 21874510
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/You__session140__clip011.mp4",
+          "size": 17387612
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/You__session111__clip000.mp4",
+          "size": 24794573
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/You__session110__clip020.mp4",
+          "size": 10150047
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/You__session116__clip001.mp4",
+          "size": 20034722
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/You__session106__clip019.mp4",
+          "size": 21687071
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/You__000001__c545daf6-s168-010_You.mp4",
+          "size": 7222905
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/You__000001.mp4",
+          "size": 13923552
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/You__000001.mp4",
+          "size": 3721717
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/You__000001.mp4",
+          "size": 8919721
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/You__session133__clip018.mp4",
+          "size": 16172569
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/You__session213__clip011.mp4",
+          "size": 14766178
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/You__session169__clip030.mp4",
+          "size": 23800623
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/You__session132__clip026.mp4",
+          "size": 14633106
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/You__session123__clip023.mp4",
+          "size": 24725928
+        }
+      ]
+    },
+    {
+      "sign": "DRINK",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Drink"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Drink__session106__clip016.mp4",
+          "size": 19448581
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Drink__session181__clip010.mp4",
+          "size": 9989769
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Drink__session101__clip004.mp4",
+          "size": 23071858
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Drink__session100__clip019.mp4",
+          "size": 13863350
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Drink__session121__clip012.mp4",
+          "size": 16419677
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Drink__session152__clip003.mp4",
+          "size": 23462813
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Drink__000001__c545daf6-s086-002_Drink.mp4",
+          "size": 13782981
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Drink__000001.mp4",
+          "size": 12853668
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Drink__000001.mp4",
+          "size": 8240083
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Drink__000001.mp4",
+          "size": 14244461
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Drink__session142__clip028.mp4",
+          "size": 16480721
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Drink__session231__clip006.mp4",
+          "size": 13444943
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Drink__session188__clip007.mp4",
+          "size": 14155222
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Drink__session111__clip004.mp4",
+          "size": 16344585
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Drink__session112__clip002.mp4",
+          "size": 15017286
+        }
+      ]
+    },
+    {
+      "sign": "EAT",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Eat"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Eat__session112__clip008.mp4",
+          "size": 22268439
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Eat__session150__clip002.mp4",
+          "size": 18492769
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Eat__session132__clip022.mp4",
+          "size": 27062219
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Eat__session110__clip005.mp4",
+          "size": 15180691
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Eat__session135__clip033.mp4",
+          "size": 18751179
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Eat__session153__clip010.mp4",
+          "size": 22682303
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Eat__000001__c545daf6-s091-005_Eat.mp4",
+          "size": 13671534
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Eat__session109__clip022.mp4",
+          "size": 12006635
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Eat__000001.mp4",
+          "size": 8856672
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Eat__000001.mp4",
+          "size": 11067136
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Eat__session257__clip013.mp4",
+          "size": 13192658
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Eat__session249__clip004.mp4",
+          "size": 15618265
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Eat__session199__clip015.mp4",
+          "size": 18473905
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Eat__session148__clip008.mp4",
+          "size": 14355159
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Eat__session100__clip012.mp4",
+          "size": 17974949
+        }
+      ]
+    },
+    {
+      "sign": "FOOD",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Food"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Food__session108__clip023.mp4",
+          "size": 23801767
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Food__session141__clip001.mp4",
+          "size": 21595636
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Food__session171__clip019.mp4",
+          "size": 22020850
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Food__session10__clip004.mp4",
+          "size": 17478436
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Food__session116__clip015.mp4",
+          "size": 20199843
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Food__session137__clip014.mp4",
+          "size": 25062294
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Food__000001__c545daf6-s103-003_Food.mp4",
+          "size": 15013534
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Food__000001.mp4",
+          "size": 15017025
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Food__000001.mp4",
+          "size": 8813573
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Food__000001.mp4",
+          "size": 9310338
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Food__session134__clip000.mp4",
+          "size": 18937973
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Food__session217__clip003.mp4",
+          "size": 14845546
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Food__session175__clip002.mp4",
+          "size": 18498453
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Food__session157__clip033.mp4",
+          "size": 18760505
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Food__session152__clip032.mp4",
+          "size": 20662791
+        }
+      ]
+    },
+    {
+      "sign": "WATER",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Water"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Water__session117__clip006.mp4",
+          "size": 21684603
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Water__session158__clip023.mp4",
+          "size": 8323200
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Water__session102__clip018.mp4",
+          "size": 23509822
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Water__session121__clip007.mp4",
+          "size": 13875141
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Water__session109__clip006.mp4",
+          "size": 19088975
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Water__session104__clip017.mp4",
+          "size": 20305009
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Water__000001__c545daf6-s166-007_Water.mp4",
+          "size": 7241294
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Water__000001.mp4",
+          "size": 14984531
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Water__000001.mp4",
+          "size": 4182665
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Water__000001.mp4",
+          "size": 10279724
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Water__session127__clip006.mp4",
+          "size": 17593327
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Water__session208__clip003.mp4",
+          "size": 12813186
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Water__session169__clip005.mp4",
+          "size": 21448242
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Water__session112__clip016.mp4",
+          "size": 14812133
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Water__session119__clip002.mp4",
+          "size": 23285306
+        }
+      ]
+    },
+    {
+      "sign": "HELP",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Help"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Help__session111__clip022.mp4",
+          "size": 22984412
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Help__session155__clip011.mp4",
+          "size": 14113932
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Help__session136__clip019.mp4",
+          "size": 22041832
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Help__session105__clip013.mp4",
+          "size": 13630565
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Help__session144__clip002.mp4",
+          "size": 19851311
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Help__session110__clip001.mp4",
+          "size": 25312052
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Help__000001__c545daf6-s115-004_Help.mp4",
+          "size": 13272337
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Help__session112__clip030.mp4",
+          "size": 11726951
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Help__000001.mp4",
+          "size": 8119838
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Help__000001.mp4",
+          "size": 11630490
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Help__session159__clip001.mp4",
+          "size": 16052241
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Help__session105__clip009.mp4",
+          "size": 16006495
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Help__session230__clip002.mp4",
+          "size": 23340199
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Help__session149__clip021.mp4",
+          "size": 14443266
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Help__session102__clip026.mp4",
+          "size": 23144029
+        }
+      ]
+    },
+    {
+      "sign": "MOTHER",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Mother"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Mother__session102__clip021.mp4",
+          "size": 24276324
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Mother__session154__clip008.mp4",
+          "size": 10684001
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Mother__session107__clip029.mp4",
+          "size": 33359205
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Mother__session100__clip017.mp4",
+          "size": 10665064
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Mother__session142__clip013.mp4",
+          "size": 16993624
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Mother__session138__clip004.mp4",
+          "size": 22836884
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Mother__000001__c545daf6-s130-006_Mother.mp4",
+          "size": 14805448
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Mother__000001.mp4",
+          "size": 18349748
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Mother__000001.mp4",
+          "size": 4449538
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Mother__000001.mp4",
+          "size": 12378652
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Mother__session153__clip028.mp4",
+          "size": 15015698
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Mother__session136__clip001.mp4",
+          "size": 14525344
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Mother__session121__clip003.mp4",
+          "size": 15174973
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Mother__session132__clip018.mp4",
+          "size": 13951630
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Mother__session123__clip016.mp4",
+          "size": 21144339
+        }
+      ]
+    },
+    {
+      "sign": "FATHER",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Father"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Father__session123__clip000.mp4",
+          "size": 17718503
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Father__session164__clip028.mp4",
+          "size": 8770412
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Father__session171__clip018.mp4",
+          "size": 23499676
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Father__session112__clip027.mp4",
+          "size": 13368929
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Father__session121__clip018.mp4",
+          "size": 20152173
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Father__session128__clip022.mp4",
+          "size": 20266309
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Father__000001__c545daf6-s099-013_Father.mp4",
+          "size": 17047571
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Father__000001.mp4",
+          "size": 16180186
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Father__000001.mp4",
+          "size": 9829932
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Father__000001.mp4",
+          "size": 12936887
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Father__session195__clip013.mp4",
+          "size": 13277453
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Father__session231__clip012.mp4",
+          "size": 14385261
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Father__session188__clip013.mp4",
+          "size": 12505857
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Father__session157__clip032.mp4",
+          "size": 9387996
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Father__session152__clip031.mp4",
+          "size": 15854703
+        }
+      ]
+    },
+    {
+      "sign": "YES",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Yes"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Yes__session105__clip014.mp4",
+          "size": 23500247
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Yes__session140__clip009.mp4",
+          "size": 22221774
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Yes__session114__clip001.mp4",
+          "size": 21879494
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Yes__session105__clip015.mp4",
+          "size": 13316782
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Yes__session114__clip002.mp4",
+          "size": 20041496
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Yes__session112__clip005.mp4",
+          "size": 22508924
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Yes__000001__c545daf6-s168-008_Yes.mp4",
+          "size": 6843007
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Yes__000001.mp4",
+          "size": 13554735
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Yes__000001.mp4",
+          "size": 5979878
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Yes__000001.mp4",
+          "size": 10440959
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Yes__session133__clip016.mp4",
+          "size": 17226630
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Yes__session213__clip009.mp4",
+          "size": 12849095
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Yes__session169__clip028.mp4",
+          "size": 14008042
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Yes__session139__clip024.mp4",
+          "size": 11685824
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Yes__session127__clip006.mp4",
+          "size": 17501449
+        }
+      ]
+    },
+    {
+      "sign": "NO",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "No"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/No__session104__clip019.mp4",
+          "size": 21099397
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/No__session161__clip025.mp4",
+          "size": 11986839
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/No__session107__clip008.mp4",
+          "size": 28412980
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/No__session110__clip018.mp4",
+          "size": 10213224
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/No__session162__clip014.mp4",
+          "size": 16777254
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/No__session143__clip002.mp4",
+          "size": 19515143
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/No__000001__c545daf6-s132-008_No.mp4",
+          "size": 13623955
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/No__000001.mp4",
+          "size": 21035950
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/No__000001.mp4",
+          "size": 4066757
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/No__000001.mp4",
+          "size": 10261284
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/No__session179__clip008.mp4",
+          "size": 13964141
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/No__session145__clip005.mp4",
+          "size": 14740501
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/No__session125__clip005.mp4",
+          "size": 12431955
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/No__session131__clip002.mp4",
+          "size": 16121544
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/No__session122__clip024.mp4",
+          "size": 22784725
+        }
+      ]
+    },
+    {
+      "sign": "MEDICINE",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Medicine"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Medicine__session113__clip027.mp4",
+          "size": 20083948
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Medicine__session163__clip005.mp4",
+          "size": 11199501
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Medicine__session15__clip002.mp4",
+          "size": 27217970
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Medicine__session105__clip021.mp4",
+          "size": 13149868
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Medicine__session166__clip007.mp4",
+          "size": 19409821
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Medicine__session105__clip006.mp4",
+          "size": 22797663
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Medicine__000001__c545daf6-s129-004_Medicine.mp4",
+          "size": 15147840
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Medicine__000001.mp4",
+          "size": 18490966
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Medicine__000001.mp4",
+          "size": 6448747
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Medicine__000001.mp4",
+          "size": 9819085
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Medicine__session189__clip002.mp4",
+          "size": 13818096
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Medicine__session133__clip003.mp4",
+          "size": 14808927
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Medicine__session119__clip006.mp4",
+          "size": 16977615
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Medicine__session164__clip027.mp4",
+          "size": 14040831
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Medicine__session156__clip023.mp4",
+          "size": 12422721
+        }
+      ]
+    },
+    {
+      "sign": "PAIN",
+      "group": "existing",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Pain"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Pain__session102__clip019.mp4",
+          "size": 24157323
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Pain__session177__clip027.mp4",
+          "size": 12775318
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Pain__session16__clip012.mp4",
+          "size": 29055604
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Pain__session101__clip018.mp4",
+          "size": 10104320
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Pain__session147__clip004.mp4",
+          "size": 19281040
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Pain__session143__clip006.mp4",
+          "size": 27231571
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Pain__000001__c545daf6-s134-003_Pain.mp4",
+          "size": 16840664
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Pain__000001.mp4",
+          "size": 18553636
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Pain__000001.mp4",
+          "size": 6781998
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Pain__000001.mp4",
+          "size": 13370691
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Pain__session167__clip011.mp4",
+          "size": 13467244
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Pain__session152__clip001.mp4",
+          "size": 14987866
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Pain__session127__clip001.mp4",
+          "size": 16064441
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Pain__session157__clip020.mp4",
+          "size": 10108428
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Pain__session102__clip000.mp4",
+          "size": 19450094
+        }
+      ]
+    },
+    {
+      "sign": "PLEASE",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Please"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Please__session104__clip016.mp4",
+          "size": 23738404
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Please__session106__clip004.mp4",
+          "size": 12263754
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Please__session111__clip009.mp4",
+          "size": 26973712
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Please__session107__clip001.mp4",
+          "size": 11559443
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Please__session117__clip014.mp4",
+          "size": 20111057
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Please__session105__clip001.mp4",
+          "size": 22143997
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Please__000001__c545daf6-s141-010_Please.mp4",
+          "size": 14555237
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Please__000001.mp4",
+          "size": 21186287
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Please__000001.mp4",
+          "size": 4883428
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Please__000001.mp4",
+          "size": 12423519
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Please__session135__clip022.mp4",
+          "size": 15658215
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Please__session159__clip001.mp4",
+          "size": 18907499
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Please__session130__clip003.mp4",
+          "size": 19938676
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Please__session133__clip003.mp4",
+          "size": 13239594
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Please__session124__clip001.mp4",
+          "size": 25585335
+        }
+      ]
+    },
+    {
+      "sign": "SORRY",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "STOP",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "WAIT",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Wait"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Wait__session100__clip006.mp4",
+          "size": 22215798
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Wait__session135__clip008.mp4",
+          "size": 18030321
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Wait__session134__clip006.mp4",
+          "size": 24755127
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Wait__session105__clip003.mp4",
+          "size": 13377098
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Wait__session105__clip000.mp4",
+          "size": 22852555
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Wait__session115__clip001.mp4",
+          "size": 24182903
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Wait__000001__c545daf6-s165-007_Wait.mp4",
+          "size": 7152394
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Wait__000001.mp4",
+          "size": 19366173
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Wait__000001.mp4",
+          "size": 7984859
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Wait__000001.mp4",
+          "size": 9685256
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Wait__session125__clip008.mp4",
+          "size": 19412802
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Wait__session202__clip003.mp4",
+          "size": 15807558
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Wait__session165__clip002.mp4",
+          "size": 14661351
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Wait__session107__clip005.mp4",
+          "size": 17157079
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Wait__session109__clip003.mp4",
+          "size": 18272870
+        }
+      ]
+    },
+    {
+      "sign": "COME",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "SIT",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Sit"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Sit__session119__clip011.mp4",
+          "size": 18797843
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Sit__session120__clip002.mp4",
+          "size": 14703946
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Sit__session136__clip004.mp4",
+          "size": 23158724
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Sit__session111__clip014.mp4",
+          "size": 12150038
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Sit__session122__clip006.mp4",
+          "size": 17714377
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Sit__session142__clip006.mp4",
+          "size": 22860328
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Sit__000001__c545daf6-s154-002_Sit.mp4",
+          "size": 7476420
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Sit__000001.mp4",
+          "size": 14927326
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Sit__000001.mp4",
+          "size": 9944126
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Sit__000001.mp4",
+          "size": 11082274
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Sit__session109__clip001.mp4",
+          "size": 20994340
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Sit__session173__clip002.mp4",
+          "size": 16013249
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Sit__session146__clip002.mp4",
+          "size": 18699886
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Sit__session149__clip007.mp4",
+          "size": 13089600
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Sit__session138__clip009.mp4",
+          "size": 17717837
+        }
+      ]
+    },
+    {
+      "sign": "STAND",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "UNDERSTAND",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "DONT_UNDERSTAND",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "NAME",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "GOODBYE",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "HUNGRY",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "THIRSTY",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Thirsty"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Thirsty__session118__clip027.mp4",
+          "size": 22308824
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Thirsty__session128__clip013.mp4",
+          "size": 22201287
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Thirsty__session113__clip023.mp4",
+          "size": 23626208
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Thirsty__session107__clip025.mp4",
+          "size": 14833836
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Thirsty__session101__clip021.mp4",
+          "size": 22556540
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Thirsty__session128__clip008.mp4",
+          "size": 24468124
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Thirsty__000001__c545daf6-s159-009_Thirsty.mp4",
+          "size": 6683842
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Thirsty__000001.mp4",
+          "size": 16224514
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Thirsty__000001.mp4",
+          "size": 5590326
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Thirsty__000001.mp4",
+          "size": 10543731
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Thirsty__session119__clip009.mp4",
+          "size": 16866402
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Thirsty__session189__clip000.mp4",
+          "size": 19937760
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Thirsty__session159__clip007.mp4",
+          "size": 19893100
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Thirsty__session139__clip016.mp4",
+          "size": 15170242
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Thirsty__session126__clip029.mp4",
+          "size": 22074007
+        }
+      ]
+    },
+    {
+      "sign": "SLEEP",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "REST",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "WASH",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "BATHROOM",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Bathroom"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Bathroom__session113__clip015.mp4",
+          "size": 26928360
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Bathroom__session141__clip004.mp4",
+          "size": 18629508
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Bathroom__session106__clip026.mp4",
+          "size": 31915394
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Bathroom__session100__clip030.mp4",
+          "size": 25878956
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Bathroom__session116__clip018.mp4",
+          "size": 27961175
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Bathroom__session137__clip011.mp4",
+          "size": 27769380
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Bathroom__000001__c545daf6-s024-004_Bathroom.mp4",
+          "size": 17591378
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Bathroom__000001.mp4",
+          "size": 17799878
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Bathroom__000001.mp4",
+          "size": 5412517
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Bathroom__000001.mp4",
+          "size": 10872621
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Bathroom__session135__clip000.mp4",
+          "size": 19390742
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Bathroom__session217__clip006.mp4",
+          "size": 17474545
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Bathroom__session175__clip005.mp4",
+          "size": 21803505
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Bathroom__session122__clip003.mp4",
+          "size": 17656765
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Bathroom__session122__clip014.mp4",
+          "size": 26564101
+        }
+      ]
+    },
+    {
+      "sign": "TOILET",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "HOT",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Hot"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Hot__session105__clip000.mp4",
+          "size": 21985431
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Hot__session141__clip022.mp4",
+          "size": 15846535
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Hot__session112__clip029.mp4",
+          "size": 34057857
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Hot__session113__clip010.mp4",
+          "size": 11159431
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Hot__session117__clip008.mp4",
+          "size": 18775391
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Hot__session107__clip001.mp4",
+          "size": 22120301
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Hot__000001__c545daf6-s119-004_Hot.mp4",
+          "size": 13463081
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Hot__000001.mp4",
+          "size": 14832656
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Hot__000001.mp4",
+          "size": 4641643
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Hot__000001.mp4",
+          "size": 10808997
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Hot__session135__clip016.mp4",
+          "size": 18905436
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Hot__session105__clip017.mp4",
+          "size": 16135071
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Hot__session101__clip001.mp4",
+          "size": 18269848
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Hot__session138__clip021.mp4",
+          "size": 14058155
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Hot__session126__clip004.mp4",
+          "size": 21584203
+        }
+      ]
+    },
+    {
+      "sign": "COLD",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Cold"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Cold__session104__clip018.mp4",
+          "size": 24067529
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Cold__session160__clip005.mp4",
+          "size": 13398138
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Cold__session140__clip002.mp4",
+          "size": 27878638
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Cold__session129__clip013.mp4",
+          "size": 14042777
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Cold__session152__clip027.mp4",
+          "size": 16521327
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Cold__session139__clip038.mp4",
+          "size": 32130558
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Cold__000001__c545daf6-s069-003_Cold.mp4",
+          "size": 11674563
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Cold__session109__clip004.mp4",
+          "size": 10513015
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Cold__000001.mp4",
+          "size": 9503374
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Cold__000001.mp4",
+          "size": 10955799
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Cold__session172__clip028.mp4",
+          "size": 14989352
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Cold__session296__clip002.mp4",
+          "size": 19931987
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Cold__session252__clip000.mp4",
+          "size": 23415001
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Cold__session150__clip007.mp4",
+          "size": 13156904
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Cold__session141__clip007.mp4",
+          "size": 17851633
+        }
+      ]
+    },
+    {
+      "sign": "MORE",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "FINISHED",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "AGAIN",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "DOCTOR",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Doctor"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Doctor__session122__clip024.mp4",
+          "size": 22806343
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Doctor__session158__clip007.mp4",
+          "size": 13909425
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Doctor__session111__clip007.mp4",
+          "size": 28072970
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Doctor__session114__clip010.mp4",
+          "size": 11859346
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Doctor__session148__clip009.mp4",
+          "size": 19420839
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Doctor__session148__clip000.mp4",
+          "size": 19322677
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Doctor__000001__c545daf6-s084-000_Doctor.mp4",
+          "size": 12600431
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Doctor__session132__clip022.mp4",
+          "size": 13454148
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Doctor__000001.mp4",
+          "size": 4452931
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Doctor__000001.mp4",
+          "size": 11386480
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Doctor__session170__clip006.mp4",
+          "size": 10850419
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Doctor__session283__clip008.mp4",
+          "size": 16392142
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Doctor__session236__clip011.mp4",
+          "size": 15204111
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Doctor__session133__clip001.mp4",
+          "size": 13496954
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Doctor__session123__clip030.mp4",
+          "size": 32713003
+        }
+      ]
+    },
+    {
+      "sign": "NURSE",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "HOSPITAL",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "EMERGENCY",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "FEVER",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "COUGH",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "HEADACHE",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "STOMACHACHE",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "INJURY",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "BLOOD",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "ALLERGY",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "APPOINTMENT",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "AMBULANCE",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "SAFE",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "DANGER",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "STATION",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "TRAIN",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "BUS",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Bus"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Bus__session115__clip002.mp4",
+          "size": 24666702
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Bus__session12__clip011.mp4",
+          "size": 29517968
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Bus__session103__clip002.mp4",
+          "size": 28060696
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Bus__session113__clip013.mp4",
+          "size": 15745666
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Bus__session117__clip006.mp4",
+          "size": 22727303
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Bus__session112__clip000.mp4",
+          "size": 26092124
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Bus__000001__c545daf6-s048-002_Bus.mp4",
+          "size": 13806341
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Bus__000001.mp4",
+          "size": 16818122
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Bus__000001.mp4",
+          "size": 5791344
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Bus__000001.mp4",
+          "size": 13147503
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Bus__session128__clip001.mp4",
+          "size": 27923111
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Bus__session220__clip000.mp4",
+          "size": 17833026
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Bus__session175__clip017.mp4",
+          "size": 19633332
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Bus__session116__clip000.mp4",
+          "size": 21273086
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Bus__session119__clip016.mp4",
+          "size": 28635777
+        }
+      ]
+    },
+    {
+      "sign": "TAXI",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "AUTO",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "TICKET",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "PLATFORM",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "ARRIVE",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "DEPART",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "LEFT",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "RIGHT",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "ROAD",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Road"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Road__session105__clip018.mp4",
+          "size": 28789913
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Road__session192__clip023.mp4",
+          "size": 13932477
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Road__session107__clip022.mp4",
+          "size": 25651767
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Road__session107__clip015.mp4",
+          "size": 14660281
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Road__session118__clip016.mp4",
+          "size": 18108116
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Road__session144__clip031.mp4",
+          "size": 22237297
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Road__000001__c545daf6-s146-006_Road.mp4",
+          "size": 8632942
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Road__000001.mp4",
+          "size": 18571040
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Road__000001.mp4",
+          "size": 5771465
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Road__000001.mp4",
+          "size": 12280304
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Road__session141__clip006.mp4",
+          "size": 22233290
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Road__session165__clip002.mp4",
+          "size": 16794861
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Road__session137__clip003.mp4",
+          "size": 23473007
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Road__session132__clip011.mp4",
+          "size": 16846052
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Road__session123__clip008.mp4",
+          "size": 25357834
+        }
+      ]
+    },
+    {
+      "sign": "BANK",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Bank"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Bank__session120__clip025.mp4",
+          "size": 21590898
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Bank__session154__clip031.mp4",
+          "size": 20896716
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Bank__session178__clip000.mp4",
+          "size": 18746283
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Bank__session112__clip010.mp4",
+          "size": 14226654
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Bank__session143__clip005.mp4",
+          "size": 20061043
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Bank__session109__clip024.mp4",
+          "size": 21897611
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Bank__000001__c545daf6-s021-000_Bank.mp4",
+          "size": 16794182
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Bank__session105__clip031.mp4",
+          "size": 13111151
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Bank__000001.mp4",
+          "size": 11424677
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Bank__000001.mp4",
+          "size": 10493884
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Bank__session154__clip020.mp4",
+          "size": 19782028
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Bank__session21__clip001.mp4",
+          "size": 18913961
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Bank__session223__clip022.mp4",
+          "size": 13060445
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Bank__session167__clip029.mp4",
+          "size": 11960840
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Bank__session12__clip000.mp4",
+          "size": 24924984
+        }
+      ]
+    },
+    {
+      "sign": "MONEY",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "PAY",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "CASH",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "CARD",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "ACCOUNT",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "ATM",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "DEPOSIT",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "WITHDRAW",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "PRICE",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Price"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Price__session108__clip013.mp4",
+          "size": 23167782
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Price__session154__clip023.mp4",
+          "size": 12250662
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Price__session147__clip002.mp4",
+          "size": 24147578
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Price__session103__clip013.mp4",
+          "size": 14110277
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Price__session142__clip030.mp4",
+          "size": 18627084
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Price__session113__clip006.mp4",
+          "size": 25562895
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Price__000001__c545daf6-s142-007_Price.mp4",
+          "size": 13724355
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Price__000001.mp4",
+          "size": 18338953
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Price__000001.mp4",
+          "size": 10251006
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Price__000001.mp4",
+          "size": 11073473
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Price__session154__clip012.mp4",
+          "size": 18410540
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Price__session161__clip000.mp4",
+          "size": 15299077
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Price__session131__clip005.mp4",
+          "size": 14964393
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Price__session152__clip024.mp4",
+          "size": 12715260
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Price__session147__clip015.mp4",
+          "size": 16059245
+        }
+      ]
+    },
+    {
+      "sign": "POLICE",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Police"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Police__session110__clip000.mp4",
+          "size": 23489538
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Police__session159__clip029.mp4",
+          "size": 12302151
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Police__session107__clip025.mp4",
+          "size": 24170280
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Police__session101__clip023.mp4",
+          "size": 13500460
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Police__session152__clip015.mp4",
+          "size": 20542374
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Police__session142__clip004.mp4",
+          "size": 22299333
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Police__000001__c545daf6-s142-002_Police.mp4",
+          "size": 13940933
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Police__000001.mp4",
+          "size": 21255404
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Police__000001.mp4",
+          "size": 5049154
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Police__000001.mp4",
+          "size": 10065076
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Police__session172__clip017.mp4",
+          "size": 16824044
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Police__session160__clip001.mp4",
+          "size": 18358956
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Police__session131__clip001.mp4",
+          "size": 21940652
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Police__session132__clip014.mp4",
+          "size": 18487857
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Police__session123__clip011.mp4",
+          "size": 27202764
+        }
+      ]
+    },
+    {
+      "sign": "FIRE",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Fire"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Fire__session114__clip003.mp4",
+          "size": 22408849
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Fire__session158__clip027.mp4",
+          "size": 9693952
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Fire__session194__clip022.mp4",
+          "size": 19804182
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Fire__session10__clip000.mp4",
+          "size": 17858812
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Fire__session149__clip006.mp4",
+          "size": 20925515
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Fire__session104__clip003.mp4",
+          "size": 25645584
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Fire__000001__c545daf6-s102-003_Fire.mp4",
+          "size": 16033397
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Fire__session115__clip010.mp4",
+          "size": 14737420
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Fire__000001.mp4",
+          "size": 8874755
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Fire__000001.mp4",
+          "size": 12401850
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Fire__session170__clip026.mp4",
+          "size": 16326271
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Fire__session285__clip015.mp4",
+          "size": 22202949
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Fire__session237__clip006.mp4",
+          "size": 21364090
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Fire__session108__clip001.mp4",
+          "size": 17289661
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Fire__session110__clip009.mp4",
+          "size": 21923405
+        }
+      ]
+    },
+    {
+      "sign": "LOST",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "ADDRESS",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "NEAR",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "FAR",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "OPEN",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Open"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Open__session105__clip012.mp4",
+          "size": 23267760
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Open__session148__clip002.mp4",
+          "size": 18012745
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Open__session16__clip007.mp4",
+          "size": 28191674
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Open__session110__clip009.mp4",
+          "size": 12426348
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Open__session135__clip009.mp4",
+          "size": 17881960
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Open__session103__clip003.mp4",
+          "size": 23002478
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Open__000001__c545daf6-s133-017_Open.mp4",
+          "size": 14051843
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Open__000001.mp4",
+          "size": 17471749
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Open__000001.mp4",
+          "size": 9293928
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Open__000001.mp4",
+          "size": 8909045
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Open__session145__clip018.mp4",
+          "size": 19155597
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Open__session150__clip000.mp4",
+          "size": 15225655
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Open__session126__clip001.mp4",
+          "size": 15404217
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Open__session108__clip000.mp4",
+          "size": 16262738
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Open__session110__clip008.mp4",
+          "size": 21488896
+        }
+      ]
+    },
+    {
+      "sign": "CLOSE",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Close"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Close__session105__clip021.mp4",
+          "size": 27481080
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Close__session141__clip032.mp4",
+          "size": 18385103
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Close__session177__clip022.mp4",
+          "size": 18675112
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Close__session102__clip021.mp4",
+          "size": 11541952
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Close__session117__clip016.mp4",
+          "size": 20990209
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Close__session109__clip014.mp4",
+          "size": 24044503
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Close__000001__c545daf6-s068-001_Close.mp4",
+          "size": 11199231
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Close__000001.mp4",
+          "size": 14732626
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Close__000001.mp4",
+          "size": 9328246
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Close__000001.mp4",
+          "size": 12602141
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Close__session135__clip024.mp4",
+          "size": 20104415
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Close__session224__clip004.mp4",
+          "size": 13857120
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Close__session176__clip006.mp4",
+          "size": 13849819
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Close__session167__clip017.mp4",
+          "size": 11250556
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Close__session100__clip005.mp4",
+          "size": 21927659
+        }
+      ]
+    },
+    {
+      "sign": "TODAY",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Today"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Today__session105__clip009.mp4",
+          "size": 20328937
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Today__session178__clip016.mp4",
+          "size": 11670708
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Today__session140__clip000.mp4",
+          "size": 25218730
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Today__session107__clip021.mp4",
+          "size": 14837409
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Today__session101__clip026.mp4",
+          "size": 21231066
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Today__session150__clip006.mp4",
+          "size": 24893327
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Today__000001__c545daf6-s159-016_Today.mp4",
+          "size": 6499210
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Today__000001.mp4",
+          "size": 13881758
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Today__000001.mp4",
+          "size": 10563056
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Today__000001.mp4",
+          "size": 10740003
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Today__session119__clip014.mp4",
+          "size": 14743744
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Today__session190__clip002.mp4",
+          "size": 14084329
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Today__session160__clip002.mp4",
+          "size": 14571143
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Today__session150__clip005.mp4",
+          "size": 11798622
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Today__session102__clip018.mp4",
+          "size": 18667020
+        }
+      ]
+    },
+    {
+      "sign": "YESTERDAY",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Yesterday"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Yesterday__session106__clip029.mp4",
+          "size": 31000941
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Yesterday__session140__clip010.mp4",
+          "size": 21733500
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Yesterday__session125__clip006.mp4",
+          "size": 29902309
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Yesterday__session105__clip019.mp4",
+          "size": 12438137
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Yesterday__session114__clip003.mp4",
+          "size": 19598316
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Yesterday__session134__clip008.mp4",
+          "size": 22818181
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Yesterday__000001__c545daf6-s168-009_Yesterday.mp4",
+          "size": 6779861
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Yesterday__000001.mp4",
+          "size": 16025975
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Yesterday__000001.mp4",
+          "size": 5395205
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Yesterday__000001.mp4",
+          "size": 13166517
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Yesterday__session133__clip017.mp4",
+          "size": 18969787
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Yesterday__session213__clip010.mp4",
+          "size": 11966426
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Yesterday__session169__clip029.mp4",
+          "size": 14843814
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Yesterday__session140__clip024.mp4",
+          "size": 11587638
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Yesterday__session134__clip004.mp4",
+          "size": 15225605
+        }
+      ]
+    },
+    {
+      "sign": "MORNING",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Morning"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Morning__session107__clip007.mp4",
+          "size": 21813170
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Morning__session162__clip010.mp4",
+          "size": 10825536
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Morning__session148__clip002.mp4",
+          "size": 21891488
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Morning__session107__clip004.mp4",
+          "size": 14224366
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Morning__session165__clip003.mp4",
+          "size": 19095564
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Morning__session118__clip031.mp4",
+          "size": 22417848
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Morning__000001__c545daf6-s130-005_Morning.mp4",
+          "size": 14196255
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Morning__000001.mp4",
+          "size": 18376406
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Morning__000001.mp4",
+          "size": 7206937
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Morning__000001.mp4",
+          "size": 11674584
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Morning__session180__clip020.mp4",
+          "size": 14277632
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Morning__session136__clip000.mp4",
+          "size": 16589028
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Morning__session121__clip002.mp4",
+          "size": 14248926
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Morning__session154__clip010.mp4",
+          "size": 14426840
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Morning__session101__clip018.mp4",
+          "size": 20760350
+        }
+      ]
+    },
+    {
+      "sign": "AFTERNOON",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "NIGHT",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Night"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Night__session106__clip011.mp4",
+          "size": 21910285
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Night__session161__clip029.mp4",
+          "size": 10104805
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Night__session15__clip025.mp4",
+          "size": 29847069
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Night__session112__clip005.mp4",
+          "size": 13048924
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Night__session162__clip018.mp4",
+          "size": 18073248
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Night__session104__clip005.mp4",
+          "size": 19594183
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Night__000001__c545daf6-s132-007_Night.mp4",
+          "size": 12823509
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Night__000001.mp4",
+          "size": 16859832
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Night__000001.mp4",
+          "size": 6412935
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Night__000001.mp4",
+          "size": 11113474
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Night__session180__clip001.mp4",
+          "size": 17070722
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Night__session145__clip004.mp4",
+          "size": 16693436
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Night__session125__clip004.mp4",
+          "size": 21093358
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Night__session162__clip020.mp4",
+          "size": 9508486
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Night__session102__clip028.mp4",
+          "size": 18306368
+        }
+      ]
+    },
+    {
+      "sign": "NOW",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "LATER",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "EARLY",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "LATE",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "WORK",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Work"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Work__session109__clip005.mp4",
+          "size": 21289279
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Work__session140__clip006.mp4",
+          "size": 20273721
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Work__session134__clip001.mp4",
+          "size": 25539245
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Work__session124__clip015.mp4",
+          "size": 10348427
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Work__session113__clip004.mp4",
+          "size": 21585989
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Work__session139__clip008.mp4",
+          "size": 23682419
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Work__000001__c545daf6-s168-006_Work.mp4",
+          "size": 7248431
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Work__000001.mp4",
+          "size": 12924794
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Work__000001.mp4",
+          "size": 7642283
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Work__000001.mp4",
+          "size": 10755909
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Work__session133__clip014.mp4",
+          "size": 16055249
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Work__session213__clip007.mp4",
+          "size": 13884466
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Work__session169__clip026.mp4",
+          "size": 18790446
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Work__session148__clip010.mp4",
+          "size": 13978895
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Work__session101__clip006.mp4",
+          "size": 18581805
+        }
+      ]
+    },
+    {
+      "sign": "HOME",
+      "group": "proposed addition",
+      "available_clips": 0,
+      "unique_signers": 0,
+      "status": "unavailable",
+      "dataset_labels": [],
+      "clips": []
+    },
+    {
+      "sign": "FAMILY",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Family"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Family__session114__clip027.mp4",
+          "size": 44535000
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Family__session150__clip007.mp4",
+          "size": 30588424
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Family__session176__clip025.mp4",
+          "size": 23699249
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Family__session112__clip008.mp4",
+          "size": 23033138
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Family__session136__clip003.mp4",
+          "size": 22949349
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Family__session107__clip020.mp4",
+          "size": 23486313
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Family__000001__c545daf6-s099-004_Family.mp4",
+          "size": 18353048
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Family__session106__clip022.mp4",
+          "size": 15624214
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Family__000001.mp4",
+          "size": 10384674
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Family__000001.mp4",
+          "size": 13432570
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Family__session200__clip002.mp4",
+          "size": 14631357
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Family__session249__clip008.mp4",
+          "size": 16682542
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Family__session199__clip019.mp4",
+          "size": 20286597
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Family__session166__clip019.mp4",
+          "size": 15010300
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Family__session158__clip012.mp4",
+          "size": 27408509
+        }
+      ]
+    },
+    {
+      "sign": "FRIEND",
+      "group": "proposed addition",
+      "available_clips": 15,
+      "unique_signers": 15,
+      "status": "dataset_label_present",
+      "dataset_labels": [
+        "Friend"
+      ],
+      "clips": [
+        {
+          "signer": "User001",
+          "path": "Videos/User001/Friend__session108__clip021.mp4",
+          "size": 23392426
+        },
+        {
+          "signer": "User002",
+          "path": "Videos/User002/Friend__session162__clip025.mp4",
+          "size": 11766234
+        },
+        {
+          "signer": "User003",
+          "path": "Videos/User003/Friend__session104__clip030.mp4",
+          "size": 22819792
+        },
+        {
+          "signer": "User004",
+          "path": "Videos/User004/Friend__session10__clip007.mp4",
+          "size": 17839111
+        },
+        {
+          "signer": "User005",
+          "path": "Videos/User005/Friend__session165__clip015.mp4",
+          "size": 19076528
+        },
+        {
+          "signer": "User006",
+          "path": "Videos/User006/Friend__session104__clip020.mp4",
+          "size": 21234037
+        },
+        {
+          "signer": "User007",
+          "path": "Videos/User007/Friend__000001__c545daf6-s103-008_Friend.mp4",
+          "size": 14989791
+        },
+        {
+          "signer": "User008",
+          "path": "Videos/User008/Friend__session102__clip013.mp4",
+          "size": 11588183
+        },
+        {
+          "signer": "User009",
+          "path": "Videos/User009/Friend__000001.mp4",
+          "size": 3409430
+        },
+        {
+          "signer": "User010",
+          "path": "Videos/User010/Friend__000001.mp4",
+          "size": 11347564
+        },
+        {
+          "signer": "User011",
+          "path": "Videos/User011/Friend__session182__clip000.mp4",
+          "size": 18769256
+        },
+        {
+          "signer": "User012",
+          "path": "Videos/User012/Friend__session319__clip006.mp4",
+          "size": 21884124
+        },
+        {
+          "signer": "User013",
+          "path": "Videos/User013/Friend__session296__clip001.mp4",
+          "size": 23115216
+        },
+        {
+          "signer": "User014",
+          "path": "Videos/User014/Friend__session117__clip005.mp4",
+          "size": 16257831
+        },
+        {
+          "signer": "User015",
+          "path": "Videos/User015/Friend__session120__clip025.mp4",
+          "size": 25579561
+        }
+      ]
+    }
+  ]
+}

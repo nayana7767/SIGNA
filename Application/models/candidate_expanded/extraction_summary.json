@@ -1,0 +1,12 @@
+{
+  "records": 680,
+  "valid": 679,
+  "invalid": 1,
+  "invalid_records": [
+    {
+      "sample_id": "ISL500_existing_19:e243e4e776fc73f7",
+      "status": "invalid",
+      "reason": "ValueError: Too few tracked hand frames. Record the whole sign again."
+    }
+  ]
+}

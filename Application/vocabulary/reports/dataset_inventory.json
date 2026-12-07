@@ -1,0 +1,66 @@
+{
+  "sample_manifest_sources": [
+    {
+      "source": "AMRITA_SLR",
+      "sample_rows": 96,
+      "distinct_labels": 5,
+      "known_signers": 8,
+      "locally_readable_files": 96,
+      "supported_source_enum": false,
+      "note": "Records retain source-native names and remain pending until required review fields are approved."
+    },
+    {
+      "source": "EMERGENCY_ISL",
+      "sample_rows": 258,
+      "distinct_labels": 5,
+      "known_signers": 26,
+      "locally_readable_files": 258,
+      "supported_source_enum": false,
+      "note": "Records retain source-native names and remain pending until required review fields are approved."
+    },
+    {
+      "source": "ISL500",
+      "sample_rows": 285,
+      "distinct_labels": 19,
+      "known_signers": 15,
+      "locally_readable_files": 285,
+      "supported_source_enum": false,
+      "note": "Records retain source-native names and remain pending until required review fields are approved."
+    },
+    {
+      "source": "ISLRTC_DICTIONARY",
+      "sample_rows": 8,
+      "distinct_labels": 8,
+      "known_signers": 0,
+      "locally_readable_files": 8,
+      "supported_source_enum": false,
+      "note": "Records retain source-native names and remain pending until required review fields are approved."
+    },
+    {
+      "source": "ISL_CSLTR",
+      "sample_rows": 285,
+      "distinct_labels": 21,
+      "known_signers": 0,
+      "locally_readable_files": 285,
+      "supported_source_enum": true,
+      "note": "Records retain source-native names and remain pending until required review fields are approved."
+    }
+  ],
+  "other_source_findings": [
+    {
+      "source": "INCLUDE",
+      "metadata_rows": 5250,
+      "target_media_paths_present_at_inventory_relative_paths": 0,
+      "disposition": "Metadata inventory only; rows are not treated as samples without readable media, signer, annotation, consent, and timing evidence."
+    },
+    {
+      "source": "ISL_CSLTR",
+      "target_word_image_inventory_count": 285,
+      "disposition": "Still images are recorded in the sample manifest and excluded from sequence training."
+    },
+    {
+      "source": "FDMSE_ISL",
+      "disposition": "Not imported; the source audit says access approval and license checks are required."
+    }
+  ]
+}

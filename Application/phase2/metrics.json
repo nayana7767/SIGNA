@@ -1,0 +1,556 @@
+{
+  "source": "https://huggingface.co/datasets/ISL500/ISL-DATA",
+  "revision": "bf1fc5a65ce5ccccdd25eba01f55558db2ccbf32",
+  "manifest_sha256": "19d7abb16ab150f11c8a3aa6a2abe693119d36f712bd660cef9d434d16dcac5c",
+  "model": "Ridge alpha=10",
+  "model_sha256": "7d50bfcaa25e2061e955f308e49b3aace790a63f7727d5d801490d53ea46d3e4",
+  "sklearn": "1.9.1",
+  "seed": 11,
+  "labels": [
+    "GO",
+    "HELLO",
+    "I",
+    "SCHOOL",
+    "THANK_YOU",
+    "TOMORROW",
+    "WHERE",
+    "YOU"
+  ],
+  "confusion_columns": [
+    "GO",
+    "HELLO",
+    "I",
+    "SCHOOL",
+    "THANK_YOU",
+    "TOMORROW",
+    "WHERE",
+    "YOU",
+    "<no prediction>"
+  ],
+  "chance_accuracy": 0.125,
+  "split_signers": {
+    "train": [
+      "User001",
+      "User002",
+      "User003",
+      "User004",
+      "User005",
+      "User006",
+      "User007",
+      "User008",
+      "User009",
+      "User010"
+    ],
+    "validation": [
+      "User011",
+      "User012"
+    ],
+    "test": [
+      "User013",
+      "User014",
+      "User015"
+    ]
+  },
+  "training_clips": 80,
+  "training_usable": 80,
+  "selection": [
+    {
+      "model": "Ridge alpha=10",
+      "accuracy": 0.875,
+      "macro_f1": 0.875
+    },
+    {
+      "model": "Ridge alpha=100",
+      "accuracy": 0.875,
+      "macro_f1": 0.875
+    },
+    {
+      "model": "Ridge alpha=1000",
+      "accuracy": 0.875,
+      "macro_f1": 0.875
+    },
+    {
+      "model": "MLP width=32 alpha=0.1",
+      "accuracy": 0.875,
+      "macro_f1": 0.8666666666666667
+    },
+    {
+      "model": "MLP width=32 alpha=1.0",
+      "accuracy": 0.8125,
+      "macro_f1": 0.8125
+    },
+    {
+      "model": "MLP width=32 alpha=10.0",
+      "accuracy": 0.875,
+      "macro_f1": 0.8666666666666667
+    }
+  ],
+  "validation": {
+    "clips": 16,
+    "correct": 14,
+    "accuracy": 0.875,
+    "macro_f1": 0.875,
+    "no_prediction": 0,
+    "confusion": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    ],
+    "predictions": [
+      {
+        "signer": "User011",
+        "path": "Videos/User011/Go__session178__clip004.mp4",
+        "gloss": "GO",
+        "prediction": "GO"
+      },
+      {
+        "signer": "User011",
+        "path": "Videos/User011/Hello__session172__clip006.mp4",
+        "gloss": "HELLO",
+        "prediction": "HELLO"
+      },
+      {
+        "signer": "User011",
+        "path": "Videos/User011/I__session170__clip010.mp4",
+        "gloss": "I",
+        "prediction": "I"
+      },
+      {
+        "signer": "User011",
+        "path": "Videos/User011/School__session141__clip003.mp4",
+        "gloss": "SCHOOL",
+        "prediction": "THANK_YOU"
+      },
+      {
+        "signer": "User011",
+        "path": "Videos/User011/Thankyou__session119__clip002.mp4",
+        "gloss": "THANK_YOU",
+        "prediction": "THANK_YOU"
+      },
+      {
+        "signer": "User011",
+        "path": "Videos/User011/Tomorrow__session119__clip016.mp4",
+        "gloss": "TOMORROW",
+        "prediction": "TOMORROW"
+      },
+      {
+        "signer": "User011",
+        "path": "Videos/User011/Where__session133__clip003.mp4",
+        "gloss": "WHERE",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User011",
+        "path": "Videos/User011/You__session133__clip018.mp4",
+        "gloss": "YOU",
+        "prediction": "YOU"
+      },
+      {
+        "signer": "User012",
+        "path": "Videos/User012/Go__session305__clip001.mp4",
+        "gloss": "GO",
+        "prediction": "GO"
+      },
+      {
+        "signer": "User012",
+        "path": "Videos/User012/Hello__session105__clip008.mp4",
+        "gloss": "HELLO",
+        "prediction": "HELLO"
+      },
+      {
+        "signer": "User012",
+        "path": "Videos/User012/I__session105__clip021.mp4",
+        "gloss": "I",
+        "prediction": "I"
+      },
+      {
+        "signer": "User012",
+        "path": "Videos/User012/School__session169__clip001.mp4",
+        "gloss": "SCHOOL",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User012",
+        "path": "Videos/User012/Thankyou__session186__clip000.mp4",
+        "gloss": "THANK_YOU",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User012",
+        "path": "Videos/User012/Tomorrow__session191__clip000.mp4",
+        "gloss": "TOMORROW",
+        "prediction": "TOMORROW"
+      },
+      {
+        "signer": "User012",
+        "path": "Videos/User012/Where__session212__clip001.mp4",
+        "gloss": "WHERE",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User012",
+        "path": "Videos/User012/You__session213__clip011.mp4",
+        "gloss": "YOU",
+        "prediction": "YOU"
+      }
+    ]
+  },
+  "test": {
+    "clips": 24,
+    "correct": 20,
+    "accuracy": 0.8333333333333334,
+    "macro_f1": 0.8383928571428572,
+    "no_prediction": 1,
+    "confusion": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ]
+    ],
+    "predictions": [
+      {
+        "signer": "User013",
+        "path": "Videos/User013/Go__session264__clip001.mp4",
+        "gloss": "GO",
+        "prediction": "GO"
+      },
+      {
+        "signer": "User013",
+        "path": "Videos/User013/Hello__session238__clip005.mp4",
+        "gloss": "HELLO",
+        "prediction": "HELLO"
+      },
+      {
+        "signer": "User013",
+        "path": "Videos/User013/I__session102__clip005.mp4",
+        "gloss": "I",
+        "prediction": "I"
+      },
+      {
+        "signer": "User013",
+        "path": "Videos/User013/School__session140__clip002.mp4",
+        "gloss": "SCHOOL",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User013",
+        "path": "Videos/User013/Thankyou__session159__clip001.mp4",
+        "gloss": "THANK_YOU",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User013",
+        "path": "Videos/User013/Tomorrow__session160__clip004.mp4",
+        "gloss": "TOMORROW",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User013",
+        "path": "Videos/User013/Where__session169__clip016.mp4",
+        "gloss": "WHERE",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User013",
+        "path": "Videos/User013/You__session169__clip030.mp4",
+        "gloss": "YOU",
+        "prediction": "YOU"
+      },
+      {
+        "signer": "User014",
+        "path": "Videos/User014/Go__session168__clip001.mp4",
+        "gloss": "GO",
+        "prediction": "GO"
+      },
+      {
+        "signer": "User014",
+        "path": "Videos/User014/Hello__session166__clip005.mp4",
+        "gloss": "HELLO",
+        "prediction": "HELLO"
+      },
+      {
+        "signer": "User014",
+        "path": "Videos/User014/I__session152__clip012.mp4",
+        "gloss": "I",
+        "prediction": null,
+        "tracking_error": "Too few tracked hand frames. Record the whole sign again."
+      },
+      {
+        "signer": "User014",
+        "path": "Videos/User014/School__session108__clip021.mp4",
+        "gloss": "SCHOOL",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User014",
+        "path": "Videos/User014/Thankyou__session121__clip014.mp4",
+        "gloss": "THANK_YOU",
+        "prediction": "THANK_YOU"
+      },
+      {
+        "signer": "User014",
+        "path": "Videos/User014/Tomorrow__session139__clip021.mp4",
+        "gloss": "TOMORROW",
+        "prediction": "TOMORROW"
+      },
+      {
+        "signer": "User014",
+        "path": "Videos/User014/Where__session145__clip008.mp4",
+        "gloss": "WHERE",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "path": "Videos/User014/You__session132__clip026.mp4",
+        "gloss": "YOU",
+        "prediction": "YOU"
+      },
+      {
+        "signer": "User015",
+        "path": "Videos/User015/Go__session159__clip029.mp4",
+        "gloss": "GO",
+        "prediction": "GO"
+      },
+      {
+        "signer": "User015",
+        "path": "Videos/User015/Hello__session102__clip009.mp4",
+        "gloss": "HELLO",
+        "prediction": "HELLO"
+      },
+      {
+        "signer": "User015",
+        "path": "Videos/User015/I__session147__clip003.mp4",
+        "gloss": "I",
+        "prediction": "I"
+      },
+      {
+        "signer": "User015",
+        "path": "Videos/User015/School__session111__clip010.mp4",
+        "gloss": "SCHOOL",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User015",
+        "path": "Videos/User015/Thankyou__session121__clip026.mp4",
+        "gloss": "THANK_YOU",
+        "prediction": "THANK_YOU"
+      },
+      {
+        "signer": "User015",
+        "path": "Videos/User015/Tomorrow__session127__clip003.mp4",
+        "gloss": "TOMORROW",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User015",
+        "path": "Videos/User015/Where__session136__clip004.mp4",
+        "gloss": "WHERE",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User015",
+        "path": "Videos/User015/You__session123__clip023.mp4",
+        "gloss": "YOU",
+        "prediction": "YOU"
+      }
+    ],
+    "by_signer": {
+      "User013": {
+        "clips": 8,
+        "correct": 6
+      },
+      "User014": {
+        "clips": 8,
+        "correct": 7
+      },
+      "User015": {
+        "clips": 8,
+        "correct": 7
+      }
+    }
+  },
+  "extraction": {
+    "schema": 1,
+    "sample_fps": 15,
+    "max_width": 640,
+    "pose_every": 3,
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "mediapipe": "1.0.1",
+    "opencv": "4.10.0",
+    "script_sha256": "6c160249144abfa0140d56af284f695e3bc625c730a889805f1be84550f96899",
+    "tasks": {
+      "hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+      "pose_landmarker.task": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+    }
+  }
+}

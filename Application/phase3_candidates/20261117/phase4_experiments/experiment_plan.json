@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "status": "planned_not_run_without_consent_verified_samples",
+  "candidate_configs": [
+    {"name": "mlp_w8_a01", "hidden_units": 8, "l2_alpha": 0.1},
+    {"name": "mlp_w8_a1", "hidden_units": 8, "l2_alpha": 1.0},
+    {"name": "mlp_w16_a1", "hidden_units": 16, "l2_alpha": 1.0},
+    {"name": "mlp_w16_a10", "hidden_units": 16, "l2_alpha": 10.0}
+  ],
+  "optimizer": "Adam with fixed learning_rate_init=0.001",
+  "early_stopping": {"selection_metric": "validation macro F1", "patience_epochs": 10, "maximum_epochs": 100},
+  "class_imbalance": "inverse-frequency sample weights; exactly 1.0 for every sample in a balanced dataset",
+  "dropout": "not used; the exported PilotModel runtime supports one ReLU affine layer and no dropout operation",
+  "learning_rate_schedule": "not used; fixed Adam rate keeps the experiment simple and reproducible",
+  "selection": "validation macro F1, then validation accuracy; test set is evaluated only after selection",
+  "random_seed": 41,
+  "data_augmentation": {"mirroring": [false, true], "temporal_trim_fraction": [-0.06, 0.0, 0.06, 0.12]}
+}

@@ -1,0 +1,2400 @@
+{
+  "source": "ISL500/ISL-DATA signer clips (normalized subset plus pinned raw clips)",
+  "manifest_sha256": "d13ac425b678061fc47bbb4fcaf5fa8a1cdd4f887a5965974e9b85aeee6cbf14",
+  "model": "Ridge alpha=1000",
+  "model_sha256": "e9218dec67a4338908ec0fa74e2a16c32cc0ac250c2ee31093fda0672411bc4f",
+  "feature_schema": 1,
+  "training_script_sha256": "2ba471b182740191a3f1697cddbca5ceeb36c6ff62ddb53035569326954feee7",
+  "sklearn": "1.9.1",
+  "seed": 11,
+  "labels": [
+    "DRINK",
+    "EAT",
+    "FATHER",
+    "FOOD",
+    "GO",
+    "HELLO",
+    "HELP",
+    "I",
+    "MEDICINE",
+    "MOTHER",
+    "NO",
+    "PAIN",
+    "SCHOOL",
+    "THANK_YOU",
+    "TOMORROW",
+    "WATER",
+    "WHERE",
+    "YES",
+    "YOU"
+  ],
+  "chance_accuracy": 0.05263157894736842,
+  "split_signers": {
+    "train": [
+      "User001",
+      "User002",
+      "User003",
+      "User004",
+      "User005",
+      "User006",
+      "User007",
+      "User008",
+      "User009",
+      "User010"
+    ],
+    "validation": [
+      "User011",
+      "User012"
+    ],
+    "test": [
+      "User013",
+      "User014",
+      "User015"
+    ]
+  },
+  "clips_per_split": {
+    "train": 190,
+    "validation": 38,
+    "test": 57
+  },
+  "training_usable_clips": 190,
+  "training_usable_per_label": {
+    "DRINK": 10,
+    "EAT": 10,
+    "FATHER": 10,
+    "FOOD": 10,
+    "GO": 10,
+    "HELLO": 10,
+    "HELP": 10,
+    "I": 10,
+    "MEDICINE": 10,
+    "MOTHER": 10,
+    "NO": 10,
+    "PAIN": 10,
+    "SCHOOL": 10,
+    "THANK_YOU": 10,
+    "TOMORROW": 10,
+    "WATER": 10,
+    "WHERE": 10,
+    "YES": 10,
+    "YOU": 10
+  },
+  "validation": {
+    "clips": 38,
+    "correct": 33,
+    "accuracy": 0.868421052631579,
+    "macro_f1": 0.8614035087719298,
+    "no_prediction": 0,
+    "confusion": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    ],
+    "predictions": [
+      {
+        "signer": "User011",
+        "path": "normalized/drink/drink__ISL500__00351__Drink__session142__clip028.mp4",
+        "gloss": "DRINK",
+        "prediction": "DRINK"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/eat/eat__ISL500__00352__Eat__session257__clip013.mp4",
+        "gloss": "EAT",
+        "prediction": "MEDICINE"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/father/father__ISL500__00353__Father__session195__clip013.mp4",
+        "gloss": "FATHER",
+        "prediction": "FATHER"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/food/food__ISL500__00354__Food__session134__clip000.mp4",
+        "gloss": "FOOD",
+        "prediction": "FOOD"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/go/go__ISL500__00356__Go__session178__clip004.mp4",
+        "gloss": "GO",
+        "prediction": "GO"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/hello/hello__ISL500__00357__Hello__session172__clip006.mp4",
+        "gloss": "HELLO",
+        "prediction": "HELLO"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/help/help__ISL500__00358__Help__session159__clip001.mp4",
+        "gloss": "HELP",
+        "prediction": "HELP"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/mother/mother__ISL500__00361__Mother__session153__clip028.mp4",
+        "gloss": "MOTHER",
+        "prediction": "MOTHER"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/no/no__ISL500__00362__No__session179__clip008.mp4",
+        "gloss": "NO",
+        "prediction": "NO"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/school/school__ISL500__00364__School__session141__clip003.mp4",
+        "gloss": "SCHOOL",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/thank_you/thank_you__ISL500__00371__Thankyou__session119__clip002.mp4",
+        "gloss": "THANK_YOU",
+        "prediction": "THANK_YOU"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/water/water__ISL500__00373__Water__session127__clip006.mp4",
+        "gloss": "WATER",
+        "prediction": "WATER"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/where/where__ISL500__00375__Where__session133__clip003.mp4",
+        "gloss": "WHERE",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/yes/yes__ISL500__00376__Yes__session133__clip016.mp4",
+        "gloss": "YES",
+        "prediction": "YES"
+      },
+      {
+        "signer": "User011",
+        "path": "normalized/you/you__ISL500__00377__You__session133__clip018.mp4",
+        "gloss": "YOU",
+        "prediction": "YOU"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/drink/drink__ISL500__00378__Drink__session231__clip006.mp4",
+        "gloss": "DRINK",
+        "prediction": "WATER"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/eat/eat__ISL500__00379__Eat__session249__clip004.mp4",
+        "gloss": "EAT",
+        "prediction": "EAT"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/father/father__ISL500__00380__Father__session231__clip012.mp4",
+        "gloss": "FATHER",
+        "prediction": "MOTHER"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/food/food__ISL500__00381__Food__session217__clip003.mp4",
+        "gloss": "FOOD",
+        "prediction": "FOOD"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/go/go__ISL500__00383__Go__session305__clip001.mp4",
+        "gloss": "GO",
+        "prediction": "THANK_YOU"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/hello/hello__ISL500__00384__Hello__session105__clip008.mp4",
+        "gloss": "HELLO",
+        "prediction": "HELLO"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/help/help__ISL500__00385__Help__session105__clip009.mp4",
+        "gloss": "HELP",
+        "prediction": "HELP"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/mother/mother__ISL500__00388__Mother__session136__clip001.mp4",
+        "gloss": "MOTHER",
+        "prediction": "MOTHER"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/no/no__ISL500__00389__No__session145__clip005.mp4",
+        "gloss": "NO",
+        "prediction": "NO"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/school/school__ISL500__00391__School__session169__clip001.mp4",
+        "gloss": "SCHOOL",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/thank_you/thank_you__ISL500__00398__Thankyou__session186__clip000.mp4",
+        "gloss": "THANK_YOU",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/water/water__ISL500__00400__Water__session208__clip003.mp4",
+        "gloss": "WATER",
+        "prediction": "WATER"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/where/where__ISL500__00402__Where__session212__clip001.mp4",
+        "gloss": "WHERE",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/yes/yes__ISL500__00403__Yes__session213__clip009.mp4",
+        "gloss": "YES",
+        "prediction": "YES"
+      },
+      {
+        "signer": "User012",
+        "path": "normalized/you/you__ISL500__00404__You__session213__clip011.mp4",
+        "gloss": "YOU",
+        "prediction": "YOU"
+      },
+      {
+        "signer": "User011",
+        "path": "raw/User011/I__session170__clip010.mp4",
+        "gloss": "I",
+        "prediction": "I"
+      },
+      {
+        "signer": "User011",
+        "path": "raw/User011/Medicine__session189__clip002.mp4",
+        "gloss": "MEDICINE",
+        "prediction": "MEDICINE"
+      },
+      {
+        "signer": "User011",
+        "path": "raw/User011/Pain__session167__clip011.mp4",
+        "gloss": "PAIN",
+        "prediction": "PAIN"
+      },
+      {
+        "signer": "User011",
+        "path": "raw/User011/Tomorrow__session119__clip016.mp4",
+        "gloss": "TOMORROW",
+        "prediction": "TOMORROW"
+      },
+      {
+        "signer": "User012",
+        "path": "raw/User012/I__session105__clip021.mp4",
+        "gloss": "I",
+        "prediction": "I"
+      },
+      {
+        "signer": "User012",
+        "path": "raw/User012/Medicine__session133__clip003.mp4",
+        "gloss": "MEDICINE",
+        "prediction": "MEDICINE"
+      },
+      {
+        "signer": "User012",
+        "path": "raw/User012/Pain__session152__clip001.mp4",
+        "gloss": "PAIN",
+        "prediction": "PAIN"
+      },
+      {
+        "signer": "User012",
+        "path": "raw/User012/Tomorrow__session191__clip000.mp4",
+        "gloss": "TOMORROW",
+        "prediction": "TOMORROW"
+      }
+    ]
+  },
+  "validation_per_label": {
+    "DRINK": {
+      "correct": 1,
+      "clips": 2,
+      "accuracy": 0.5,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "DRINK",
+          "predicted": "DRINK",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "DRINK",
+          "predicted": "WATER",
+          "tracking_error": null
+        }
+      ]
+    },
+    "EAT": {
+      "correct": 1,
+      "clips": 2,
+      "accuracy": 0.5,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "EAT",
+          "predicted": "MEDICINE",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "EAT",
+          "predicted": "EAT",
+          "tracking_error": null
+        }
+      ]
+    },
+    "FATHER": {
+      "correct": 1,
+      "clips": 2,
+      "accuracy": 0.5,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "FATHER",
+          "predicted": "FATHER",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "FATHER",
+          "predicted": "MOTHER",
+          "tracking_error": null
+        }
+      ]
+    },
+    "FOOD": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "FOOD",
+          "predicted": "FOOD",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "FOOD",
+          "predicted": "FOOD",
+          "tracking_error": null
+        }
+      ]
+    },
+    "GO": {
+      "correct": 1,
+      "clips": 2,
+      "accuracy": 0.5,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "GO",
+          "predicted": "GO",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "GO",
+          "predicted": "THANK_YOU",
+          "tracking_error": null
+        }
+      ]
+    },
+    "HELLO": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "HELLO",
+          "predicted": "HELLO",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "HELLO",
+          "predicted": "HELLO",
+          "tracking_error": null
+        }
+      ]
+    },
+    "HELP": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "HELP",
+          "predicted": "HELP",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "HELP",
+          "predicted": "HELP",
+          "tracking_error": null
+        }
+      ]
+    },
+    "I": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "I",
+          "predicted": "I",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "I",
+          "predicted": "I",
+          "tracking_error": null
+        }
+      ]
+    },
+    "MEDICINE": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "MEDICINE",
+          "predicted": "MEDICINE",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "MEDICINE",
+          "predicted": "MEDICINE",
+          "tracking_error": null
+        }
+      ]
+    },
+    "MOTHER": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "MOTHER",
+          "predicted": "MOTHER",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "MOTHER",
+          "predicted": "MOTHER",
+          "tracking_error": null
+        }
+      ]
+    },
+    "NO": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "NO",
+          "predicted": "NO",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "NO",
+          "predicted": "NO",
+          "tracking_error": null
+        }
+      ]
+    },
+    "PAIN": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "PAIN",
+          "predicted": "PAIN",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "PAIN",
+          "predicted": "PAIN",
+          "tracking_error": null
+        }
+      ]
+    },
+    "SCHOOL": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "SCHOOL",
+          "predicted": "SCHOOL",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "SCHOOL",
+          "predicted": "SCHOOL",
+          "tracking_error": null
+        }
+      ]
+    },
+    "THANK_YOU": {
+      "correct": 1,
+      "clips": 2,
+      "accuracy": 0.5,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "THANK_YOU",
+          "predicted": "THANK_YOU",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "THANK_YOU",
+          "predicted": "SCHOOL",
+          "tracking_error": null
+        }
+      ]
+    },
+    "TOMORROW": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "TOMORROW",
+          "predicted": "TOMORROW",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "TOMORROW",
+          "predicted": "TOMORROW",
+          "tracking_error": null
+        }
+      ]
+    },
+    "WATER": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "WATER",
+          "predicted": "WATER",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "WATER",
+          "predicted": "WATER",
+          "tracking_error": null
+        }
+      ]
+    },
+    "WHERE": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "WHERE",
+          "predicted": "WHERE",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "WHERE",
+          "predicted": "WHERE",
+          "tracking_error": null
+        }
+      ]
+    },
+    "YES": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "YES",
+          "predicted": "YES",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "YES",
+          "predicted": "YES",
+          "tracking_error": null
+        }
+      ]
+    },
+    "YOU": {
+      "correct": 2,
+      "clips": 2,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User011",
+          "expected": "YOU",
+          "predicted": "YOU",
+          "tracking_error": null
+        },
+        {
+          "signer": "User012",
+          "expected": "YOU",
+          "predicted": "YOU",
+          "tracking_error": null
+        }
+      ]
+    }
+  },
+  "selection": [
+    {
+      "model": "Ridge alpha=10",
+      "accuracy": 0.8157894736842105,
+      "macro_f1": 0.7929824561403509
+    },
+    {
+      "model": "Ridge alpha=100",
+      "accuracy": 0.8157894736842105,
+      "macro_f1": 0.7894736842105263
+    },
+    {
+      "model": "Ridge alpha=1000",
+      "accuracy": 0.868421052631579,
+      "macro_f1": 0.8614035087719298
+    },
+    {
+      "model": "MLP width=32 alpha=0.1",
+      "accuracy": 0.7105263157894737,
+      "macro_f1": 0.6982456140350878
+    },
+    {
+      "model": "MLP width=32 alpha=1.0",
+      "accuracy": 0.7368421052631579,
+      "macro_f1": 0.7157894736842106
+    }
+  ],
+  "skipped_candidates": [
+    {
+      "reason": "non-convergent MLP",
+      "detail": "lbfgs failed to converge after 450 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=450).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    }
+  ],
+  "test": {
+    "clips": 57,
+    "correct": 47,
+    "accuracy": 0.8245614035087719,
+    "macro_f1": 0.8218045112781954,
+    "no_prediction": 1,
+    "confusion": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ]
+    ],
+    "predictions": [
+      {
+        "signer": "User013",
+        "path": "normalized/drink/drink__ISL500__00405__Drink__session188__clip007.mp4",
+        "gloss": "DRINK",
+        "prediction": "DRINK"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/eat/eat__ISL500__00406__Eat__session199__clip015.mp4",
+        "gloss": "EAT",
+        "prediction": "FOOD"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/father/father__ISL500__00407__Father__session188__clip013.mp4",
+        "gloss": "FATHER",
+        "prediction": "FATHER"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/food/food__ISL500__00408__Food__session175__clip002.mp4",
+        "gloss": "FOOD",
+        "prediction": "FOOD"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/go/go__ISL500__00410__Go__session264__clip001.mp4",
+        "gloss": "GO",
+        "prediction": "GO"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/hello/hello__ISL500__00411__Hello__session238__clip005.mp4",
+        "gloss": "HELLO",
+        "prediction": "HELLO"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/help/help__ISL500__00412__Help__session230__clip002.mp4",
+        "gloss": "HELP",
+        "prediction": "HELP"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/mother/mother__ISL500__00415__Mother__session121__clip003.mp4",
+        "gloss": "MOTHER",
+        "prediction": "DRINK"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/no/no__ISL500__00416__No__session125__clip005.mp4",
+        "gloss": "NO",
+        "prediction": "NO"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/school/school__ISL500__00418__School__session140__clip002.mp4",
+        "gloss": "SCHOOL",
+        "prediction": "HELP"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/thank_you/thank_you__ISL500__00425__Thankyou__session159__clip001.mp4",
+        "gloss": "THANK_YOU",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/water/water__ISL500__00427__Water__session169__clip005.mp4",
+        "gloss": "WATER",
+        "prediction": "WATER"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/where/where__ISL500__00429__Where__session169__clip016.mp4",
+        "gloss": "WHERE",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/yes/yes__ISL500__00430__Yes__session169__clip028.mp4",
+        "gloss": "YES",
+        "prediction": "YES"
+      },
+      {
+        "signer": "User013",
+        "path": "normalized/you/you__ISL500__00431__You__session169__clip030.mp4",
+        "gloss": "YOU",
+        "prediction": "YOU"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/drink/drink__ISL500__00432__Drink__session111__clip004.mp4",
+        "gloss": "DRINK",
+        "prediction": "DRINK"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/eat/eat__ISL500__00433__Eat__session148__clip008.mp4",
+        "gloss": "EAT",
+        "prediction": "EAT"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/father/father__ISL500__00434__Father__session157__clip032.mp4",
+        "gloss": "FATHER",
+        "prediction": "FATHER"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/food/food__ISL500__00435__Food__session157__clip033.mp4",
+        "gloss": "FOOD",
+        "prediction": "FOOD"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/go/go__ISL500__00437__Go__session168__clip001.mp4",
+        "gloss": "GO",
+        "prediction": "GO"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/hello/hello__ISL500__00438__Hello__session166__clip005.mp4",
+        "gloss": "HELLO",
+        "prediction": "HELLO"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/help/help__ISL500__00439__Help__session149__clip021.mp4",
+        "gloss": "HELP",
+        "prediction": "HELP"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/mother/mother__ISL500__00442__Mother__session132__clip018.mp4",
+        "gloss": "MOTHER",
+        "prediction": "DRINK"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/no/no__ISL500__00443__No__session131__clip002.mp4",
+        "gloss": "NO",
+        "prediction": "NO"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/school/school__ISL500__00445__School__session108__clip021.mp4",
+        "gloss": "SCHOOL",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/thank_you/thank_you__ISL500__00452__Thankyou__session121__clip014.mp4",
+        "gloss": "THANK_YOU",
+        "prediction": "THANK_YOU"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/water/water__ISL500__00454__Water__session112__clip016.mp4",
+        "gloss": "WATER",
+        "prediction": "WATER"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/where/where__ISL500__00456__Where__session145__clip008.mp4",
+        "gloss": "WHERE",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/yes/yes__ISL500__00457__Yes__session139__clip024.mp4",
+        "gloss": "YES",
+        "prediction": "YES"
+      },
+      {
+        "signer": "User014",
+        "path": "normalized/you/you__ISL500__00458__You__session132__clip026.mp4",
+        "gloss": "YOU",
+        "prediction": "YOU"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/drink/drink__ISL500__00459__Drink__session112__clip002.mp4",
+        "gloss": "DRINK",
+        "prediction": "DRINK"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/eat/eat__ISL500__00460__Eat__session100__clip012.mp4",
+        "gloss": "EAT",
+        "prediction": "FOOD"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/father/father__ISL500__00461__Father__session152__clip031.mp4",
+        "gloss": "FATHER",
+        "prediction": "FATHER"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/food/food__ISL500__00462__Food__session152__clip032.mp4",
+        "gloss": "FOOD",
+        "prediction": "FOOD"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/go/go__ISL500__00464__Go__session159__clip029.mp4",
+        "gloss": "GO",
+        "prediction": "GO"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/hello/hello__ISL500__00465__Hello__session102__clip009.mp4",
+        "gloss": "HELLO",
+        "prediction": "HELLO"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/help/help__ISL500__00466__Help__session102__clip026.mp4",
+        "gloss": "HELP",
+        "prediction": "HELP"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/mother/mother__ISL500__00469__Mother__session123__clip016.mp4",
+        "gloss": "MOTHER",
+        "prediction": "MOTHER"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/no/no__ISL500__00470__No__session122__clip024.mp4",
+        "gloss": "NO",
+        "prediction": "NO"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/school/school__ISL500__00472__School__session111__clip010.mp4",
+        "gloss": "SCHOOL",
+        "prediction": "SCHOOL"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/thank_you/thank_you__ISL500__00479__Thankyou__session121__clip026.mp4",
+        "gloss": "THANK_YOU",
+        "prediction": "THANK_YOU"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/water/water__ISL500__00481__Water__session119__clip002.mp4",
+        "gloss": "WATER",
+        "prediction": "WATER"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/where/where__ISL500__00483__Where__session136__clip004.mp4",
+        "gloss": "WHERE",
+        "prediction": "THANK_YOU"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/yes/yes__ISL500__00484__Yes__session127__clip006.mp4",
+        "gloss": "YES",
+        "prediction": "YES"
+      },
+      {
+        "signer": "User015",
+        "path": "normalized/you/you__ISL500__00485__You__session123__clip023.mp4",
+        "gloss": "YOU",
+        "prediction": "YOU"
+      },
+      {
+        "signer": "User013",
+        "path": "raw/User013/I__session102__clip005.mp4",
+        "gloss": "I",
+        "prediction": "I"
+      },
+      {
+        "signer": "User013",
+        "path": "raw/User013/Medicine__session119__clip006.mp4",
+        "gloss": "MEDICINE",
+        "prediction": "MEDICINE"
+      },
+      {
+        "signer": "User013",
+        "path": "raw/User013/Pain__session127__clip001.mp4",
+        "gloss": "PAIN",
+        "prediction": "WHERE"
+      },
+      {
+        "signer": "User013",
+        "path": "raw/User013/Tomorrow__session160__clip004.mp4",
+        "gloss": "TOMORROW",
+        "prediction": "YOU"
+      },
+      {
+        "signer": "User014",
+        "path": "raw/User014/I__session152__clip012.mp4",
+        "gloss": "I",
+        "prediction": null,
+        "tracking_error": "Too few tracked hand frames. Record the whole sign again."
+      },
+      {
+        "signer": "User014",
+        "path": "raw/User014/Medicine__session164__clip027.mp4",
+        "gloss": "MEDICINE",
+        "prediction": "MEDICINE"
+      },
+      {
+        "signer": "User014",
+        "path": "raw/User014/Pain__session157__clip020.mp4",
+        "gloss": "PAIN",
+        "prediction": "PAIN"
+      },
+      {
+        "signer": "User014",
+        "path": "raw/User014/Tomorrow__session139__clip021.mp4",
+        "gloss": "TOMORROW",
+        "prediction": "TOMORROW"
+      },
+      {
+        "signer": "User015",
+        "path": "raw/User015/I__session147__clip003.mp4",
+        "gloss": "I",
+        "prediction": "I"
+      },
+      {
+        "signer": "User015",
+        "path": "raw/User015/Medicine__session156__clip023.mp4",
+        "gloss": "MEDICINE",
+        "prediction": "MEDICINE"
+      },
+      {
+        "signer": "User015",
+        "path": "raw/User015/Pain__session102__clip000.mp4",
+        "gloss": "PAIN",
+        "prediction": "PAIN"
+      },
+      {
+        "signer": "User015",
+        "path": "raw/User015/Tomorrow__session127__clip003.mp4",
+        "gloss": "TOMORROW",
+        "prediction": "TOMORROW"
+      }
+    ]
+  },
+  "test_per_label": {
+    "DRINK": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "DRINK",
+          "predicted": "DRINK",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "DRINK",
+          "predicted": "DRINK",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "DRINK",
+          "predicted": "DRINK",
+          "tracking_error": null
+        }
+      ]
+    },
+    "EAT": {
+      "correct": 1,
+      "clips": 3,
+      "accuracy": 0.3333333333333333,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "EAT",
+          "predicted": "FOOD",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "EAT",
+          "predicted": "EAT",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "EAT",
+          "predicted": "FOOD",
+          "tracking_error": null
+        }
+      ]
+    },
+    "FATHER": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "FATHER",
+          "predicted": "FATHER",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "FATHER",
+          "predicted": "FATHER",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "FATHER",
+          "predicted": "FATHER",
+          "tracking_error": null
+        }
+      ]
+    },
+    "FOOD": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "FOOD",
+          "predicted": "FOOD",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "FOOD",
+          "predicted": "FOOD",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "FOOD",
+          "predicted": "FOOD",
+          "tracking_error": null
+        }
+      ]
+    },
+    "GO": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "GO",
+          "predicted": "GO",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "GO",
+          "predicted": "GO",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "GO",
+          "predicted": "GO",
+          "tracking_error": null
+        }
+      ]
+    },
+    "HELLO": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "HELLO",
+          "predicted": "HELLO",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "HELLO",
+          "predicted": "HELLO",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "HELLO",
+          "predicted": "HELLO",
+          "tracking_error": null
+        }
+      ]
+    },
+    "HELP": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "HELP",
+          "predicted": "HELP",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "HELP",
+          "predicted": "HELP",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "HELP",
+          "predicted": "HELP",
+          "tracking_error": null
+        }
+      ]
+    },
+    "I": {
+      "correct": 2,
+      "clips": 3,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "I",
+          "predicted": "I",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "I",
+          "predicted": null,
+          "tracking_error": "Too few tracked hand frames. Record the whole sign again."
+        },
+        {
+          "signer": "User015",
+          "expected": "I",
+          "predicted": "I",
+          "tracking_error": null
+        }
+      ]
+    },
+    "MEDICINE": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "MEDICINE",
+          "predicted": "MEDICINE",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "MEDICINE",
+          "predicted": "MEDICINE",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "MEDICINE",
+          "predicted": "MEDICINE",
+          "tracking_error": null
+        }
+      ]
+    },
+    "MOTHER": {
+      "correct": 1,
+      "clips": 3,
+      "accuracy": 0.3333333333333333,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "MOTHER",
+          "predicted": "DRINK",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "MOTHER",
+          "predicted": "DRINK",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "MOTHER",
+          "predicted": "MOTHER",
+          "tracking_error": null
+        }
+      ]
+    },
+    "NO": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "NO",
+          "predicted": "NO",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "NO",
+          "predicted": "NO",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "NO",
+          "predicted": "NO",
+          "tracking_error": null
+        }
+      ]
+    },
+    "PAIN": {
+      "correct": 2,
+      "clips": 3,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "PAIN",
+          "predicted": "WHERE",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "PAIN",
+          "predicted": "PAIN",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "PAIN",
+          "predicted": "PAIN",
+          "tracking_error": null
+        }
+      ]
+    },
+    "SCHOOL": {
+      "correct": 2,
+      "clips": 3,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "SCHOOL",
+          "predicted": "HELP",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "SCHOOL",
+          "predicted": "SCHOOL",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "SCHOOL",
+          "predicted": "SCHOOL",
+          "tracking_error": null
+        }
+      ]
+    },
+    "THANK_YOU": {
+      "correct": 2,
+      "clips": 3,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "THANK_YOU",
+          "predicted": "SCHOOL",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "THANK_YOU",
+          "predicted": "THANK_YOU",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "THANK_YOU",
+          "predicted": "THANK_YOU",
+          "tracking_error": null
+        }
+      ]
+    },
+    "TOMORROW": {
+      "correct": 2,
+      "clips": 3,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "TOMORROW",
+          "predicted": "YOU",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "TOMORROW",
+          "predicted": "TOMORROW",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "TOMORROW",
+          "predicted": "TOMORROW",
+          "tracking_error": null
+        }
+      ]
+    },
+    "WATER": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "WATER",
+          "predicted": "WATER",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "WATER",
+          "predicted": "WATER",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "WATER",
+          "predicted": "WATER",
+          "tracking_error": null
+        }
+      ]
+    },
+    "WHERE": {
+      "correct": 2,
+      "clips": 3,
+      "accuracy": 0.6666666666666666,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "WHERE",
+          "predicted": "WHERE",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "WHERE",
+          "predicted": "WHERE",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "WHERE",
+          "predicted": "THANK_YOU",
+          "tracking_error": null
+        }
+      ]
+    },
+    "YES": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "YES",
+          "predicted": "YES",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "YES",
+          "predicted": "YES",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "YES",
+          "predicted": "YES",
+          "tracking_error": null
+        }
+      ]
+    },
+    "YOU": {
+      "correct": 3,
+      "clips": 3,
+      "accuracy": 1.0,
+      "predictions": [
+        {
+          "signer": "User013",
+          "expected": "YOU",
+          "predicted": "YOU",
+          "tracking_error": null
+        },
+        {
+          "signer": "User014",
+          "expected": "YOU",
+          "predicted": "YOU",
+          "tracking_error": null
+        },
+        {
+          "signer": "User015",
+          "expected": "YOU",
+          "predicted": "YOU",
+          "tracking_error": null
+        }
+      ]
+    }
+  },
+  "extraction": {
+    "schema": 1,
+    "sample_fps": 15,
+    "max_width": 640,
+    "pose_every": 3,
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "mediapipe": "0.10.35",
+    "opencv": "4.11.0",
+    "script_sha256": "6c160249144abfa0140d56af284f695e3bc625c730a889805f1be84550f96899",
+    "tasks": {
+      "hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+      "pose_landmarker.task": "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1"
+    }
+  },
+  "data_license_note": "ISL500 source is for research and academic use; see its dataset card."
+}

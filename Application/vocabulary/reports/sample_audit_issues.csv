@@ -1,0 +1,933 @@
+sample_id,label,reason
+ISL500_0001,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0002,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0003,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0004,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0005,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0006,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0007,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0008,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0009,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0010,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0011,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0012,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0013,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0014,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0015,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0016,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0017,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0018,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0019,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0020,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0021,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0022,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0023,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0024,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0025,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0026,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0027,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0028,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0029,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0030,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0031,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0032,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0033,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0034,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0035,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0036,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0037,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0038,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0039,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0040,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0041,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0042,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0043,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0044,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0045,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0046,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0047,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0048,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0049,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0050,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0051,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0052,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0053,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0054,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0055,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0056,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0057,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0058,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0059,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0060,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0061,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0062,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0063,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0064,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0065,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0066,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0067,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0068,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0069,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0070,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0071,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0072,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0073,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0074,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0075,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0076,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0077,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0078,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0079,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0080,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0081,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0082,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0083,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0084,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0085,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0086,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0087,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0088,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0089,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0090,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0091,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0092,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0093,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0094,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0095,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0096,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0097,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0098,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0099,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0100,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0101,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0102,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0103,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0104,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0105,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0106,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0107,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0108,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0109,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0110,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0111,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0112,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0113,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0114,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0115,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0116,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0117,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0118,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0119,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0120,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0121,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0122,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0123,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0124,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0125,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0126,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0127,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0128,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0129,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0130,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0131,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0132,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0133,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0134,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0135,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0136,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0137,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0138,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0139,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0140,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0141,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0142,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0143,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0144,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0145,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0146,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0147,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0148,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0149,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0150,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0151,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0152,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0153,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0154,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0155,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0156,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0157,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0158,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0159,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0160,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0161,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0162,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0163,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0164,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0165,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0166,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0167,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0168,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0169,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0170,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0171,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0172,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0173,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0174,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0175,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0176,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0177,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0178,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0179,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0180,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0181,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0182,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0183,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0184,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0185,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0186,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0187,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0188,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0189,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0190,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0191,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0192,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0193,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0194,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0195,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0196,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0197,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0198,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0199,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0200,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0201,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0202,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0203,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0204,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0205,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0206,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0207,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0208,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0209,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0210,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0211,DRINK,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0212,EAT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0213,FATHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0214,FOOD,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0215,GO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0216,HELLO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0217,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0218,MOTHER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0219,NO,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0220,SCHOOL,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0221,THANK_YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0222,WATER,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0223,WHERE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0224,YES,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0225,YOU,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0226,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0227,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0228,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0229,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0230,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0231,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0232,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0233,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0234,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0235,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0236,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0237,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0238,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0239,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0240,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0241,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0242,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0243,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0244,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0245,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0246,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0247,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0248,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0249,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0250,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0251,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0252,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0253,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0254,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0255,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0256,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0257,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0258,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0259,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0260,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0261,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0262,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0263,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0264,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0265,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0266,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0267,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0268,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0269,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0270,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0271,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0272,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0273,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0274,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0275,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0276,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0277,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0278,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0279,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0280,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0281,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0282,I,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0283,MEDICINE,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0284,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISL500_0285,TOMORROW,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0001,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0002,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0003,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0004,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0005,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0006,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0007,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0008,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0009,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0010,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0011,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0012,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0013,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0014,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0015,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0016,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0017,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0018,NAME,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0019,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0020,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0021,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0022,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0023,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0024,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0025,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0026,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0027,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0028,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0029,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0030,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0031,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0032,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0033,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0034,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0035,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0036,SLEEP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0037,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0038,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0039,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0040,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0041,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0042,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0043,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0044,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0045,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0046,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0047,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0048,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0049,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0050,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0051,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0052,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0053,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0054,SORRY,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0055,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0056,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0057,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0058,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0059,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0060,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0061,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0062,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0063,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0064,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0065,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0066,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0067,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0068,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0069,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0070,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0071,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0072,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0073,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0074,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0075,STAND,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0076,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0077,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0078,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0079,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0080,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0081,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0082,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0083,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0084,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0085,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0086,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0087,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0088,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0089,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0090,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0091,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0092,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0093,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0094,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0095,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+AMRITA_SLR_0096,STOP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0001,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0002,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0003,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0004,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0005,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0006,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0007,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0008,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0009,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0010,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0011,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0012,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0013,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0014,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0015,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0016,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0017,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0018,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0019,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0020,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0021,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0022,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0023,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0024,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0025,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0026,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0027,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0028,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0029,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0030,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0031,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0032,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0033,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0034,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0035,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0036,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0037,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0038,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0039,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0040,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0041,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0042,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0043,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0044,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0045,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0046,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0047,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0048,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0049,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0050,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0051,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0052,DOCTOR,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0053,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0054,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0055,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0056,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0057,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0058,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0059,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0060,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0061,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0062,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0063,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0064,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0065,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0066,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0067,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0068,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0069,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0070,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0071,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0072,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0073,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0074,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0075,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0076,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0077,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0078,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0079,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0080,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0081,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0082,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0083,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0084,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0085,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0086,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0087,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0088,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0089,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0090,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0091,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0092,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0093,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0094,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0095,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0096,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0097,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0098,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0099,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0100,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0101,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0102,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0103,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0104,HELP,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0105,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0106,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0107,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0108,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0109,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0110,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0111,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0112,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0113,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0114,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0115,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0116,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0117,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0118,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0119,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0120,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0121,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0122,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0123,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0124,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0125,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0126,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0127,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0128,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0129,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0130,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0131,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0132,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0133,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0134,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0135,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0136,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0137,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0138,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0139,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0140,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0141,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0142,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0143,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0144,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0145,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0146,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0147,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0148,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0149,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0150,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0151,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0152,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0153,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0154,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0155,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0156,HOT,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0157,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0158,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0159,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0160,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0161,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0162,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0163,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0164,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0165,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0166,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0167,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0168,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0169,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0170,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0171,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0172,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0173,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0174,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0175,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0176,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0177,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0178,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0179,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0180,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0181,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0182,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0183,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0184,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0185,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0186,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0187,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0188,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0189,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0190,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0191,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0192,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0193,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0194,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0195,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0196,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0197,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0198,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0199,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0200,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0201,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0202,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0203,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0204,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0205,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0206,LOST,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0207,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0208,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0209,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0210,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0211,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0212,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0213,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0214,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0215,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0216,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0217,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0218,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0219,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0220,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0221,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0222,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0223,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0224,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0225,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0226,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0227,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0228,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0229,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0230,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0231,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0232,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0233,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0234,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0235,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0236,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0237,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0238,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0239,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0240,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0241,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0242,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0243,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0244,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0245,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0246,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0247,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0248,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0249,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0250,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0251,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0252,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0253,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0254,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0255,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0256,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0257,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+EMERGENCY_ISL_0258,PAIN,Unsupported source; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISLRTC_DICT_001,ATM,Unsupported source; Missing signer ID; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISLRTC_DICT_002,DANGER,Unsupported source; Missing signer ID; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISLRTC_DICT_003,EARLY,Unsupported source; Missing signer ID; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISLRTC_DICT_004,DONT_UNDERSTAND,Unsupported source; Missing signer ID; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISLRTC_DICT_005,SAFE,Unsupported source; Missing signer ID; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISLRTC_DICT_006,UNDERSTAND,Unsupported source; Missing signer ID; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISLRTC_DICT_007,GOODBYE,Unsupported source; Missing signer ID; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+ISLRTC_DICT_008,COME,Unsupported source; Missing signer ID; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COLD_001,COLD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COLD_002,COLD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COLD_003,COLD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COLD_004,COLD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COLD_005,COLD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COLD_006,COLD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COLD_007,COLD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_001,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_002,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_003,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_004,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_005,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_006,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_007,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_008,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_009,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_010,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_011,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_012,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_013,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_014,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_015,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_016,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_017,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_018,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_019,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_020,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_021,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_022,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FOOD_023,FOOD,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FRIEND_001,FRIEND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FRIEND_002,FRIEND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FRIEND_003,FRIEND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FRIEND_004,FRIEND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FRIEND_005,FRIEND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FRIEND_006,FRIEND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_GO_001,GO,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_GO_002,GO,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_GO_003,GO,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_GO_004,GO,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_GO_005,GO,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_GO_006,GO,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_GO_007,GO,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_GO_008,GO,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_GO_009,GO,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_001,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_002,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_003,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_004,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_005,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_006,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_007,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_008,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_009,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_010,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_011,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_012,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_013,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_014,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_015,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_016,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_017,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_018,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_019,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_020,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_021,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_022,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_023,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_024,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_025,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HELP_026,HELP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_MEDICINE_001,MEDICINE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_MEDICINE_002,MEDICINE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_MEDICINE_003,MEDICINE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_MEDICINE_004,MEDICINE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_MEDICINE_005,MEDICINE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_MEDICINE_006,MEDICINE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_NAME_001,NAME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_NAME_002,NAME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_NAME_003,NAME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_NAME_004,NAME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_NAME_005,NAME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_NAME_006,NAME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_NAME_007,NAME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_PLEASE_001,PLEASE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_PLEASE_002,PLEASE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SLEEP_001,SLEEP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SLEEP_002,SLEEP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SLEEP_003,SLEEP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SLEEP_004,SLEEP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SLEEP_005,SLEEP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SORRY_001,SORRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SORRY_002,SORRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SORRY_003,SORRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SORRY_004,SORRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SORRY_005,SORRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_SORRY_006,SORRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_STOP_001,STOP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_STOP_002,STOP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_STOP_003,STOP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_STOP_004,STOP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_STOP_005,STOP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_STOP_006,STOP,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_THIRSTY_001,THIRSTY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_THIRSTY_002,THIRSTY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_THIRSTY_003,THIRSTY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_THIRSTY_004,THIRSTY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_THIRSTY_005,THIRSTY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_THIRSTY_006,THIRSTY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_THIRSTY_007,THIRSTY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TODAY_001,TODAY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TODAY_002,TODAY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TODAY_003,TODAY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TODAY_004,TODAY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TODAY_005,TODAY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TODAY_006,TODAY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TODAY_007,TODAY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TRAIN_001,TRAIN,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TRAIN_002,TRAIN,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TRAIN_003,TRAIN,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TRAIN_004,TRAIN,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_TRAIN_005,TRAIN,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_001,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_002,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_003,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_004,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_005,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_006,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_007,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_008,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_009,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_010,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_011,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_012,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_013,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_014,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_015,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_016,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_017,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_018,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_019,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_020,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WATER_021,WATER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WHERE_001,WHERE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WHERE_002,WHERE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WHERE_003,WHERE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WHERE_004,WHERE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WHERE_005,WHERE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WHERE_006,WHERE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_WHERE_007,WHERE,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_001,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_002,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_003,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_004,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_005,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_006,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_007,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_008,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_009,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_010,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_011,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_012,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_013,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_014,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_015,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_016,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_017,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_018,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_019,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_020,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_021,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_022,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_023,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_024,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_025,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_026,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_027,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_028,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_029,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_030,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_031,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_032,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_033,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_034,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_035,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_036,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_037,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_038,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_039,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_040,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_041,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_042,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_043,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_044,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_045,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_046,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_047,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_048,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_049,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_050,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_051,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_052,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_053,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_054,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_055,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_056,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_057,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_058,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_059,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_060,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_061,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_062,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_063,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_064,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_065,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_066,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_067,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_068,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_069,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_070,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_071,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_072,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_073,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_074,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_075,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_076,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_077,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_078,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_079,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_080,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_081,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_082,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_083,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_084,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_085,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_086,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_087,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_088,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_089,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_090,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_091,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_092,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_093,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_094,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_095,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_096,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_097,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_098,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_099,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_100,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_101,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_102,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_103,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_104,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_105,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_106,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_107,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_108,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_109,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_YOU_110,YOU,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COME_001,COME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COME_002,COME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COME_003,COME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COME_004,COME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COME_005,COME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_COME_006,COME,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FEVER_001,FEVER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FEVER_002,FEVER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FEVER_003,FEVER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FEVER_004,FEVER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FEVER_005,FEVER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FEVER_006,FEVER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_FEVER_007,FEVER,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HUNGRY_001,HUNGRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HUNGRY_002,HUNGRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HUNGRY_003,HUNGRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HUNGRY_004,HUNGRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HUNGRY_005,HUNGRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HUNGRY_006,HUNGRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_HUNGRY_007,HUNGRY,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_UNDERSTAND_001,UNDERSTAND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_UNDERSTAND_002,UNDERSTAND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_UNDERSTAND_003,UNDERSTAND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_UNDERSTAND_004,UNDERSTAND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified
+CSLTR_UNDERSTAND_005,UNDERSTAND,Missing signer ID; Still image excluded from sequence training; Annotation not approved; Consent not confirmed; Temporal annotation not verified

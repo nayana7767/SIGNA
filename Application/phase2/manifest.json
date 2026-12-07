@@ -1,0 +1,966 @@
+{
+  "source": "https://huggingface.co/datasets/ISL500/ISL-DATA",
+  "revision": "bf1fc5a65ce5ccccdd25eba01f55558db2ccbf32",
+  "clips": [
+    {
+      "path": "Videos/User001/Go__session118__clip011.mp4",
+      "signer": "User001",
+      "split": "train",
+      "gloss": "GO",
+      "sha256": "77bddb6218461ed5ba93ae9b444a7143e56124505781b4292914a5bd82f54e15",
+      "bytes": 21031464
+    },
+    {
+      "path": "Videos/User001/Hello__session101__clip021.mp4",
+      "signer": "User001",
+      "split": "train",
+      "gloss": "HELLO",
+      "sha256": "4d5fbcc755a6dff0d8dcec9629e99c2fa302c611a24e1abb8995048ef8e8f7ca",
+      "bytes": 21723549
+    },
+    {
+      "path": "Videos/User001/I__session101__clip013.mp4",
+      "signer": "User001",
+      "split": "train",
+      "gloss": "I",
+      "sha256": "7cf756837f4244ee6f71ea813d3c7cc6cd3a75f9dd97f92a017ca0636aa32c93",
+      "bytes": 21086248
+    },
+    {
+      "path": "Videos/User001/School__session103__clip006.mp4",
+      "signer": "User001",
+      "split": "train",
+      "gloss": "SCHOOL",
+      "sha256": "8d07320bfb38f7c10db83dac7a74e36d681a5d589bf2652f84f17883c09ce459",
+      "bytes": 21839264
+    },
+    {
+      "path": "Videos/User001/Thankyou__session122__clip016.mp4",
+      "signer": "User001",
+      "split": "train",
+      "gloss": "THANK_YOU",
+      "sha256": "db496f617d15fdcf65dd72cb27c61881e753545d507b17b17f7469e50a24cd2e",
+      "bytes": 18168619
+    },
+    {
+      "path": "Videos/User001/Tomorrow__session101__clip001.mp4",
+      "signer": "User001",
+      "split": "train",
+      "gloss": "TOMORROW",
+      "sha256": "ad75be566f6d40467c2925b7d6a64ae9b732f2fbf1791fb25ecf67dfeb36b831",
+      "bytes": 21904507
+    },
+    {
+      "path": "Videos/User001/Where__session103__clip012.mp4",
+      "signer": "User001",
+      "split": "train",
+      "gloss": "WHERE",
+      "sha256": "94a2f49e94d09fe8de0af919b005c527e5ff3d9112e37a7378aebe7851a8cd2a",
+      "bytes": 22335008
+    },
+    {
+      "path": "Videos/User001/You__session117__clip011.mp4",
+      "signer": "User001",
+      "split": "train",
+      "gloss": "YOU",
+      "sha256": "fb4451dea4a30143b9a1ba8a2a928d14206c15f321dbb5cff60c67096dc9e35a",
+      "bytes": 21874510
+    },
+    {
+      "path": "Videos/User002/Go__session160__clip026.mp4",
+      "signer": "User002",
+      "split": "train",
+      "gloss": "GO",
+      "sha256": "97cde012b1b777489577e1abeb802f78c11246f79f374590dd8bcfdfb2e2d148",
+      "bytes": 10931562
+    },
+    {
+      "path": "Videos/User002/Hello__session159__clip015.mp4",
+      "signer": "User002",
+      "split": "train",
+      "gloss": "HELLO",
+      "sha256": "c5be7c88ce65b6c07b9341fcccc2a564dc53c4ef1d0883985c59401f46ef88b8",
+      "bytes": 10573141
+    },
+    {
+      "path": "Videos/User002/I__session158__clip011.mp4",
+      "signer": "User002",
+      "split": "train",
+      "gloss": "I",
+      "sha256": "155a382b1cba2c67f84d84f3b18d11f8d983c3eea0d478c075d99d0a2b98e921",
+      "bytes": 9713624
+    },
+    {
+      "path": "Videos/User002/School__session116__clip001.mp4",
+      "signer": "User002",
+      "split": "train",
+      "gloss": "SCHOOL",
+      "sha256": "d29851f3f5363875ca7f18dc67f588a7ad997cfc950f7a80323371c8ac37f1a0",
+      "bytes": 21864761
+    },
+    {
+      "path": "Videos/User002/Thankyou__session128__clip004.mp4",
+      "signer": "User002",
+      "split": "train",
+      "gloss": "THANK_YOU",
+      "sha256": "6622debbb72fb0c760cc43815f60303932e34f58482f18371374dc4a9c9a96d7",
+      "bytes": 16671570
+    },
+    {
+      "path": "Videos/User002/Tomorrow__session141__clip010.mp4",
+      "signer": "User002",
+      "split": "train",
+      "gloss": "TOMORROW",
+      "sha256": "cb2533e45e79fd373c97995b6405a9fe04d32cb7877406b4e70689995d5a2514",
+      "bytes": 16404236
+    },
+    {
+      "path": "Videos/User002/Where__session174__clip001.mp4",
+      "signer": "User002",
+      "split": "train",
+      "gloss": "WHERE",
+      "sha256": "86aa21ec40a68b141c5b63388f336c5c846a8c09f13b4301ef8d6fe2f4fe92cd",
+      "bytes": 15433504
+    },
+    {
+      "path": "Videos/User002/You__session140__clip011.mp4",
+      "signer": "User002",
+      "split": "train",
+      "gloss": "YOU",
+      "sha256": "34dd7594cff22b9bd98f74db44dad6fad7d0ecfae6203e2d6d357dad0171e0b1",
+      "bytes": 17387612
+    },
+    {
+      "path": "Videos/User003/Go__session10__clip004.mp4",
+      "signer": "User003",
+      "split": "train",
+      "gloss": "GO",
+      "sha256": "9391f92759e2f277df4b418c783825d9c047e68aa140c2ac31d5f4f7fc18e974",
+      "bytes": 28206549
+    },
+    {
+      "path": "Videos/User003/Hello__session13__clip003.mp4",
+      "signer": "User003",
+      "split": "train",
+      "gloss": "HELLO",
+      "sha256": "7363529d93d4f2b5efa1b80859586807c8512949ea0c7bc61e3e5f032d099911",
+      "bytes": 31509560
+    },
+    {
+      "path": "Videos/User003/I__session13__clip017.mp4",
+      "signer": "User003",
+      "split": "train",
+      "gloss": "I",
+      "sha256": "185c5792e49b98e8d1f185ba89b274aca72c877ba328d56c1e368c118eed0460",
+      "bytes": 29603853
+    },
+    {
+      "path": "Videos/User003/School__session100__clip010.mp4",
+      "signer": "User003",
+      "split": "train",
+      "gloss": "SCHOOL",
+      "sha256": "dadc23cabbee4debc7b70e77bc649665b361b0f9e5aa88aef664bd9274be78b6",
+      "bytes": 29718968
+    },
+    {
+      "path": "Videos/User003/Thankyou__session106__clip006.mp4",
+      "signer": "User003",
+      "split": "train",
+      "gloss": "THANK_YOU",
+      "sha256": "073603e4f0d2312bf9a6c0d06e4b85d992fa003aaab6e0a8d67f0dcf3ddc0716",
+      "bytes": 24386635
+    },
+    {
+      "path": "Videos/User003/Tomorrow__session113__clip028.mp4",
+      "signer": "User003",
+      "split": "train",
+      "gloss": "TOMORROW",
+      "sha256": "19f4143dbbfe361b821b8a2834d55d05b120773df992698d7225d64eb2ce92bf",
+      "bytes": 21316847
+    },
+    {
+      "path": "Videos/User003/Where__session131__clip015.mp4",
+      "signer": "User003",
+      "split": "train",
+      "gloss": "WHERE",
+      "sha256": "66cd08c364fb1ff6c46e446589d282730abac3f48e91d23113fcaf3d162acf39",
+      "bytes": 25338370
+    },
+    {
+      "path": "Videos/User003/You__session111__clip000.mp4",
+      "signer": "User003",
+      "split": "train",
+      "gloss": "YOU",
+      "sha256": "e8aa5a83d4cb69879f834eda662934d5b80370e4a99fc4d32f757044d84f5cca",
+      "bytes": 24794573
+    },
+    {
+      "path": "Videos/User004/Go__session103__clip023.mp4",
+      "signer": "User004",
+      "split": "train",
+      "gloss": "GO",
+      "sha256": "dced3bb8676e5c8dbc7f87e48097b0b30da4fdd6c325e0bb0fe920dc334ab78d",
+      "bytes": 12176932
+    },
+    {
+      "path": "Videos/User004/Hello__session106__clip018.mp4",
+      "signer": "User004",
+      "split": "train",
+      "gloss": "HELLO",
+      "sha256": "1f5f8e36ba04304ff7641786c2f332c30cd1a43967a3854232c6fd8dff9aa9f1",
+      "bytes": 9482977
+    },
+    {
+      "path": "Videos/User004/I__session111__clip004.mp4",
+      "signer": "User004",
+      "split": "train",
+      "gloss": "I",
+      "sha256": "0e189275fc49555a82287420ba373fdb8b8d54ff7eedea393196eed52160d234",
+      "bytes": 10900244
+    },
+    {
+      "path": "Videos/User004/School__session104__clip020.mp4",
+      "signer": "User004",
+      "split": "train",
+      "gloss": "SCHOOL",
+      "sha256": "a2aaf59ce0f2574533af3f0dd3da91f23c589ccf76b9cb5cf67bc5ef58339b1a",
+      "bytes": 10889465
+    },
+    {
+      "path": "Videos/User004/Thankyou__session104__clip023.mp4",
+      "signer": "User004",
+      "split": "train",
+      "gloss": "THANK_YOU",
+      "sha256": "f2cc16b2e346c443edd328d38843f969db118220326271598857833349afd6b2",
+      "bytes": 9478387
+    },
+    {
+      "path": "Videos/User004/Tomorrow__session104__clip011.mp4",
+      "signer": "User004",
+      "split": "train",
+      "gloss": "TOMORROW",
+      "sha256": "c91ece7f994bc2c9fb960dc06998f005de40a4ae9ad40de6a80fec480161f7ec",
+      "bytes": 10118753
+    },
+    {
+      "path": "Videos/User004/Where__session108__clip007.mp4",
+      "signer": "User004",
+      "split": "train",
+      "gloss": "WHERE",
+      "sha256": "66b7fefe6033d9dc2f7a626f990f1278d87612227b0e6e9d70e31a5189bc978e",
+      "bytes": 14735730
+    },
+    {
+      "path": "Videos/User004/You__session110__clip020.mp4",
+      "signer": "User004",
+      "split": "train",
+      "gloss": "YOU",
+      "sha256": "ed0b3993233312b85ae6b9d97d417e440bc05b4f16e0d33455b36489bb6eac25",
+      "bytes": 10150047
+    },
+    {
+      "path": "Videos/User005/Go__session160__clip002.mp4",
+      "signer": "User005",
+      "split": "train",
+      "gloss": "GO",
+      "sha256": "22fb99282e2321105ef41e2c58b793321c71c5fee091ea18dab830f679fb306b",
+      "bytes": 18275397
+    },
+    {
+      "path": "Videos/User005/Hello__session152__clip002.mp4",
+      "signer": "User005",
+      "split": "train",
+      "gloss": "HELLO",
+      "sha256": "18a2014ee53632f9d098a8de99eaeac02f08f412097643e30fc6a3b5eebf8924",
+      "bytes": 16931538
+    },
+    {
+      "path": "Videos/User005/I__session148__clip012.mp4",
+      "signer": "User005",
+      "split": "train",
+      "gloss": "I",
+      "sha256": "cf8bdd83c724fc4f58ca062d4c5a56f534c19e5abff9dd98f263c241a44b4364",
+      "bytes": 18453744
+    },
+    {
+      "path": "Videos/User005/School__session118__clip013.mp4",
+      "signer": "User005",
+      "split": "train",
+      "gloss": "SCHOOL",
+      "sha256": "5df7f982d46938376bf2a79493cd9eedc427f6d406b83a2a48051dbed20a7ed1",
+      "bytes": 19493154
+    },
+    {
+      "path": "Videos/User005/Thankyou__session101__clip015.mp4",
+      "signer": "User005",
+      "split": "train",
+      "gloss": "THANK_YOU",
+      "sha256": "b6f9b70f8d3967359012e47c9d625f663735bc7f65d9bb2a746f1831be6c2fec",
+      "bytes": 22874816
+    },
+    {
+      "path": "Videos/User005/Tomorrow__session101__clip028.mp4",
+      "signer": "User005",
+      "split": "train",
+      "gloss": "TOMORROW",
+      "sha256": "7239caf4da0c2ef4af307bf462025807019eb18548be807957f2e01a6fbd9529",
+      "bytes": 25153025
+    },
+    {
+      "path": "Videos/User005/Where__session112__clip000.mp4",
+      "signer": "User005",
+      "split": "train",
+      "gloss": "WHERE",
+      "sha256": "e431ed7326fae45f6bac6ac5095de5feff3411ebdb13bc6157ec3062aaaa3b2c",
+      "bytes": 20145509
+    },
+    {
+      "path": "Videos/User005/You__session116__clip001.mp4",
+      "signer": "User005",
+      "split": "train",
+      "gloss": "YOU",
+      "sha256": "86124b903a4bb9a4be21f2b076857e55345a8e6b8a4ef6f9938340641d4b3757",
+      "bytes": 20034722
+    },
+    {
+      "path": "Videos/User006/Go__session109__clip032.mp4",
+      "signer": "User006",
+      "split": "train",
+      "gloss": "GO",
+      "sha256": "0fa271c4d7a0da75d43a7cc1ba543cb38ac8dce008c5d4d65b34814d01a3ff93",
+      "bytes": 20168162
+    },
+    {
+      "path": "Videos/User006/Hello__session107__clip006.mp4",
+      "signer": "User006",
+      "split": "train",
+      "gloss": "HELLO",
+      "sha256": "92e44facb781e7896d87ba3cef318c891d4a1dae9e0a2ea921dc13c640124326",
+      "bytes": 23516312
+    },
+    {
+      "path": "Videos/User006/I__session145__clip021.mp4",
+      "signer": "User006",
+      "split": "train",
+      "gloss": "I",
+      "sha256": "6a116bb7bd13160b010f7feeef4b27d79ae2004caae4860c1ab555f42eb42f73",
+      "bytes": 22427992
+    },
+    {
+      "path": "Videos/User006/School__session107__clip012.mp4",
+      "signer": "User006",
+      "split": "train",
+      "gloss": "SCHOOL",
+      "sha256": "532dad5762fffc410f45e9b01e1bd3a3306eb4634a9c0a2e4566a197e8ecc6e9",
+      "bytes": 23725135
+    },
+    {
+      "path": "Videos/User006/Thankyou__session107__clip017.mp4",
+      "signer": "User006",
+      "split": "train",
+      "gloss": "THANK_YOU",
+      "sha256": "cfa0012c366889b6832e595d424b472c97aac4165afa6ebb3585d34ee1027517",
+      "bytes": 23224547
+    },
+    {
+      "path": "Videos/User006/Tomorrow__session151__clip003.mp4",
+      "signer": "User006",
+      "split": "train",
+      "gloss": "TOMORROW",
+      "sha256": "797fd0af2c57a078609b49766fdf022005ce8a9ce2fb83e08a184b54fa2d1cc0",
+      "bytes": 24288617
+    },
+    {
+      "path": "Videos/User006/Where__session139__clip036.mp4",
+      "signer": "User006",
+      "split": "train",
+      "gloss": "WHERE",
+      "sha256": "2fbd5dfa29c7f6644f90f5bfb8e05fc0903d2930ab5688e9c085085abcb94dc8",
+      "bytes": 26228095
+    },
+    {
+      "path": "Videos/User006/You__session106__clip019.mp4",
+      "signer": "User006",
+      "split": "train",
+      "gloss": "YOU",
+      "sha256": "3b9b626f819793ad2305d9057156be74bd0fc4811514d30fb7986fc99a270eff",
+      "bytes": 21687071
+    },
+    {
+      "path": "Videos/User007/Go__000001__c545daf6-s108-001_Go.mp4",
+      "signer": "User007",
+      "split": "train",
+      "gloss": "GO",
+      "sha256": "fd4be28e018e230e17df428b00e30a6075e857ebe9c2a23fa3a4f862230c4567",
+      "bytes": 13242650
+    },
+    {
+      "path": "Videos/User007/Hello__000001__c545daf6-s115-003_Hello.mp4",
+      "signer": "User007",
+      "split": "train",
+      "gloss": "HELLO",
+      "sha256": "4f8759b3db1d813c48cb823493c3bcf16a76eb37f531abdca88e276a759cc793",
+      "bytes": 13622144
+    },
+    {
+      "path": "Videos/User007/I__000001__c545daf6-s119-008_I.mp4",
+      "signer": "User007",
+      "split": "train",
+      "gloss": "I",
+      "sha256": "787a590cbad4db4ae4d1464af821577c2e97102aed47946abee826cbd6403416",
+      "bytes": 14499327
+    },
+    {
+      "path": "Videos/User007/School__000001__c545daf6-s152-002_School.mp4",
+      "signer": "User007",
+      "split": "train",
+      "gloss": "SCHOOL",
+      "sha256": "76bd06a2f8475c96457397416f9efd9701db7feb696d54671e840f8b9f35ae41",
+      "bytes": 6502031
+    },
+    {
+      "path": "Videos/User007/Thankyou__000001__c545daf6-s159-003_Thankyou.mp4",
+      "signer": "User007",
+      "split": "train",
+      "gloss": "THANK_YOU",
+      "sha256": "d1882d52531d3a20f0703e90809e65292e808e8722a5b4acd9026b4a955f6a5e",
+      "bytes": 6320266
+    },
+    {
+      "path": "Videos/User007/Tomorrow__000001__c545daf6-s159-018_Tomorrow.mp4",
+      "signer": "User007",
+      "split": "train",
+      "gloss": "TOMORROW",
+      "sha256": "8da658d9cd147f4ff7dde4f4c1f73479326b925e03b94df0d8fd44f32179d720",
+      "bytes": 6754342
+    },
+    {
+      "path": "Videos/User007/Where__000001__c545daf6-s166-018_Where.mp4",
+      "signer": "User007",
+      "split": "train",
+      "gloss": "WHERE",
+      "sha256": "e8446197abc5542647c141a35f54c0df0e7f0345c23dd9c11e014c897f80221d",
+      "bytes": 7272265
+    },
+    {
+      "path": "Videos/User007/You__000001__c545daf6-s168-010_You.mp4",
+      "signer": "User007",
+      "split": "train",
+      "gloss": "YOU",
+      "sha256": "5768ff48610013a95213405abb46efe717844603ce3addb14dd56e762b1cac34",
+      "bytes": 7222905
+    },
+    {
+      "path": "Videos/User008/Go__session109__clip000.mp4",
+      "signer": "User008",
+      "split": "train",
+      "gloss": "GO",
+      "sha256": "ec8345711c74fe8ee6ded9242e0b4749c9366e5dc76baadf929a52df369a0c66",
+      "bytes": 10170821
+    },
+    {
+      "path": "Videos/User008/Hello__session112__clip010.mp4",
+      "signer": "User008",
+      "split": "train",
+      "gloss": "HELLO",
+      "sha256": "3e025288ed79a635dcf010a4eed06945f3e125a2a37db8888c40078d60812d96",
+      "bytes": 14577177
+    },
+    {
+      "path": "Videos/User008/I__session105__clip032.mp4",
+      "signer": "User008",
+      "split": "train",
+      "gloss": "I",
+      "sha256": "9b1c09e119a1622bb3fccb381d1c0aefa51cd2c0523760ae8cb73173d216c133",
+      "bytes": 13882560
+    },
+    {
+      "path": "Videos/User008/School__000001.mp4",
+      "signer": "User008",
+      "split": "train",
+      "gloss": "SCHOOL",
+      "sha256": "3ba6ee7e516c59ef20df3584e0f9111b8968e15ccabcdacd739dcc2530d7a7b0",
+      "bytes": 15620468
+    },
+    {
+      "path": "Videos/User008/Thankyou__000001.mp4",
+      "signer": "User008",
+      "split": "train",
+      "gloss": "THANK_YOU",
+      "sha256": "56f01d027db9ab40d4e1c8ed1eebcf08ac0b63eeecd9d68c57d9091d5fc27fc4",
+      "bytes": 14830551
+    },
+    {
+      "path": "Videos/User008/Tomorrow__000001.mp4",
+      "signer": "User008",
+      "split": "train",
+      "gloss": "TOMORROW",
+      "sha256": "e0cfd483424c45abf0fc29f1657e874386aa0076a336f8cc42217df4a17feae2",
+      "bytes": 12364183
+    },
+    {
+      "path": "Videos/User008/Where__000001.mp4",
+      "signer": "User008",
+      "split": "train",
+      "gloss": "WHERE",
+      "sha256": "8a1724f37fdc2252393a9621636ae4b7d739a052339d50859bea3c7346ef6cc0",
+      "bytes": 12521178
+    },
+    {
+      "path": "Videos/User008/You__000001.mp4",
+      "signer": "User008",
+      "split": "train",
+      "gloss": "YOU",
+      "sha256": "d12ce7aefa9cfb2c88f2ae89d577480ab9a6490703def459cac544a19c69d928",
+      "bytes": 13923552
+    },
+    {
+      "path": "Videos/User009/Go__000001.mp4",
+      "signer": "User009",
+      "split": "train",
+      "gloss": "GO",
+      "sha256": "b9fa887e4f18f49f8b4aaa19a5a40ef8c384423986be8b80b92c8304ee9580ad",
+      "bytes": 8193310
+    },
+    {
+      "path": "Videos/User009/Hello__000001.mp4",
+      "signer": "User009",
+      "split": "train",
+      "gloss": "HELLO",
+      "sha256": "98e9b982df75411bffdd6565382f2804cd6bb14fc49c1ce6edb11184b48ae50f",
+      "bytes": 8619742
+    },
+    {
+      "path": "Videos/User009/I__clip005.mp4",
+      "signer": "User009",
+      "split": "train",
+      "gloss": "I",
+      "sha256": "5b9203a0912e8babf365562228341e3fa897f87862afcca67ef7d315b2f75fa8",
+      "bytes": 8918924
+    },
+    {
+      "path": "Videos/User009/School__000001.mp4",
+      "signer": "User009",
+      "split": "train",
+      "gloss": "SCHOOL",
+      "sha256": "5b47cc4915018811e9c5d45e95fa3928d5acf0da79b4fc49f7d996c2b9313cd5",
+      "bytes": 8876053
+    },
+    {
+      "path": "Videos/User009/Thankyou__000001.mp4",
+      "signer": "User009",
+      "split": "train",
+      "gloss": "THANK_YOU",
+      "sha256": "8f63a7bf8a4522e6c4c761c7141fca2bcfd40fd21c76d210ea78c2b082c482af",
+      "bytes": 4381597
+    },
+    {
+      "path": "Videos/User009/Tomorrow__000001.mp4",
+      "signer": "User009",
+      "split": "train",
+      "gloss": "TOMORROW",
+      "sha256": "3e598b06810665b09091230cbc4aa69175851f982ec043423b0a9af3b7da9ed1",
+      "bytes": 5449372
+    },
+    {
+      "path": "Videos/User009/Where__000001.mp4",
+      "signer": "User009",
+      "split": "train",
+      "gloss": "WHERE",
+      "sha256": "8c3482475f0ce6bc729c18c37a57aacf6a99782d41b2683a89c748525be22c33",
+      "bytes": 7675031
+    },
+    {
+      "path": "Videos/User009/You__000001.mp4",
+      "signer": "User009",
+      "split": "train",
+      "gloss": "YOU",
+      "sha256": "e1be061d07469c76881e702d8e0ec3480f67c28520127eeac0bb862a4dd4cd04",
+      "bytes": 3721717
+    },
+    {
+      "path": "Videos/User010/Go__000001.mp4",
+      "signer": "User010",
+      "split": "train",
+      "gloss": "GO",
+      "sha256": "522416082608dd7e2016f6f62a264ff7c3d0b29f6f6c917020c41bda694df72a",
+      "bytes": 10298922
+    },
+    {
+      "path": "Videos/User010/Hello__000001.mp4",
+      "signer": "User010",
+      "split": "train",
+      "gloss": "HELLO",
+      "sha256": "f883aada402e65856d0578aed5565527610c01a1b4c29ef49cdcd500c59dd812",
+      "bytes": 12711214
+    },
+    {
+      "path": "Videos/User010/I__clip000.mp4",
+      "signer": "User010",
+      "split": "train",
+      "gloss": "I",
+      "sha256": "459bc5583582033b97e8928eb19c7cdf71e69d31b5ca4382f9f858d9f4443d73",
+      "bytes": 11910206
+    },
+    {
+      "path": "Videos/User010/School__000001.mp4",
+      "signer": "User010",
+      "split": "train",
+      "gloss": "SCHOOL",
+      "sha256": "d53a82f0675056ab33f245b77741139b3c4e84164cd7c3152342d2766510220b",
+      "bytes": 10517275
+    },
+    {
+      "path": "Videos/User010/Thankyou__000001.mp4",
+      "signer": "User010",
+      "split": "train",
+      "gloss": "THANK_YOU",
+      "sha256": "dc6f63668f20d711b2cd18de256713c7631d0d5e90b2b0c38098dce3b109077f",
+      "bytes": 9896977
+    },
+    {
+      "path": "Videos/User010/Tomorrow__000001.mp4",
+      "signer": "User010",
+      "split": "train",
+      "gloss": "TOMORROW",
+      "sha256": "c80d5b9c784e7a2d19648a91587665ce6c17259212d03734c9682befd6c20fcb",
+      "bytes": 10333111
+    },
+    {
+      "path": "Videos/User010/Where__000001.mp4",
+      "signer": "User010",
+      "split": "train",
+      "gloss": "WHERE",
+      "sha256": "518a9ce14bbb4d50a97b62685721e6f80ab1b74e3fa5ca501ddd52ffb5240dd3",
+      "bytes": 9801411
+    },
+    {
+      "path": "Videos/User010/You__000001.mp4",
+      "signer": "User010",
+      "split": "train",
+      "gloss": "YOU",
+      "sha256": "e0f1bd07e781fc789cbfe05598c1a7a00632c6c52d91592a2f1df7a6bf12bb00",
+      "bytes": 8919721
+    },
+    {
+      "path": "Videos/User011/Go__session178__clip004.mp4",
+      "signer": "User011",
+      "split": "validation",
+      "gloss": "GO",
+      "sha256": "27e79063674fc33f4f9f1cac57e6ddd06d147416953eb38fb4f72fe82b51d328",
+      "bytes": 14426173
+    },
+    {
+      "path": "Videos/User011/Hello__session172__clip006.mp4",
+      "signer": "User011",
+      "split": "validation",
+      "gloss": "HELLO",
+      "sha256": "b22c55599059840d35a3b17e2ff5b3898e3149ab5c1f8ea49adc6d33110bdfed",
+      "bytes": 13324500
+    },
+    {
+      "path": "Videos/User011/I__session170__clip010.mp4",
+      "signer": "User011",
+      "split": "validation",
+      "gloss": "I",
+      "sha256": "af66ad0570ccf0b86eebca71c63f63b18f4af88663abd18c5f3fe0e1593ccf14",
+      "bytes": 13459893
+    },
+    {
+      "path": "Videos/User011/School__session141__clip003.mp4",
+      "signer": "User011",
+      "split": "validation",
+      "gloss": "SCHOOL",
+      "sha256": "1b49e356fec6a14d3bfe5e0c0569271f0e732b18fb3067ade64b124f5ea52f96",
+      "bytes": 17590075
+    },
+    {
+      "path": "Videos/User011/Thankyou__session119__clip002.mp4",
+      "signer": "User011",
+      "split": "validation",
+      "gloss": "THANK_YOU",
+      "sha256": "49d87ba3ce4230d0da01f0f7d8c0f842149d63a9a0e9685dcfa9c1326fc64023",
+      "bytes": 17774212
+    },
+    {
+      "path": "Videos/User011/Tomorrow__session119__clip016.mp4",
+      "signer": "User011",
+      "split": "validation",
+      "gloss": "TOMORROW",
+      "sha256": "17a46a45af03fe93a57e294e81ddf95d43329f05b442fc55c39aada5c9bdaf57",
+      "bytes": 18982156
+    },
+    {
+      "path": "Videos/User011/Where__session133__clip003.mp4",
+      "signer": "User011",
+      "split": "validation",
+      "gloss": "WHERE",
+      "sha256": "23931f6493c35789833bb93bd5130040cfb9bd4ca9639737d30d0ebffb2ccd90",
+      "bytes": 17747459
+    },
+    {
+      "path": "Videos/User011/You__session133__clip018.mp4",
+      "signer": "User011",
+      "split": "validation",
+      "gloss": "YOU",
+      "sha256": "c132334da2b3d6077e2a6101efd550725424619db22799986b76ffe66f2f7a5f",
+      "bytes": 16172569
+    },
+    {
+      "path": "Videos/User012/Go__session305__clip001.mp4",
+      "signer": "User012",
+      "split": "validation",
+      "gloss": "GO",
+      "sha256": "e918110baf37c89178e37d17c4edcd6fa13012d1abc0d7c55069bac8b4626247",
+      "bytes": 17848057
+    },
+    {
+      "path": "Videos/User012/Hello__session105__clip008.mp4",
+      "signer": "User012",
+      "split": "validation",
+      "gloss": "HELLO",
+      "sha256": "0d0773a8e72d7b0bfccf38556f52278c1be8acf1cfc39e618e7e2d1a492d989b",
+      "bytes": 17244269
+    },
+    {
+      "path": "Videos/User012/I__session105__clip021.mp4",
+      "signer": "User012",
+      "split": "validation",
+      "gloss": "I",
+      "sha256": "b076877edd0e9fb3f14cee7d61b8158148e13ae0805e9b4acc1e6babc86794b7",
+      "bytes": 15812475
+    },
+    {
+      "path": "Videos/User012/School__session169__clip001.mp4",
+      "signer": "User012",
+      "split": "validation",
+      "gloss": "SCHOOL",
+      "sha256": "d74b066395b8790a9b79133c7dbd329b8d260fe3818925e20466f244e837f7e5",
+      "bytes": 15995169
+    },
+    {
+      "path": "Videos/User012/Thankyou__session186__clip000.mp4",
+      "signer": "User012",
+      "split": "validation",
+      "gloss": "THANK_YOU",
+      "sha256": "521ecf81ea979ccf1f23cf04116db6fc9760328333ff383f06049b5b242cbb58",
+      "bytes": 11275523
+    },
+    {
+      "path": "Videos/User012/Tomorrow__session191__clip000.mp4",
+      "signer": "User012",
+      "split": "validation",
+      "gloss": "TOMORROW",
+      "sha256": "f8c456644fe122e6d226b274ba1842138a517991cad703ddc2c0f9eef9594824",
+      "bytes": 13989965
+    },
+    {
+      "path": "Videos/User012/Where__session212__clip001.mp4",
+      "signer": "User012",
+      "split": "validation",
+      "gloss": "WHERE",
+      "sha256": "97414106d82d06a08c771fb110af8fdbd8533d842fde2bf6767f4cb1d8debb01",
+      "bytes": 15209011
+    },
+    {
+      "path": "Videos/User012/You__session213__clip011.mp4",
+      "signer": "User012",
+      "split": "validation",
+      "gloss": "YOU",
+      "sha256": "ff9cb21db5a724e8cec5692e920043b0be5491a456cc811c6f31e51b00f175c2",
+      "bytes": 14766178
+    },
+    {
+      "path": "Videos/User013/Go__session264__clip001.mp4",
+      "signer": "User013",
+      "split": "test",
+      "gloss": "GO",
+      "sha256": "f8ca54906b1ab03170ebad3a408a82cb337690d0e78c9c1618e6fc5f1460e17a",
+      "bytes": 16411381
+    },
+    {
+      "path": "Videos/User013/Hello__session238__clip005.mp4",
+      "signer": "User013",
+      "split": "test",
+      "gloss": "HELLO",
+      "sha256": "7f5a1c7cf377ad0e51e6e92429119e7d7cdf211de1410ed340b0e9d1a4ec7bba",
+      "bytes": 21715284
+    },
+    {
+      "path": "Videos/User013/I__session102__clip005.mp4",
+      "signer": "User013",
+      "split": "test",
+      "gloss": "I",
+      "sha256": "241e95de5c2b39039131cbc02959c6a04be12943694b95c2bb477d9b4df00a53",
+      "bytes": 13756246
+    },
+    {
+      "path": "Videos/User013/School__session140__clip002.mp4",
+      "signer": "User013",
+      "split": "test",
+      "gloss": "SCHOOL",
+      "sha256": "9f94c701a8ee1ce1139fbb5eaf25320cee5cadc6be66df840c06f034480158d0",
+      "bytes": 20784812
+    },
+    {
+      "path": "Videos/User013/Thankyou__session159__clip001.mp4",
+      "signer": "User013",
+      "split": "test",
+      "gloss": "THANK_YOU",
+      "sha256": "d28e54f37f34f0b7ec3a69c3679f1efbc102b54eeeaa311d7f56059bc820f698",
+      "bytes": 20708579
+    },
+    {
+      "path": "Videos/User013/Tomorrow__session160__clip004.mp4",
+      "signer": "User013",
+      "split": "test",
+      "gloss": "TOMORROW",
+      "sha256": "bf7df8243fee371433870acee17ca5e11b3925d0553e6566c1ad78de50d539c5",
+      "bytes": 17000682
+    },
+    {
+      "path": "Videos/User013/Where__session169__clip016.mp4",
+      "signer": "User013",
+      "split": "test",
+      "gloss": "WHERE",
+      "sha256": "786c2e1e2e13cc8bb0720747c0d91aabeadff38fb5adf0c804e045a044ae3563",
+      "bytes": 17437947
+    },
+    {
+      "path": "Videos/User013/You__session169__clip030.mp4",
+      "signer": "User013",
+      "split": "test",
+      "gloss": "YOU",
+      "sha256": "5642f2b6b889f2e7114f4244b1bf0e3ad75b69f7b4f5188b3830a620152f72a0",
+      "bytes": 23800623
+    },
+    {
+      "path": "Videos/User014/Go__session168__clip001.mp4",
+      "signer": "User014",
+      "split": "test",
+      "gloss": "GO",
+      "sha256": "56dfb0d0e7b29fb14b2553139235b4d24f300a45190023648fbaff170a27df7e",
+      "bytes": 9935258
+    },
+    {
+      "path": "Videos/User014/Hello__session166__clip005.mp4",
+      "signer": "User014",
+      "split": "test",
+      "gloss": "HELLO",
+      "sha256": "526c10f346de28169df794f0713ed07f978113556797d4916719e31ceae2e824",
+      "bytes": 10154093
+    },
+    {
+      "path": "Videos/User014/I__session152__clip012.mp4",
+      "signer": "User014",
+      "split": "test",
+      "gloss": "I",
+      "sha256": "e243e4e776fc73f7a059964cd36ee1e266187c7d5080d468dcbf2aca086020e4",
+      "bytes": 11410062
+    },
+    {
+      "path": "Videos/User014/School__session108__clip021.mp4",
+      "signer": "User014",
+      "split": "test",
+      "gloss": "SCHOOL",
+      "sha256": "03b0ae26f273efb3a5cfc3792eded57d6b5314efdbae7ec32c1ecc81d6914203",
+      "bytes": 17529635
+    },
+    {
+      "path": "Videos/User014/Thankyou__session121__clip014.mp4",
+      "signer": "User014",
+      "split": "test",
+      "gloss": "THANK_YOU",
+      "sha256": "a8442efc7c3f15c1a3807c1d2846bfaba8114641b7bf60e44daf9a9d28bbc3d8",
+      "bytes": 16529275
+    },
+    {
+      "path": "Videos/User014/Tomorrow__session139__clip021.mp4",
+      "signer": "User014",
+      "split": "test",
+      "gloss": "TOMORROW",
+      "sha256": "9800f5a0498c788665f1528e7d8bc89287b6b782577adf5b20fc15f4991bf5cc",
+      "bytes": 14578560
+    },
+    {
+      "path": "Videos/User014/Where__session145__clip008.mp4",
+      "signer": "User014",
+      "split": "test",
+      "gloss": "WHERE",
+      "sha256": "279827dd948d4696d0ee893e465bd32ec742f9e38e146c743b49f6c1eb259cf4",
+      "bytes": 12256933
+    },
+    {
+      "path": "Videos/User014/You__session132__clip026.mp4",
+      "signer": "User014",
+      "split": "test",
+      "gloss": "YOU",
+      "sha256": "90c17cf8b44cce30390989297aac1751c4c2452f7437962fa74566319a44e305",
+      "bytes": 14633106
+    },
+    {
+      "path": "Videos/User015/Go__session159__clip029.mp4",
+      "signer": "User015",
+      "split": "test",
+      "gloss": "GO",
+      "sha256": "b62f28cd2d5399cc7ce48953c98f3a5698516748c7d6fa88f433aadd6f0ed4eb",
+      "bytes": 12839140
+    },
+    {
+      "path": "Videos/User015/Hello__session102__clip009.mp4",
+      "signer": "User015",
+      "split": "test",
+      "gloss": "HELLO",
+      "sha256": "029a80c7c180abbb87722724879da918d9e66ae0b01b674dab09c6b1c5bde3f2",
+      "bytes": 16332269
+    },
+    {
+      "path": "Videos/User015/I__session147__clip003.mp4",
+      "signer": "User015",
+      "split": "test",
+      "gloss": "I",
+      "sha256": "98bab34be2ec13ea4e3924d5eb8bba3a08c12e3c07917e353765a84153c787fe",
+      "bytes": 17256816
+    },
+    {
+      "path": "Videos/User015/School__session111__clip010.mp4",
+      "signer": "User015",
+      "split": "test",
+      "gloss": "SCHOOL",
+      "sha256": "ca17109aca0fb5aa183645c3c90a30d9bc6e5e628dc707b0ebb8b527d8f7b6a5",
+      "bytes": 18578228
+    },
+    {
+      "path": "Videos/User015/Thankyou__session121__clip026.mp4",
+      "signer": "User015",
+      "split": "test",
+      "gloss": "THANK_YOU",
+      "sha256": "bf7c0c37420b021f72b0d04059656eef58114727f71aa86fa98b1338f1051ccd",
+      "bytes": 22259511
+    },
+    {
+      "path": "Videos/User015/Tomorrow__session127__clip003.mp4",
+      "signer": "User015",
+      "split": "test",
+      "gloss": "TOMORROW",
+      "sha256": "d2cd936afe464e05da70849f20ad2af55f4eacf2150d41c2c8529ed997ac15db",
+      "bytes": 25098461
+    },
+    {
+      "path": "Videos/User015/Where__session136__clip004.mp4",
+      "signer": "User015",
+      "split": "test",
+      "gloss": "WHERE",
+      "sha256": "56d74a115c572ecc02e6b99e6c592030baf034895b8f2768df666b4b8b5d98e7",
+      "bytes": 17604681
+    },
+    {
+      "path": "Videos/User015/You__session123__clip023.mp4",
+      "signer": "User015",
+      "split": "test",
+      "gloss": "YOU",
+      "sha256": "7fd25ea4efc4c3bf23166f1f308646b6be06fd15460e5852f43da85d6fa4c2d3",
+      "bytes": 24725928
+    }
+  ]
+}

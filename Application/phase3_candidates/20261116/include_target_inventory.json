@@ -1,0 +1,719 @@
+{
+  "source": "AI4Bharat INCLUDE OpenHands pose subset",
+  "record": "https://zenodo.org/records/6674324",
+  "license": "CC BY 4.0",
+  "archive_bytes": 662887244,
+  "pose_zip_bytes": 662839681,
+  "target_vocab_count": 100,
+  "existing_candidate_label_count": 52,
+  "additional_exact_target_labels_with_official_train_and_test": [],
+  "all_target_labels_not_in_current_candidate": [
+    {
+      "label": "ACCOUNT",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "ADDRESS",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "AGAIN",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "ALLERGY",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "AMBULANCE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "APPOINTMENT",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "ARRIVE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "ATM",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "AUTO",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "BLOOD",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "CASH",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "COME",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "COUGH",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "DANGER",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "DEPART",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "DEPOSIT",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "DONT_UNDERSTAND",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "EARLY",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "EMERGENCY",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "FAR",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "FEVER",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "FINISHED",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "GOODBYE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "HEADACHE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "HOME",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "HUNGRY",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "INJURY",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "LATE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "LATER",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "LEFT",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "LOST",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "MORE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "NEAR",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "NOW",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "NURSE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "PAY",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "PLATFORM",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "REST",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "RIGHT",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "SAFE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "STATION",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "STOMACHACHE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "TAXI",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "TICKET",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "TOILET",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "UNDERSTAND",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "WASH",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    },
+    {
+      "label": "WITHDRAW",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": false
+    }
+  ],
+  "current_candidate_labels_available_in_include": [
+    {
+      "label": "AFTERNOON",
+      "train": 13,
+      "test": 1,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "BANK",
+      "train": 16,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "BATHROOM",
+      "train": 11,
+      "test": 3,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "BUS",
+      "train": 16,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "CARD",
+      "train": 11,
+      "test": 3,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "CLOSE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "COLD",
+      "train": 16,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "DOCTOR",
+      "train": 11,
+      "test": 3,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "DRINK",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "EAT",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "FAMILY",
+      "train": 14,
+      "test": 3,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "FATHER",
+      "train": 16,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "FIRE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "FOOD",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "FRIEND",
+      "train": 16,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "GO",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "HELLO",
+      "train": 17,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "HELP",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "HOSPITAL",
+      "train": 16,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "HOT",
+      "train": 17,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "I",
+      "train": 17,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "MEDICINE",
+      "train": 11,
+      "test": 3,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "MONEY",
+      "train": 11,
+      "test": 3,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "MORNING",
+      "train": 13,
+      "test": 1,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "MOTHER",
+      "train": 16,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "NAME",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "NIGHT",
+      "train": 14,
+      "test": 1,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "NO",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "OPEN",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "PAIN",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "PLEASE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "POLICE",
+      "train": 11,
+      "test": 3,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "PRICE",
+      "train": 11,
+      "test": 3,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "ROAD",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "SCHOOL",
+      "train": 16,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "SIT",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "SLEEP",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "SORRY",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "STAND",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "STOP",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "THANK_YOU",
+      "train": 17,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "THIRSTY",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "TODAY",
+      "train": 13,
+      "test": 1,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "TOMORROW",
+      "train": 13,
+      "test": 1,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "TRAIN",
+      "train": 17,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "WAIT",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "WATER",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "WHERE",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "WORK",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "YES",
+      "train": 0,
+      "test": 0,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "YESTERDAY",
+      "train": 13,
+      "test": 1,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    },
+    {
+      "label": "YOU",
+      "train": 17,
+      "test": 4,
+      "unmatched_split_rows": 0,
+      "already_in_candidate": true
+    }
+  ],
+  "notes": [
+    "Counts are inventory only; no pose files were downloaded in this pass.",
+    "The source supplies official train/test CSV membership but does not provide signer IDs in this inventory.",
+    "Class-name matching is punctuation-insensitive exact English matching; synonyms were not merged."
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "status": "blocked_no_consent_verified_training_samples",
+  "eligible_samples": 0,
+  "manifest_sha256": "8ba2283c3b8b8e32e3dc79b895a968e5ccaa6eff0647eae4cc8bff62569ce8a8",
+  "message": "No new Phase 4 model was trained: no sample currently has verifiable consent evidence, reviewer-approved label, confirmed isolated-word timing, and valid video quality."
+}

@@ -1,0 +1,94 @@
+{
+  "target_labels": [
+    "NAME",
+    "SLEEP",
+    "SORRY",
+    "STAND",
+    "STOP"
+  ],
+  "clips_total": 96,
+  "clips_per_label": {
+    "NAME": 18,
+    "SLEEP": 18,
+    "SORRY": 18,
+    "STAND": 21,
+    "STOP": 21
+  },
+  "signer_groups_per_label": {
+    "NAME": [
+      "Amrita-0403",
+      "Amrita-Krishnaraj",
+      "Amrita-Manideep",
+      "Amrita-anon-dash",
+      "Amrita-anon-numbered-mov",
+      "Amrita-anon-numbered-mp4"
+    ],
+    "SLEEP": [
+      "Amrita-Krishnaraj",
+      "Amrita-Manideep",
+      "Amrita-anon-dash",
+      "Amrita-anon-numbered-mov",
+      "Amrita-anon-numbered-mp4",
+      "Amrita-anon-underscore"
+    ],
+    "SORRY": [
+      "Amrita-0403",
+      "Amrita-Krishnaraj",
+      "Amrita-Manideep",
+      "Amrita-anon-dash",
+      "Amrita-anon-numbered-mov",
+      "Amrita-anon-spaced-number"
+    ],
+    "STAND": [
+      "Amrita-0403",
+      "Amrita-Krishnaraj",
+      "Amrita-Manideep",
+      "Amrita-anon-dash",
+      "Amrita-anon-numbered-mov",
+      "Amrita-anon-numbered-mp4",
+      "Amrita-anon-spaced-number"
+    ],
+    "STOP": [
+      "Amrita-0403",
+      "Amrita-Krishnaraj",
+      "Amrita-Manideep",
+      "Amrita-anon-dash",
+      "Amrita-anon-numbered-mov",
+      "Amrita-anon-numbered-mp4",
+      "Amrita-anon-spaced-number"
+    ]
+  },
+  "split_counts_per_label": {
+    "NAME": {
+      "train": 12,
+      "validation": 3,
+      "test": 3
+    },
+    "SLEEP": {
+      "train": 12,
+      "validation": 3,
+      "test": 3
+    },
+    "SORRY": {
+      "train": 12,
+      "validation": 3,
+      "test": 3
+    },
+    "STAND": {
+      "train": 15,
+      "validation": 3,
+      "test": 3
+    },
+    "STOP": {
+      "train": 15,
+      "validation": 3,
+      "test": 3
+    }
+  },
+  "split_counts_total": {
+    "train": 66,
+    "validation": 15,
+    "test": 15
+  },
+  "assignment_note": "Publisher reports seven signers but the ZIP has no per-video metadata file. Signer groups here are inferred from repeated filename patterns; labels beginning with Krishnaraj and Manideep are explicit filename names. Splits are provisional and must be treated as inferred signer-disjoint, not publisher-provided splits."
+}
