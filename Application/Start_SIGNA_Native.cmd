@@ -1,2 +1,2 @@
 @echo off
-call "%~dp0launch_signa.bat"
+call "%~dp0..\scripts\Start_SIGNA_Native.cmd" %*
