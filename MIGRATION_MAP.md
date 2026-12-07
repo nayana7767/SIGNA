@@ -18,7 +18,7 @@ This map is the controlled plan for `restructure/professional-layout`. Phase 2a 
 | `Application/Camera_Firmware_SIGNA_Aligned/` | `archive/firmware/Camera_Firmware_SIGNA_Aligned/` | preserve superseded firmware variant | completed |
 | `Runtime_Assets/` | `assets/runtime/` | centralize MediaPipe and MiVOLO/YOLO runtime files | completed; hashes checked |
 | `Application/tests/`, `tests_dual_v1/`, `web_app/tests/` | `tests/` grouped by area | make test ownership discoverable | completed; suites rerun |
-| reports and design notes under root/Application | `docs/` or `archive/` | separate active guidance from historical evidence | planned |
+| reports and design notes under root/Application | `archive/application-docs/` | separate active guidance from historical evidence | completed |
 | backups, recovered files, migration evidence | `archive/` | preserve material without mixing it with active source | planned |
 
 ## Phase 2b completed
