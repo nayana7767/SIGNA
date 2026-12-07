@@ -1,6 +1,5 @@
 import { View } from "../view.jsx";
 import SentenceHistory from "./SentenceHistory.jsx";
-import SpeakerPanel from "./SpeakerPanel.jsx";
 
 export default function ReviewPanel() {
   return (
@@ -34,7 +33,7 @@ export default function ReviewPanel() {
         <View as="button" className={"btn ghost"} id={"undoBtn"} disabled>
           {"Undo"}
         </View>
-        <View as="button" className={"btn ghost"} id={"clearBtn"} disabled>
+        <View as="button" className={"btn danger"} id={"clearBtn"} disabled>
           {"Clear sentence"}
         </View>
         <View as="button" className={"btn secondary"} id={"finishBtn"} disabled>
@@ -80,7 +79,6 @@ export default function ReviewPanel() {
           "Transmission needs a configured display controller; success requires its HTTP acknowledgement."
         }
       </View>
-      <SpeakerPanel />
       <div className={"divider"}></div>
       <div className={"label"}>{"Finished sentence history"}</div>
       <SentenceHistory />

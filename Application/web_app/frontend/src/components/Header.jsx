@@ -15,12 +15,13 @@ export default function Header() {
           as="select"
           id={"themeSelect"}
           aria-label={"Choose app theme"}
-          initialValue={"aurora"}
+          initialValue={"dark"}
         >
-          <option value={"aurora"}>{"Light"}</option>
-          <option value={"calm"} hidden>{"Light (legacy alias)"}</option>
           <option value={"dark"}>{"Dark"}</option>
+          <option value={"light"}>{"Light"}</option>
           <option value={"high-contrast"}>{"High contrast"}</option>
+          <option value={"aurora"} hidden>{"Aurora (legacy alias)"}</option>
+          <option value={"calm"} hidden>{"Calm (legacy alias)"}</option>
           <option value={"colorful"} hidden>{"Colorful (legacy alias)"}</option>
         </View>
       </label>

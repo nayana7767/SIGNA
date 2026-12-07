@@ -1,0 +1,22 @@
+:root {
+  --font-body: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-1: #F2EDE4; --text-2: #D1C7BA;
+  --surface-0: #201E1B; --surface-1: #2A2723; --surface-2: #342F2A; --surface-3: #3E3730;
+  --border: #62584D; --accent: #D48A2A; --accent-strong: #E5A847; --accent-ink: #231F1A;
+  --status-success: #6FB383; --status-warning: #E2B24C; --status-error: #E58B7A; --status-info: #B8A17A;
+  --focus: #E5A847; --shadow: 0 2px 10px rgba(0, 0, 0, .28); --shadow-focus: 0 0 0 3px rgba(229, 168, 71, .42);
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px;
+}
+body[data-theme="light"], body[data-theme="aurora"], body[data-theme="calm"], body[data-theme="colorful"] {
+  --text-1: #2B2621; --text-2: #62584D; --surface-0: #F7F3ED; --surface-1: #FFFFFF; --surface-2: #F0EAE1; --surface-3: #E5DBCF;
+  --border: #9A8B7B; --accent: #9A5B13; --accent-strong: #8A4B0B; --accent-ink: #FFFFFF;
+  --status-success: #276A45; --status-warning: #7A4F00; --status-error: #9A3E32; --status-info: #5D4A34;
+  --focus: #8A4B0B; --shadow: 0 2px 10px rgba(43, 38, 33, .12); --shadow-focus: 0 0 0 3px rgba(138, 75, 11, .35);
+}
+body[data-theme="high-contrast"] {
+  --text-1: #000000; --text-2: #202020; --surface-0: #FFFFFF; --surface-1: #FFFFFF; --surface-2: #F0F0F0; --surface-3: #E0E0E0;
+  --border: #000000; --accent: #5A2E00; --accent-strong: #3E1F00; --accent-ink: #FFFFFF;
+  --status-success: #075B37; --status-warning: #6A4300; --status-error: #8F2117; --status-info: #3A2A1E;
+  --focus: #000000; --shadow: 0 0 0 1px #000000; --shadow-focus: 0 0 0 3px #000000;
+}

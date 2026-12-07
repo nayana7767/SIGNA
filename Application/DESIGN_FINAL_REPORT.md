@@ -1,28 +1,26 @@
 # SIGNA frontend redesign report
 
-## Scope
+## Verified
 
-This pass updates the React frontend presentation only. Existing DOM IDs, session handlers, API routes, camera/audio behavior, and backend services remain intact. The work is on branch `redesign/accessibility-first`.
+- Production Vite build passed.
+- Existing React behavior suite passed: screen, sign, and microphone flows.
+- axe-core reported 0 WCAG 2A/2AA violations on Dark, Light, and High-contrast themes.
+- Responsive evidence captured at 360, 414, 768, 1024, 1280, 1440, and 1920px.
+- Keyboard traversal reached the theme switcher, merged navigation, camera controls, advanced disclosures, age controls, vocabulary, and sentence controls without a focus trap.
+- No-hard-coded-colour check passed: all colour literals are confined to `frontend/src/tokens.css`.
+- Browser console reported 0 errors during the verification run.
+- Scoped Python web-app suite: 85 passed, 4 failed, 29 subtests passed. The failures are environment-dependent (`cv2` and `serial` unavailable, plus an installed PySide6 WebEngine module) and are unrelated to frontend changes. The repository-wide invocation also hits the preserved backup-folder collection conflict.
 
-## Delivered
+Evidence is stored under `Application/.migration-work/design/`, including `design-verify.json` and the responsive screenshots.
 
-- Replaced the oversized gradient-first hierarchy with a compact workflow shell.
-- Reduced the visible status strip to camera, model, microphone, and speaker while retaining compatibility nodes for the existing session updates.
-- Simplified navigation to Communicate, Speech to text, and Settings.
-- Made the camera preview and message output the two dominant surfaces.
-- Added neutral Light, Dark, and High-contrast visual tokens with consistent focus states.
-- Raised supporting text and controls to accessible sizes and added polite live regions for sentence and output updates.
-- Added the audit and design rationale in `Application/DESIGN_NOTES.md`.
+## Not verified
 
-## Verification
+Physical ESP32 camera, laptop camera permissions, microphone capture, ESP32 display acknowledgement, and DFR1154 speaker playback were not exercised on hardware in this environment.
 
-Results:
+## Changes outside the frontend
 
-- `npm run build`: passed (Vite production bundle generated).
-- Behavior preservation: `react screen passed`, `react sign passed`, and `react microphone passed`.
-- Responsive captures: 9 screenshots generated at 360px, 768px, and 1280px in Light, Dark, and High-contrast modes under `.migration-work/design/`.
-- axe-core: 0 WCAG 2A/2AA violations on the live React UI.
-- Keyboard-only traversal: confirmed focus moves through the theme switcher, navigation, camera controls, age controls, sentence controls, and speaker address controls with visible focus styling.
-- Browser console: 0 errors during the verification run.
+No backend, model, firmware, or PySide6 desktop changes were made. Documentation and verification artifacts were added under `Application/`.
 
-Hardware camera, microphone, and ESP32 speaker paths were not physically exercised in this environment. The existing behavior harness and local service-backed flows remain green.
+## Decision record
+
+Candidate A was selected over Candidate B because Candidate B's dark accent button pair measured 4.46:1 and its dark accent/page UI pair measured 3.81:1. Candidate A clears both thresholds while keeping the warm, restrained visual direction.

@@ -1,9 +1,13 @@
 import { View } from "../view.jsx";
+import AgePanel from "./AgePanel.jsx";
+import SpeakerPanel from "./SpeakerPanel.jsx";
 
 export default function TestPage() {
   return (
     <View as="section" className={"page-panel"} id={"testPage"}>
       <div className={"layout"}>
+        <AgePanel />
+        <SpeakerPanel />
         <section className={"card wide-card"}>
           <div className={"card-head"}>
             <div>

@@ -306,12 +306,16 @@ export function startSession(runtime) {
       setDomain({ page });
     });
   const storedTheme = localStorage.getItem("signa-theme");
-  const savedTheme =
-    storedTheme === "dark" || storedTheme === "calm"
-      ? "aurora"
-      : ["aurora", "high-contrast", "colorful"].includes(storedTheme)
-        ? storedTheme
-        : "aurora";
+  const savedTheme = [
+    "dark",
+    "light",
+    "high-contrast",
+    "aurora",
+    "calm",
+    "colorful",
+  ].includes(storedTheme)
+    ? storedTheme
+    : "dark";
   if (savedTheme !== storedTheme)
     localStorage.setItem("signa-theme", savedTheme);
   update("themeSelect", { value: savedTheme });
@@ -659,10 +663,10 @@ export function startSession(runtime) {
       update("recognitionDot", {
         style: {
           background: s.error
-            ? "#d96c54"
+            ? "var(--status-error)"
             : s.prediction
-              ? "#4b9b6e"
-              : "#dfa349",
+              ? "var(--status-success)"
+              : "var(--status-warning)",
         },
       });
       chip(
